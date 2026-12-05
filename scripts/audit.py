@@ -430,6 +430,14 @@ def auditar(verbose=False):
     except Exception as e:
         avisos.append(f"firma no verificada: {e}")
 
+    # url única de la entidad = /perfil (scripts/entidad.py)
+    try:
+        import entidad as _entidad
+        for r in _entidad.procesar(check=True):
+            fallos.append(f"[entidad] {r}: url del Physician distinta de /perfil — corre: python3 scripts/entidad.py")
+    except Exception as e:
+        avisos.append(f"entidad no verificada: {e}")
+
     # Duplicados
     for titulo, donde in titles.items():
         if len(donde) > 1:

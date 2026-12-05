@@ -36,6 +36,7 @@ head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>' + TITLE, h
 head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>' + DESC, head)
 head = re.sub(r'(<meta property="og:url" content=")[^"]*', r'\g<1>' + URL, head)
 head = re.sub(r'\s*<meta property="og:image" content="[^"]*" />', '', head)
+head = head.replace('<meta property="og:url" content="' + URL + '" />', '<meta property="og:url" content="' + URL + '" />\n  <meta property="og:image" content="https://rats.cl/videos/timectomia-subxifoidea.jpg" />')
 head = re.sub(r'(<link rel="canonical" href=")[^"]*', r'\g<1>' + URL, head)
 
 blocks = re.findall(r'<script type="application/ld\+json">.*?</script>', src, re.S)

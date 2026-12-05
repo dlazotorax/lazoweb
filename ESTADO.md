@@ -104,6 +104,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 - **`scripts/lastmod.py`** fija `<lastmod>` desde git; `audit.py` falla si hay desfase. Tras editar
   un HTML: `python3 scripts/lastmod.py` antes de commitear.
 - **`scripts/firma.py`** escribe el bloque visible de autoría y revisión (fecha = `lastReviewed` del JSON-LD) antes del `<footer>`. **Correrlo tras regenerar cualquier página desde `_design/`** (los generadores no lo incluyen); `audit.py` falla si falta o la fecha no coincide. Para cambiar la fecha visible, cambiar `lastReviewed` y correr el script.
+- **`scripts/entidad.py`** fija `"url": "https://cirugiatoracica.cl/perfil"` en todos los nodos `Physician` del `@id` canónico (antes había 16 variantes). Correrlo, igual que `firma.py`, tras regenerar páginas desde `_design/`; `audit.py` lo verifica. Las fotos (`image`) **se dejan como están** por decisión de David (5-dic-2026): unificarlas obligaría a cambiar fotos visibles.
 - **Clon superficial:** `lastmod.py` da desfases falsos con `--depth` corto; `git fetch --depth=1000 origin main` antes de auditar.
 - **Opérculo:** la fuente es `_design/maquetas/operculo/_build/lienzo-design-v2.dc.html`; se regenera con
   `python3 _design/maquetas/operculo/_build/convert_dc.py --publicar`. **No editar los HTML generados.**

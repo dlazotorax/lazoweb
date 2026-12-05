@@ -20,6 +20,7 @@ lleva fecha, institución y, cuando existe, enlace a la fuente original.
 - [Docencia y menciones](https://cirugiatoracica.cl/docencia): docencia de postgrado y menciones
   en medios e instituciones de terceros, cada una con enlace a la fuente.
 - [Perfil profesional](https://cirugiatoracica.cl/perfil): página principal de la entidad.
+- [Enlaces](https://cirugiatoracica.cl/links): agenda y perfiles del autor (Doctoralia, Instagram, LinkedIn).
 
 ## Credenciales verificables en fuentes externas
 

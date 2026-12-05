@@ -422,6 +422,14 @@ def auditar(verbose=False):
     except Exception as e:  # no bloquear la auditoría por un error del verificador
         avisos.append(f"lastmod no verificado: {e}")
 
+    # Firma visible de autoría y revisión = lastReviewed del JSON-LD (scripts/firma.py)
+    try:
+        import firma as _firma
+        for r in _firma.procesar(check=True):
+            fallos.append(f"[firma] {r}: bloque de autoría ausente o con otra fecha — corre: python3 scripts/firma.py")
+    except Exception as e:
+        avisos.append(f"firma no verificada: {e}")
+
     # Duplicados
     for titulo, donde in titles.items():
         if len(donde) > 1:

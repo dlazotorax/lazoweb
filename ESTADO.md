@@ -169,7 +169,7 @@ un `h1`, canonical sin www, 0 JSON-LD inválidos, contenido sin JS, 89 pares FAQ
 |---|---|
 | Nombre | **Dr. David Lazo Pérez** · ORCID `0009-0007-0806-6679` |
 | Indexación bibliográfica | SciELO `Lazo P` · PubMed **`Lazo P D`** · Elsevier `P. David Lazo`. «Lazo D» en PubMed es su hermano **Diego** (no colisionan) |
-| Afiliación vigente | **Clínica Las Condes** (desde ene-2026) + **Hospital Clínico San Borja Arriarán** (desde oct-2022). **MEDS terminó dic-2025** — no presentarla como vigente |
+| Afiliación vigente | **Clínica Las Condes** (desde ene-2026) + **Hospital Clínico San Borja Arriarán** (desde **ago-2023**, confirmado por David el 5-dic-2026; ORCID y Doctoralia dicen 2022). Ninguna página publica la fecha de ingreso. **MEDS terminó dic-2025** — no presentarla como vigente |
 | Formación | Médico-Cirujano PUC (2004) · Cirugía Torácica U. de Chile / INT (2009) · Fellowship Trasplante Pulmonar, H.U. Puerta de Hierro (2010-2011) |
 | Cargos internacionales | **Regente por Chile de WABIP** · Director Depto. Cirugía Torácica **ALAT** (2020-2022) · Director **SER** (2016-2019) |
 | Docencia | Comité Académico subespecialidad Cirugía de Tórax, **U. Finis Terrae** (vigente) · Director de perfeccionamiento, Postgrado U. de Chile, **2014 – nov 2022** (no vigente) |

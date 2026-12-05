@@ -17,19 +17,19 @@ GA4 = re.search(r'<!-- Google Analytics 4.*?\}, true\);\n  </script>\n', V1, re.
 OUT = os.path.join(ROOT, '_design/maquetas/operculo/') if MAQUETA else os.path.join(ROOT, 'dist/rats/operculo-toracico/')
 BASE = 'https://rats.cl/operculo-toracico'
 TODAY = '2026-09-13'
-MODIFIED = {'tratamiento': '2026-10-30'}   # dateModified por página (cambios no clínicos); lastReviewed sigue en TODAY
+MODIFIED = {k: '2026-12-05' for k in ('index','causas','clinica','estudio','tratamiento')}   # dateModified por página (cambios no clínicos: title/H1 5-dic); lastReviewed sigue en TODAY
 ACCENT = '#C4500E'   # naranjo levemente oscuro (David, 8-sep); el lienzo trae #0047FF
 DC = DC.replace('#0047FF', ACCENT).replace('#0047ff', ACCENT)
 
 PAGES = {  # key: (archivo, url, title, description, name, migas)
- 'index': ('index.html', BASE, 'Opérculo torácico: qué es y síndrome · Dr. David Lazo Pérez',
-   'Qué es el opérculo torácico y el síndrome neurogénico, venoso y arterial: anatomía, causas, estudio y resección robótica de la primera costilla.',
+ 'index': ('index.html', BASE, 'Síndrome del opérculo torácico · Dr. David Lazo Pérez',
+   'Síndrome del opérculo torácico neurogénico, venoso y arterial: qué es, anatomía, causas, estudio y resección robótica de la primera costilla.',
    'Síndrome del opérculo torácico: resolución robótica', None),
  'causas': ('causas.html', BASE+'/causas', 'Opérculo torácico: causas · Dr. David Lazo Pérez',
    'Causas del síndrome del opérculo torácico: costilla cervical, primera costilla anómala, bandas de Roos, anomalías musculares y trauma. Dr. David Lazo Pérez.',
    'Causas del síndrome del opérculo torácico', 'Causas'),
  'clinica': ('clinica.html', BASE+'/clinica', 'Opérculo torácico: síntomas y clínica · Dr. David Lazo Pérez',
-   'Clínica del opérculo torácico neurogénico, venoso (Paget-Schroetter) y arterial: síntomas, signos y diagnóstico diferencial. Dr. David Lazo Pérez.',
+   'Síntomas del síndrome del opérculo torácico neurogénico, venoso (Paget-Schroetter) y arterial: signos y diagnóstico diferencial. Dr. David Lazo Pérez.',
    'Clínica del síndrome del opérculo torácico', 'Clínica'),
  'estudio': ('estudio.html', BASE+'/estudio', 'Opérculo torácico: diagnóstico · Dr. David Lazo Pérez',
    'Estudio del opérculo torácico: radiografía, EMG, PVR, Doppler, angioTC o angioRM con maniobras y bloqueo con toxina botulínica. Dr. David Lazo Pérez.',
@@ -40,10 +40,10 @@ PAGES = {  # key: (archivo, url, title, description, name, migas)
 }
 GO = {'goIndex':'index','goCausas':'causas','goClinica':'clinica','goEstudio':'estudio','goTratamiento':'tratamiento'}
 
-# H1 por página (13-sep-2026): cada URL con su propia consulta; la portada conserva el masthead original.
-H1S = {'index': 'Opérculo torácico', 'causas': 'Causas del opérculo torácico',
-       'clinica': 'Síntomas del opérculo torácico', 'estudio': 'Estudio del opérculo torácico',
-       'tratamiento': 'Tratamiento del opérculo torácico'}
+# H1 por página (13-sep-2026; 5-dic-2026: todas nombran el síndrome, que es la consulta de paciente).
+H1S = {'index': 'Síndrome del opérculo torácico', 'causas': 'Causas del síndrome del opérculo torácico',
+       'clinica': 'Síntomas del síndrome del opérculo torácico', 'estudio': 'Estudio del síndrome del opérculo torácico',
+       'tratamiento': 'Tratamiento del síndrome del opérculo torácico'}
 
 # Sinónimos en español, visibles en el texto de la portada (§2); por la regla
 # schema-visible solo se declaran en el alternateName de la portada.

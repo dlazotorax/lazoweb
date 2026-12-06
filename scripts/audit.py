@@ -430,6 +430,14 @@ def auditar(verbose=False):
     except Exception as e:
         avisos.append(f"firma no verificada: {e}")
 
+    # Hoja de espaciado compartida de rats.cl (scripts/espacio.py)
+    try:
+        import espacio as _espacio
+        for r in _espacio.procesar(check=True):
+            fallos.append(f"[espacio] rats/{r}: falta /espacio.css — corre: python3 scripts/espacio.py")
+    except Exception as e:
+        avisos.append(f"espacio no verificado: {e}")
+
     # url única de la entidad = /perfil (scripts/entidad.py)
     try:
         import entidad as _entidad

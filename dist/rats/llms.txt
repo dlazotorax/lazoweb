@@ -45,6 +45,7 @@ o actividad en congresos, la fuente de esta red es el currículum académico del
 - [https://rats.cl/resecciones/lobectomia](https://rats.cl/resecciones/lobectomia): lobectomía pulmonar robótica; indicaciones, técnica y evidencia publicada (Ginsberg 1995, RVlob)
 - [https://rats.cl/esofagectomia](https://rats.cl/esofagectomia): esofagectomía robótica — tiempo torácico en una cirugía conjunta de cirugía digestiva y torácica; técnicas McKeown e Ivor Lewis, videos propios y evidencia publicada (ROBOT, RAMIE, ICAN, UGIRA)
 - [https://rats.cl/tumores-mediastino](https://rats.cl/tumores-mediastino): tumores de mediastino — compartimentos anterosuperior, medio y posterior, resección robótica de tumores del mediastino anterosuperior y posterior, timectomía por tumores tímicos o miastenia gravis y evidencia publicada (MGTX, NCDB, series robóticas)
+- [https://rats.cl/timectomia-miastenia](https://rats.cl/timectomia-miastenia): timectomía robótica subxifoidea en miastenia gravis generalizada con anticuerpos contra el receptor de acetilcolina; indicaciones según el consenso internacional 2016 y 2020, preparación con el neurólogo y postoperatorio y preguntas frecuentes
 
 
 ## Sitios de la red, por tema

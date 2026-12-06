@@ -215,7 +215,7 @@ s_ant = (P("El timo ocupa el mediastino anterosuperior. La timectomía, extirpac
  ]) +
  columna("Miastenia gravis", "Con o sin timoma", [
    "En la miastenia gravis generalizada con anticuerpos contra el receptor de acetilcolina, sin timoma, la timectomía más prednisona mejoró la evolución a 3 años frente a prednisona sola en un ensayo aleatorizado (MGTX)" + sup(3) + ".",
-   "La cirugía se planifica con el neurólogo y se programa con la enfermedad estable.",
+   'Indicaciones, evidencia, preparación con el neurólogo y postoperatorio: <a href="/timectomia-miastenia">timectomía robótica en miastenia gravis</a>.',
  ]) +
  '      </div>\n' +
  '      <h3 style="' + H3 + ';margin-top:22px">Timectomía extendida</h3>\n' +

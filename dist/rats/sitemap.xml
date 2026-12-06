@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://rats.cl/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/" />
@@ -122,10 +122,17 @@
   </url>
   <url>
     <loc>https://rats.cl/tumores-mediastino</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/tumores-mediastino" />
+  </url>
+  <url>
+    <loc>https://rats.cl/timectomia-miastenia</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/timectomia-miastenia" />
   </url>
 
 </urlset>

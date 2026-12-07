@@ -106,6 +106,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
   un HTML: `python3 scripts/lastmod.py` antes de commitear.
 - **`scripts/firma.py`** escribe el bloque visible de autoría y revisión (fecha = `lastReviewed` del JSON-LD) antes del `<footer>`. **Correrlo tras regenerar cualquier página desde `_design/`** (los generadores no lo incluyen); `audit.py` falla si falta o la fecha no coincide. Para cambiar la fecha visible, cambiar `lastReviewed` y correr el script.
 - **`scripts/entidad.py`** fija `"url": "https://cirugiatoracica.cl/perfil"` en todos los nodos `Physician` del `@id` canónico (antes había 16 variantes). Correrlo, igual que `firma.py`, tras regenerar páginas desde `_design/`; `audit.py` lo verifica. Las fotos (`image`) **se dejan como están** por decisión de David (5-dic-2026): unificarlas obligaría a cambiar fotos visibles.
+- **`scripts/youtube.py`** pone el canal de YouTube (`https://www.youtube.com/@david-lazo-torax`) en `sameAs` y como enlace visible junto a cada enlace al Instagram personal (52 páginas). Correrlo, igual que `firma.py`, tras regenerar páginas desde `_design/`; `audit.py` lo verifica.
 - **Clon superficial:** `lastmod.py` da desfases falsos con `--depth` corto; `git fetch --depth=1000 origin main` antes de auditar.
 - **Opérculo:** la fuente es `_design/maquetas/operculo/_build/lienzo-design-v2.dc.html`; se regenera con
   `python3 _design/maquetas/operculo/_build/convert_dc.py --publicar`. **No editar los HTML generados.**
@@ -133,7 +134,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 | broncoscopia.cl | 3 | Dual |
 | hiperhidrosis.cl | 16 | Pacientes |
 | videotoracoscopia.cl | 2 (`/` + `/cirugia-nodulo-pulmonar`, 27-oct-2026) | VATS |
-| vats.cl · cirugiadetorax.cl | 308 → videotoracoscopia.cl · 308 → cirugiatoracica.cl | Redirects |
+| vats.cl · cirugiadetorax.cl | 308 → videotoracoscopia.cl · 308 → cirugiatoracica.cl | Redirects (vats: `permanent: true` en `dist/vats/vercel.json`, conserva la ruta; comprobado en navegador 7-dic-2026) |
 
 **50 páginas** (desde 15-nov-2026). Auditoría en producción (20-sep-2026): 39/39 limpias — sitemaps cuadran, UTF-8 sin BOM,
 un `h1`, canonical sin www, 0 JSON-LD inválidos, contenido sin JS, 89 pares FAQ todos visibles,
@@ -199,6 +200,7 @@ un `h1`, canonical sin www, 0 JSON-LD inválidos, contenido sin JS, 89 pares FAQ
   Duplicado vacío: `/in/david-lazo-272a82317/`. La sesión de Chrome de David abre el **duplicado**.
 - Doctoralia: `/perfil/david-rene-lazo-perez-3` (la completa, 0 opiniones) y `/perfil/david-rene-lazo-perez`
   (antigua, 1 opinión). **Total 1, no 58** (dato de origen desconocido: no reusar).
+- YouTube **`@david-lazo-torax`** («Dr. David Lazo Pérez», ID `UCqKkHl260shRfs6qyiD4jLg`; verificado 7-dic-2026: aloja los Shorts de opérculo RATS, timectomías, esofagectomías, resecciones e ICG que incrusta rats.cl). En `sameAs` y visible desde 7-dic-2026. Videos de nódulos, segmentectomía y esofagectomías restringidos por edad. Canal del sitio hiperhidrosis: `@hiperhidrosiscl`.
 - Instagram `@dr.david.lazo.p` (Metricool brand `6878090`). Cuenta del sitio: `@hiperhidrosis.cl`.
 - Search Console: `dr.david.lazo@gmail.com`, que hoy es **`authuser=0`** (`dlazo.torax@` no tiene acceso).
 

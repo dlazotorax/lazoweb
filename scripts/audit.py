@@ -438,6 +438,14 @@ def auditar(verbose=False):
     except Exception as e:
         avisos.append(f"espacio no verificado: {e}")
 
+    # Canal de YouTube junto al Instagram, en sameAs y visible (scripts/youtube.py)
+    try:
+        import youtube as _youtube
+        for r in _youtube.procesar(check=True):
+            fallos.append(f"[youtube] {r}: Instagram sin el canal de YouTube a su lado — corre: python3 scripts/youtube.py")
+    except Exception as e:
+        avisos.append(f"youtube no verificado: {e}")
+
     # url única de la entidad = /perfil (scripts/entidad.py)
     try:
         import entidad as _entidad

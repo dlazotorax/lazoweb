@@ -446,6 +446,14 @@ def auditar(verbose=False):
     except Exception as e:
         avisos.append(f"youtube no verificado: {e}")
 
+    # Ítem de Wikidata en sameAs (junto al ORCID) y visible en /perfil y /cv (scripts/wikidata.py)
+    try:
+        import wikidata as _wikidata
+        for r in _wikidata.procesar(check=True):
+            fallos.append(f"[wikidata] {r}: falta el ítem de Wikidata — corre: python3 scripts/wikidata.py")
+    except Exception as e:
+        avisos.append(f"wikidata no verificado: {e}")
+
     # url única de la entidad = /perfil (scripts/entidad.py)
     try:
         import entidad as _entidad

@@ -45,32 +45,38 @@ FAQ = [
      "diagnósticos y terapéuticos."),
 ]
 
-EVID = [
-    ("Folch et al., NAVIGATE (2019)", "1.215 pacientes, 29 centros",
-     "Navegación electromagnética (fluoroscopía en 91 %, EBUS radial en 57 %)",
-     "Rendimiento diagnóstico a 12 meses 73 %", "Neumotórax grado ≥2: 2,9 %",
-     "https://doi.org/10.1016/j.jtho.2018.11.013", "J Thorac Oncol 2019;14(3):445-58"),
-    ("Kops et al. (2023)", "95 estudios, 10.682 nódulos", "Metaanálisis de broncoscopía con navegación",
-     "70,9 % global; 77,5 % con técnicas que suman imagen avanzada (CBCT, entre otras) frente a 68,8 %",
-     "Neumotórax 2,5 %", "https://doi.org/10.1016/j.lungcan.2023.107196", "Lung Cancer 2023;180:107196"),
-    ("Pritchett et al. (2018)", "75 pacientes, 93 lesiones",
-     "Navegación electromagnética + CBCT + fluoroscopía aumentada", "Rendimiento por lesión 83,7 %",
-     "Neumotórax 4 %", "https://doi.org/10.1097/LBR.0000000000000536",
-     "J Bronchology Interv Pulmonol 2018;25(4):274-82"),
-    ("Cicenia et al. (2021)", "55 pacientes, multicéntrico",
-     "Fluoroscopía aumentada con confirmación por EBUS radial",
-     "Localización 93 %; rendimiento el día del procedimiento 75,4 %", "—",
-     "https://doi.org/10.1097/LBR.0000000000000722", "J Bronchology Interv Pulmonol 2021;28(2):116-23"),
-    ("Sryma et al. (2023)", "9 estudios, 300 pacientes", "Metaanálisis de criobiopsia transbronquial guiada por EBUS radial en lesiones periféricas",
-     "Rendimiento 77 % (pinza 72 %)", "Complicaciones mayores 1,8 %",
-     "https://doi.org/10.1016/j.pulmoe.2020.12.006", "Pulmonology 2023;29(1):50-64"),
-    ("Giri et al. (2022)", "39 estudios, 3.586 biopsias", "Metaanálisis de criobiopsia frente a pinza",
-     "En lesiones periféricas, mayor rendimiento con criobiopsia (OR 1,70) y muestras de mayor tamaño",
-     "Más sangrado moderado a grave (OR 2,17); neumotórax sin diferencia",
-     "https://doi.org/10.3389/fmed.2022.840702", "Front Med 2022;9:840702"),
-    ("Ali et al. (2017)", "57 estudios, 7.872 lesiones", "Metaanálisis de EBUS radial",
-     "Rendimiento 70,6 %; mayor en lesiones >2 cm y con signo del bronquio",
-     "Complicaciones 2,8 %", "https://doi.org/10.1111/resp.12980", "Respirology 2017;22(3):443-53"),
+REFS = [
+    ("Gould MK, Donington J, Lynch WR, et al. Evaluation of individuals with pulmonary nodules: when is it lung cancer? "
+     "Diagnosis and management of lung cancer, 3rd ed: American College of Chest Physicians evidence-based clinical "
+     "practice guidelines. Chest. 2013;143(5 Suppl):e93S-e120S.", "https://doi.org/10.1378/chest.12-2351"),
+    ("Lentz RJ, Frederick-Dyer K, Planz VB, et al. Navigational bronchoscopy or transthoracic needle biopsy for lung "
+     "nodules. N Engl J Med. 2025;392(21):2100-12.", "https://doi.org/10.1056/NEJMoa2414059"),
+    ("Folch EE, Pritchett MA, Nead MA, et al. Electromagnetic navigation bronchoscopy for peripheral pulmonary lesions: "
+     "one-year results of the prospective, multicenter NAVIGATE study. J Thorac Oncol. 2019;14(3):445-58.",
+     "https://doi.org/10.1016/j.jtho.2018.11.013"),
+    ("Kops SEP, Heus P, Korevaar DA, et al. Diagnostic yield and safety of navigation bronchoscopy: a systematic review "
+     "and meta-analysis. Lung Cancer. 2023;180:107196.", "https://doi.org/10.1016/j.lungcan.2023.107196"),
+    ("Pritchett MA, Schampaert S, de Groot JAH, et al. Cone-beam CT with augmented fluoroscopy combined with "
+     "electromagnetic navigation bronchoscopy for biopsy of pulmonary nodules. J Bronchology Interv Pulmonol. "
+     "2018;25(4):274-82.", "https://doi.org/10.1097/LBR.0000000000000536"),
+    ("Cicenia J, Bhadra K, Sethi S, et al. Augmented fluoroscopy: a new and novel navigation platform for peripheral "
+     "bronchoscopy. J Bronchology Interv Pulmonol. 2021;28(2):116-23.", "https://doi.org/10.1097/LBR.0000000000000722"),
+    ("Ali MS, Trick W, Mba BI, et al. Radial endobronchial ultrasound for the diagnosis of peripheral pulmonary "
+     "lesions: a systematic review and meta-analysis. Respirology. 2017;22(3):443-53.", "https://doi.org/10.1111/resp.12980"),
+    ("Sryma PB, Mittal S, Madan NK, et al. Efficacy of radial endobronchial ultrasound (R-EBUS) guided transbronchial "
+     "cryobiopsy for peripheral pulmonary lesions (PPLs): a systematic review and meta-analysis. Pulmonology. "
+     "2023;29(1):50-64.", "https://doi.org/10.1016/j.pulmoe.2020.12.006"),
+    ("Giri M, Huang G, Puri A, et al. Efficacy and safety of cryobiopsy vs. forceps biopsy for interstitial lung "
+     "diseases, lung tumors, and peripheral pulmonary lesions: an updated systematic review and meta-analysis. "
+     "Front Med (Lausanne). 2022;9:840702.", "https://doi.org/10.3389/fmed.2022.840702"),
+]
+
+COMP = [
+    ("Precisión diagnóstica confirmada a 12 meses", "79,0 % (94/119)", "73,6 % (81/110)", "2"),
+    ("Neumotórax", "3,3 % (4/121)", "28,3 % (32/113)", "2"),
+    ("Neumotórax con drenaje u hospitalización", "0,8 % (1/121)", "11,5 % (13/113)", "2"),
+    ("Etapificación del mediastino (EBUS) en la misma anestesia", "Sí", "No", ""),
+    ("Vía de acceso", "Por los bronquios, sin atravesar la pleura", "Punción a través de la pared torácica y la pleura", ""),
 ]
 
 ICO = {
@@ -86,13 +92,22 @@ def adv(icon, h, p):
             f'<p>{p}</p></div></div>')
 
 
-def evid_rows():
+def sup(n):
+    n = str(n)
+    return f'<sup><a href="#ref-{n.split(",")[0]}" style="text-decoration:none">{n}</a></sup>'
+
+
+def comp_rows():
     out = []
-    for est, n, mod, res, seg, doi, cita in EVID:
-        out.append(f'<tr><td><a href="{doi}" target="_blank" rel="noopener">{est}</a><br>'
-                   f'<span style="font-size:.75rem;color:var(--muted)">{cita}</span></td>'
-                   f'<td>{n}</td><td>{mod}</td><td>{res}</td><td>{seg}</td></tr>')
+    for fila, endo, tt, ref in COMP:
+        r = sup(ref) if ref else ""
+        out.append(f'<tr><td><strong>{fila}</strong>{r}</td><td>{endo}</td><td>{tt}</td></tr>')
     return "\n".join(out)
+
+
+def refs_html():
+    return "\n".join(f'<li id="ref-{k}" style="margin:0 0 .45rem">{t} <a href="{d}" target="_blank" rel="noopener">{d.replace("https://doi.org/", "doi:")}</a></li>'
+                     for k, (t, d) in enumerate(REFS, 1))
 
 
 def faq_html():
@@ -133,8 +148,9 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
         <a class="sidebar-item" href="#tecnica"><span class="sidebar-dot"></span> Cómo se realiza</a>
         <a class="sidebar-sub" href="#tecnica">Criobiopsia del nódulo</a>
         <a class="sidebar-item" href="#despues"><span class="sidebar-dot"></span> Después de la biopsia</a>
-        <a class="sidebar-item" href="#evidencia"><span class="sidebar-dot"></span> Evidencia</a>
+        <a class="sidebar-item" href="#evidencia"><span class="sidebar-dot"></span> Endoscópica o transtorácica</a>
         <a class="sidebar-item" href="#preguntas"><span class="sidebar-dot"></span> Preguntas frecuentes</a>
+        <a class="sidebar-item" href="#referencias"><span class="sidebar-dot"></span> Referencias</a>
       </div>
     </aside>
 
@@ -154,7 +170,7 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
         <p class="sec-eyebrow"><span class="sec-eyebrow-num">2</span> Indicación</p>
         <h2 class="sec-h2">Cuándo se indica</h2>
         <p class="sec-lead">
-          La guía del American College of Chest Physicians propone decidir según la probabilidad de cáncer, la información que aportan las imágenes, los riesgos de cada alternativa y la preferencia del paciente.
+          La guía del American College of Chest Physicians propone decidir según la probabilidad de cáncer, la información que aportan las imágenes, los riesgos de cada alternativa y la preferencia del paciente.{sup(1)}
         </p>
         <div class="adv-list">
           {adv("nav", "Nódulo sospechoso fuera del alcance convencional", "Lesión periférica cuya probabilidad de cáncer justifica obtener tejido antes de decidir el tratamiento.")}
@@ -162,7 +178,6 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
           {adv("ct", "Paciente con riesgo quirúrgico o de biopsia percutánea", "Cuando la función pulmonar, el enfisema o la ubicación del nódulo hacen preferible una vía endoscópica.")}
           {adv("fl", "Diagnóstico y etapificación en una sola anestesia", "La biopsia del nódulo y el EBUS del mediastino pueden realizarse en el mismo procedimiento diagnóstico.")}
         </div>
-        <p style="font-size:.8rem;color:var(--muted);margin-top:1rem">Referencia: Gould MK et al. Evaluation of individuals with pulmonary nodules: when is it lung cancer? Chest 2013;143(5 Suppl):e93S-e120S. <a href="https://doi.org/10.1378/chest.12-2351" target="_blank" rel="noopener">doi:10.1378/chest.12-2351</a></p>
       </section>
 
       <section class="sec" id="tecnica">
@@ -172,14 +187,14 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
           Se combinan cuatro tecnologías para llegar al nódulo, confirmar la posición y corregirla; luego se toma la muestra.
         </p>
         <div class="adv-list">
-          {adv("nav", "1 · Navegación electromagnética", "Sobre la tomografía del paciente se planifica la ruta bronquial hasta el nódulo. Durante la broncoscopía, un campo electromagnético localiza la punta del catéter y la guía por esa ruta.")}
-          {adv("us", "2 · EBUS radial", "Una sonda de ultrasonido en miniatura, introducida por el catéter, muestra si el instrumento quedó dentro del nódulo o junto a él antes de tomar la muestra.")}
-          {adv("ct", "3 · CBCT en pabellón", "Un arco en C gira alrededor del paciente y reconstruye una imagen tridimensional del tórax con el broncoscopio ya dentro. Muestra la anatomía tal como está en ese momento y permite corregir la posición.")}
-          {adv("fl", "4 · Fluoroscopía aumentada", "El nódulo, segmentado en la imagen tridimensional, se proyecta sobre la fluoroscopía en tiempo real. Los instrumentos se dirigen hacia una lesión que en la radiografía simple no siempre se ve.")}
+          {adv("nav", "1 · Navegación electromagnética", "Sobre la tomografía del paciente se planifica la ruta bronquial hasta el nódulo. Durante la broncoscopía, un campo electromagnético localiza la punta del catéter y la guía por esa ruta." + sup(3))}
+          {adv("us", "2 · EBUS radial", "Una sonda de ultrasonido en miniatura, introducida por el catéter, muestra si el instrumento quedó dentro del nódulo o junto a él antes de tomar la muestra." + sup(7))}
+          {adv("ct", "3 · CBCT en pabellón", "Un arco en C gira alrededor del paciente y reconstruye una imagen tridimensional del tórax con el broncoscopio ya dentro. Muestra la anatomía tal como está en ese momento y permite corregir la posición." + sup("4,5"))}
+          {adv("fl", "4 · Fluoroscopía aumentada", "El nódulo, segmentado en la imagen tridimensional, se proyecta sobre la fluoroscopía en tiempo real. Los instrumentos se dirigen hacia una lesión que en la radiografía simple no siempre se ve." + sup("5,6"))}
         </div>
         <h3 style="font-size:1.15rem;font-weight:800;margin:2rem 0 .5rem">Criobiopsia del nódulo</h3>
         <p>Con la posición confirmada, en nuestra práctica siempre que la lesión lo permite se obtiene una <strong>criobiopsia</strong>: una criosonda introducida hasta el nódulo congela el tejido y lo extrae en un solo fragmento, de mayor tamaño que el que se obtiene con pinza. Se complementa con pinza, aguja o cepillo según el caso. La técnica de la criosonda se describe en <a href="/intervencional#crioterapia">crioterapia</a>.</p>
-        <p>En los metaanálisis, la criobiopsia de lesiones periféricas obtiene muestras más grandes y un rendimiento igual o mayor que la pinza, con más sangrado moderado y sin diferencia en neumotórax (ver evidencia).</p>
+        <p>En los metaanálisis, la criobiopsia de lesiones periféricas obtiene muestras más grandes y un rendimiento igual o mayor que la pinza, con más sangrado moderado y sin diferencia en neumotórax.{sup("8,9")}</p>
         <p>Cuando corresponde, en la misma anestesia se estudian los ganglios del mediastino con EBUS.</p>
       </section>
 
@@ -195,22 +210,32 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
 
       <section class="sec" id="evidencia">
         <p class="sec-eyebrow"><span class="sec-eyebrow-num">5</span> Evidencia</p>
-        <h2 class="sec-h2">Evidencia</h2>
+        <h2 class="sec-h2">Biopsia endoscópica frente a biopsia transtorácica</h2>
+        <p class="sec-lead">
+          El ensayo aleatorizado VERITAS comparó ambas vías en nódulos periféricos de 10 a 30 mm con riesgo intermedio o alto: la broncoscopía con navegación fue no inferior en precisión diagnóstica y tuvo menos neumotórax.{sup(2)}
+        </p>
         <div style="overflow-x:auto">
           <table class="crio-ev-table">
-            <thead><tr><th>Estudio (año)</th><th>N</th><th>Modalidad</th><th>Resultado principal</th><th>Seguridad</th></tr></thead>
+            <thead><tr><th>Resultado</th><th>Broncoscopía con navegación</th><th>Punción transtorácica guiada por TAC</th></tr></thead>
             <tbody>
-{evid_rows()}
+{comp_rows()}
             </tbody>
           </table>
         </div>
-        <p style="font-size:.8rem;color:var(--muted);margin-top:.75rem">El rendimiento diagnóstico varía según el tamaño del nódulo, la presencia de un bronquio que llega a la lesión y la definición usada en cada estudio.</p>
+        <p style="font-size:.8rem;color:var(--muted);margin-top:.75rem">Diferencia en precisión diagnóstica: 5,4 puntos porcentuales (IC 95 % −6,5 a 17,2); no inferioridad p = 0,003, superioridad p = 0,17.{sup(2)} El rendimiento de la vía endoscópica aumenta al sumar imagen en el pabellón{sup("4,5")} y es mayor en lesiones de más de 2 cm y con un bronquio que llega a ellas.{sup(7)}</p>
       </section>
 
       <section class="sec sec-alt" id="preguntas">
         <p class="sec-eyebrow"><span class="sec-eyebrow-num">6</span> Preguntas</p>
         <h2 class="sec-h2">Preguntas frecuentes</h2>
 {faq_html()}
+      </section>
+
+      <section class="sec" id="referencias">
+        <h2 class="sec-h2" style="font-size:1.4rem">Referencias</h2>
+        <ol style="font-size:.82rem;line-height:1.55;padding-left:1.2rem;margin-top:1rem">
+{refs_html()}
+        </ol>
       </section>
 
     </div>

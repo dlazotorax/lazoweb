@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://broncoscopia.cl/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://broncoscopia.cl/" />
@@ -20,10 +20,18 @@
 
   <url>
     <loc>https://broncoscopia.cl/intervencional</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://broncoscopia.cl/intervencional" />
+  </url>
+
+  <url>
+    <loc>https://broncoscopia.cl/navegacion</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://broncoscopia.cl/navegacion" />
   </url>
 
 </urlset>

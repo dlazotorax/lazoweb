@@ -18,7 +18,7 @@ SRC, DST = sys.argv[1], sys.argv[2]
 URL = "https://broncoscopia.cl/navegacion"
 FECHA = "2026-12-09"
 TITLE = "Biopsia de nódulo por navegación · Dr. David Lazo Pérez"
-DESC = ("Biopsia de nódulo pulmonar periférico por broncoscopía con navegación electromagnética, "
+DESC = ("Criobiopsia de nódulo pulmonar periférico guiada por navegación electromagnética, "
         "EBUS radial, CBCT y fluoroscopía aumentada. Dr. David Lazo Pérez.")
 H1 = "Biopsia de nódulo pulmonar <em>por navegación broncoscópica</em>"
 
@@ -37,7 +37,8 @@ FAQ = [
     ("¿Qué riesgos tiene?",
      "Los más frecuentes son el neumotórax y el sangrado bronquial. En el estudio multicéntrico NAVIGATE "
      "(1.215 pacientes), el neumotórax que requirió hospitalización o drenaje ocurrió en el 2,9 % y el "
-     "sangrado de grado 2 o mayor en el 1,5 %."),
+     "sangrado de grado 2 o mayor en el 1,5 %. La criobiopsia se asocia a más sangrado moderado que la "
+     "biopsia con pinza, sin diferencia en neumotórax."),
     ("¿Qué pasa si la biopsia no es concluyente?",
      "Una biopsia sin diagnóstico no descarta cáncer. Según el caso, se repite el procedimiento, se indica "
      "una biopsia percutánea, un control con tomografía o la resección quirúrgica del nódulo con fines "
@@ -60,6 +61,13 @@ EVID = [
      "Fluoroscopía aumentada con confirmación por EBUS radial",
      "Localización 93 %; rendimiento el día del procedimiento 75,4 %", "—",
      "https://doi.org/10.1097/LBR.0000000000000722", "J Bronchology Interv Pulmonol 2021;28(2):116-23"),
+    ("Sryma et al. (2023)", "9 estudios, 300 pacientes", "Metaanálisis de criobiopsia transbronquial guiada por EBUS radial en lesiones periféricas",
+     "Rendimiento 77 % (pinza 72 %)", "Complicaciones mayores 1,8 %",
+     "https://doi.org/10.1016/j.pulmoe.2020.12.006", "Pulmonology 2023;29(1):50-64"),
+    ("Giri et al. (2022)", "39 estudios, 3.586 biopsias", "Metaanálisis de criobiopsia frente a pinza",
+     "En lesiones periféricas, mayor rendimiento con criobiopsia (OR 1,70) y muestras de mayor tamaño",
+     "Más sangrado moderado a grave (OR 2,17); neumotórax sin diferencia",
+     "https://doi.org/10.3389/fmed.2022.840702", "Front Med 2022;9:840702"),
     ("Ali et al. (2017)", "57 estudios, 7.872 lesiones", "Metaanálisis de EBUS radial",
      "Rendimiento 70,6 %; mayor en lesiones >2 cm y con signo del bronquio",
      "Complicaciones 2,8 %", "https://doi.org/10.1111/resp.12980", "Respirology 2017;22(3):443-53"),
@@ -102,13 +110,14 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
       <p class="hero-eyebrow">Diagnóstico del nódulo periférico · Dr. David Lazo Pérez</p>
       <h1 class="hero-h1">{H1}</h1>
       <p class="hero-sub">
-        Los nódulos de la periferia del pulmón suelen quedar fuera del alcance de la broncoscopía convencional. La navegación guía los instrumentos por los bronquios hasta la lesión y la imagen en el pabellón confirma que la muestra se toma desde dentro de ella.
+        Los nódulos de la periferia del pulmón suelen quedar fuera del alcance de la broncoscopía convencional. La navegación guía los instrumentos por los bronquios hasta la lesión, la imagen en el pabellón confirma que la muestra se toma desde dentro de ella y, siempre que es posible, la muestra se obtiene por criobiopsia.
       </p>
       <div class="hero-chips">
         <span class="hero-chip on">Navegación electromagnética</span>
         <span class="hero-chip on">EBUS radial</span>
         <span class="hero-chip on">CBCT en pabellón</span>
         <span class="hero-chip on">Fluoroscopía aumentada</span>
+        <span class="hero-chip on">Criobiopsia</span>
       </div>
     </div>
   </section>
@@ -122,6 +131,7 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
         <a class="sidebar-item active" href="#nodulo"><span class="sidebar-dot"></span> El nódulo periférico</a>
         <a class="sidebar-item" href="#indicaciones"><span class="sidebar-dot"></span> Cuándo se indica</a>
         <a class="sidebar-item" href="#tecnica"><span class="sidebar-dot"></span> Cómo se realiza</a>
+        <a class="sidebar-sub" href="#tecnica">Criobiopsia del nódulo</a>
         <a class="sidebar-item" href="#despues"><span class="sidebar-dot"></span> Después de la biopsia</a>
         <a class="sidebar-item" href="#evidencia"><span class="sidebar-dot"></span> Evidencia</a>
         <a class="sidebar-item" href="#preguntas"><span class="sidebar-dot"></span> Preguntas frecuentes</a>
@@ -159,7 +169,7 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
         <p class="sec-eyebrow"><span class="sec-eyebrow-num">3</span> Técnica</p>
         <h2 class="sec-h2">Cómo se realiza</h2>
         <p class="sec-lead">
-          Se combinan cuatro tecnologías. Cada una resuelve una parte del problema: llegar, confirmar y corregir.
+          Se combinan cuatro tecnologías para llegar al nódulo, confirmar la posición y corregirla; luego se toma la muestra.
         </p>
         <div class="adv-list">
           {adv("nav", "1 · Navegación electromagnética", "Sobre la tomografía del paciente se planifica la ruta bronquial hasta el nódulo. Durante la broncoscopía, un campo electromagnético localiza la punta del catéter y la guía por esa ruta.")}
@@ -167,7 +177,10 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
           {adv("ct", "3 · CBCT en pabellón", "Un arco en C gira alrededor del paciente y reconstruye una imagen tridimensional del tórax con el broncoscopio ya dentro. Muestra la anatomía tal como está en ese momento y permite corregir la posición.")}
           {adv("fl", "4 · Fluoroscopía aumentada", "El nódulo, segmentado en la imagen tridimensional, se proyecta sobre la fluoroscopía en tiempo real. Los instrumentos se dirigen hacia una lesión que en la radiografía simple no siempre se ve.")}
         </div>
-        <p>Con la posición confirmada se toman muestras con pinza, aguja o cepillo, según la lesión. Cuando corresponde, en la misma anestesia se estudian los ganglios del mediastino con EBUS.</p>
+        <h3 style="font-size:1.15rem;font-weight:800;margin:2rem 0 .5rem">Criobiopsia del nódulo</h3>
+        <p>Con la posición confirmada, en nuestra práctica siempre que la lesión lo permite se obtiene una <strong>criobiopsia</strong>: una criosonda introducida hasta el nódulo congela el tejido y lo extrae en un solo fragmento, de mayor tamaño que el que se obtiene con pinza. Se complementa con pinza, aguja o cepillo según el caso. La técnica de la criosonda se describe en <a href="/intervencional#crioterapia">crioterapia</a>.</p>
+        <p>En los metaanálisis, la criobiopsia de lesiones periféricas obtiene muestras más grandes y un rendimiento igual o mayor que la pinza, con más sangrado moderado y sin diferencia en neumotórax (ver evidencia).</p>
+        <p>Cuando corresponde, en la misma anestesia se estudian los ganglios del mediastino con EBUS.</p>
       </section>
 
       <section class="sec sec-alt" id="despues">

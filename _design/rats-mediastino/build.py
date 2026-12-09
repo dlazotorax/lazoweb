@@ -3,7 +3,7 @@
 import sys, re, json
 src = open(sys.argv[1], encoding='utf-8').read()
 URL = "https://rats.cl/tumores-mediastino"
-TITLE = "Tumores de mediastino y timectomía robótica · Dr. David Lazo"
+TITLE = "Tumores de mediastino y timectomía · Dr. David Lazo Pérez"
 DESC = ("Cirugía robótica de tumores de mediastino anterosuperior y posterior, y timectomía "
         "por timoma o miastenia gravis: técnica y evidencia publicada.")
 FECHA = "2026-11-16"

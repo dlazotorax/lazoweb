@@ -80,6 +80,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 | **Nombre visible: siempre «Dr. David Lazo Pérez»** en títulos, metas, marca, pies, FAQ y `alt`. «el Dr. Lazo» solo como segunda mención en prosa; donde aparece, el `Physician` lleva `"alternateName": "Dr. Lazo"`. Fuentes generadas (opérculo, hiperhidrosis, cancerpulmonar F2) corregidas en `_design/` | 20-oct-2026 |
 | broncoscopia.cl: **tipografía y paleta del hub** (Red Hat Display + JetBrains Mono para etiquetas; azul `#1F6FEB`, grafito `#0E1012`, gris `#F4F4F4`). Estructura, fotos y texto sin cambios. Se aplicó con `retipo.py` (copia en la carpeta local `maqueta-broncoscopia/sitio-actual-tipo-a/`). Las maquetas de rediseño A-F de esa carpeta quedaron descartadas | 21-oct-2026 |
 | **cancerpulmonar: «más del 60 %» (portada y `/sobrevida`) se queda tal cual**, sin fuente, por decisión de David. Fuente candidata ofrecida y descartada: González R, Rev Med Chil 2022;150(1):7-16 (un centro, CPCNP III+IV 86 %). No reproponer | 9-dic-2026 |
+| **hiperhidrosis.cl congelado** hasta que se cierre el convenio: solo mantención técnica, sin páginas nuevas ni reescrituras. Se reabre con la sección de cobertura | 9-dic-2026 |
 | **Barra de red sin hiperhidrosis.cl en cancerpulmonar, broncoscopia y rats** (barra superior y pie; opérculo vía su fuente en `_design/`). Se mantiene en el hub y en videotoracoscopia.cl («no es solo cáncer»). `sameAs` sin cambios. Interlinking contextual: rats.cl → cancerpulmonar `/tratamiento` y `/nodulo-pulmonar`, videotoracoscopia, broncoscopia `/ebus`. Frase «mayor experiencia en EBUS en Chile» de rats.cl se mantiene por decisión de David | 31-oct-2026 |
 
 ---
@@ -284,7 +285,6 @@ que el resto es lento.
 | 2 | **CTR:** `title`/`description` de cancerpulmonar `/sobrevida`, broncoscopia `/ebus`, videotoracoscopia `/` y rats `/operculo-toracico` (página 1, 200+ impr, 0-2 clics). Maqueta para David antes de publicar | Medición 22-oct. Absorbe el antiguo nº 5 y nº 6 |
 | 2b | Próxima medición IA: Modo IA y Gemini **sin sesión**. Gemini con el panel oculto tarda 2-3 min/respuesta y parte del texto va en nodos que `innerText` de `main` no lee: recorrer shadow DOM | |
 | 3 | **cancerpulmonar.cl:** FAQ publicadas el 4-sep (7 páginas) y aun así no citado. Propuesta: preguntas quirúrgicas que solo responde un cirujano torácico (operabilidad, lobectomía vs segmentectomía, VATS/RATS en cáncer, recuperación, EBUS en la decisión). Con bibliografía y validación de David | Borrador por hacer |
-| 4 | **hiperhidrosis.cl:** decidir si se invierte. Si sí: páginas por **tratamiento** (toxina botulínica, iontoforesis, medicación oral), reescribir `/hiperhidrosis-localizada-leve/` y pasar los 7 posts 2020-21 a registro sobrio (tutean y exclaman). **No ampliar** `/blog/`, `/test…/`, `/`, ni los posts de SC y rubor (§1.4) | Decisión de David |
 | 5 | `videotoracoscopia.cl` portada: sin `FAQPage` (la subpágina `/cirugia-nodulo-pulmonar` ya lo tiene) | |
 | 7 | `/rats-vs-vats` — contenido nuevo | |
 | 8 | Acordeón de FAQ en `rubor-facial-patologico` (tiene `FAQPage` visible, falta la interfaz) | |

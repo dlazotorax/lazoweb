@@ -1,6 +1,6 @@
 # ESTADO — Red web Dr. David Lazo Pérez
 
-> **Última actualización: 8 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
+> **Última actualización: 15 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
 > métricas vigentes y pendientes. Todo lo narrativo (sesiones, razonamientos, cómo se llegó a cada
 > dato) está en **`ESTADO-historico.md`**; la versión larga de este archivo, tal como estaba al
 > 22-sep-2026, está al final de ese histórico.
@@ -50,6 +50,8 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 
 | Decisión | Fecha |
 |---|---|
+| **Sin «el cirujano con mayor experiencia en EBUS en Chile»** en broncoscopia.cl (4 páginas), cancerpulmonar.cl y `/perfil`: ahora «realiza EBUS desde 2010 (+3.200)». **rats.cl portada queda como está** (incluida esa frase y el párrafo de RATS), por decisión de David | 15-dic-2026 |
+| broncoscopia.cl **/navegacion** (biopsia de nódulo periférico: navegación electromagnética, EBUS radial, CBCT, fluoroscopía aumentada, criobiopsia; cuadro VERITAS; FAQ en acordeón). Fuente: `_design/broncoscopia-navegacion/build.py`. Diagnóstico y cirugía en tiempos distintos. Fotos: no difuminar monitores; quitar datos de paciente recortando | 15-dic-2026 |
 | **NO pedir backlinks a sociedades científicas ni instituciones** (WABIP, SOCICH, Finis Terrae, HCSBA ni otra). Que una sociedad enlace a un médico es recomendarlo, y es impropio. **No reproponer en ninguna forma** (ni correos, ni plantillas, ni «notas institucionales») | 20-sep-2026 |
 | **No desmentir la nota de FALP** («primera cirugía robótica de tórax del país», 2022). Cronología real en el doc del Project `cronologia-robotica-toracica-chile.md` | 20-sep-2026 |
 | **No consolidar los seis dominios en uno.** rats.cl (menos páginas) es el que mejor rankea: la variable es la competencia de la consulta, no la arquitectura | 24-ago-2026 |

@@ -192,6 +192,16 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
           {adv("ct", "3 · CBCT en pabellón", "Un arco en C gira alrededor del paciente y reconstruye una imagen tridimensional del tórax con el broncoscopio ya dentro. Muestra la anatomía tal como está en ese momento y permite corregir la posición." + sup("4,5"))}
           {adv("fl", "4 · Fluoroscopía aumentada", "El nódulo, segmentado en la imagen tridimensional, se proyecta sobre la fluoroscopía en tiempo real. Los instrumentos se dirigen hacia una lesión que en la radiografía simple no siempre se ve." + sup("5,6"))}
         </div>
+        <div class="nav-figs">
+          <figure>
+            <picture><source srcset="imgs/navegacion-pabellon.webp" type="image/webp"><img src="imgs/navegacion-pabellon.jpg" alt="Broncoscopía con navegación en pabellón, con arco en C y fluoroscopía, equipo del Dr. David Lazo Pérez" width="1080" height="1275" loading="lazy" decoding="async"></picture>
+            <figcaption>Broncoscopía con navegación en pabellón: arco en C para CBCT y fluoroscopía.</figcaption>
+          </figure>
+          <figure>
+            <picture><source srcset="imgs/navegacion-fluoroscopia.webp" type="image/webp"><img src="imgs/navegacion-fluoroscopia.jpg" alt="Fluoroscopía durante la navegación hacia un nódulo periférico, con cortes de tomografía de referencia" width="266" height="326" loading="lazy" decoding="async"></picture>
+            <figcaption>Fluoroscopía durante la navegación, con los cortes de tomografía del paciente como referencia.</figcaption>
+          </figure>
+        </div>
         <h3 style="font-size:1.15rem;font-weight:800;margin:2rem 0 .5rem">Criobiopsia del nódulo</h3>
         <p>Con la posición confirmada, en nuestra práctica siempre que la lesión lo permite se obtiene una <strong>criobiopsia</strong>: una criosonda introducida hasta el nódulo congela el tejido y lo extrae en un solo fragmento, de mayor tamaño que el que se obtiene con pinza. Se complementa con pinza, aguja o cepillo según el caso. La técnica de la criosonda se describe en <a href="/intervencional#crioterapia">crioterapia</a>.</p>
         <p>En los metaanálisis, la criobiopsia de lesiones periféricas obtiene muestras más grandes y un rendimiento igual o mayor que la pinza, con más sangrado moderado y sin diferencia en neumotórax.{sup("8,9")}</p>
@@ -272,7 +282,7 @@ def main():
     a = s.index("  <!-- ──────────── HERO ──────────── -->")
     b = s.index("  <!-- DR. LAZO BIO -->")
     s = s[:a] + MAIN + s[b:]
-    s = s.replace("</head>", '<style id="navegacion">.content .sec>p:not(.sec-lead):not(.sec-eyebrow){margin:1.1rem 0 0;line-height:1.7;max-width:72ch}.content .adv-list+p{margin-top:1.5rem}</style>\n</head>', 1)
+    s = s.replace("</head>", '<style id="navegacion">.nav-figs{display:grid;grid-template-columns:3fr 2fr;gap:1.25rem;align-items:start;margin:2rem 0 .5rem} .nav-figs figure{margin:0} .nav-figs img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.10)} .nav-figs figure:last-child img{max-width:300px} .nav-figs figcaption{font-size:.85rem;color:#5b6470;margin-top:.5rem;line-height:1.45} @media (max-width:700px){.nav-figs{grid-template-columns:1fr}.nav-figs figure:last-child img{margin:0 auto}}.content .sec>p:not(.sec-lead):not(.sec-eyebrow){margin:1.1rem 0 0;line-height:1.7;max-width:72ch}.content .adv-list+p{margin-top:1.5rem}</style>\n</head>', 1)
     # La firma la reescribe scripts/firma.py con lastReviewed
     open(DST, "w", encoding="utf-8").write(s)
 

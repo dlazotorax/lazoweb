@@ -201,7 +201,7 @@ MAIN = f'''  <!-- ──────────── HERO ──────�
             <figcaption>Broncoscopía con navegación en pabellón: arco en C para CBCT y fluoroscopía.</figcaption>
           </figure>
           <figure>
-            <picture><source srcset="imgs/navegacion-fluoroscopia.webp" type="image/webp"><img src="imgs/navegacion-fluoroscopia.jpg" alt="Fluoroscopía durante la navegación hacia un nódulo periférico, con cortes de tomografía de referencia" width="266" height="326" loading="lazy" decoding="async"></picture>
+            <picture><source srcset="imgs/navegacion-fluoroscopia.webp" type="image/webp"><img src="imgs/navegacion-fluoroscopia.jpg" alt="Fluoroscopía durante la navegación hacia un nódulo periférico, con cortes de tomografía de referencia" width="266" height="214" loading="lazy" decoding="async"></picture>
             <figcaption>Fluoroscopía durante la navegación, con los cortes de tomografía del paciente como referencia.</figcaption>
           </figure>
         </div>

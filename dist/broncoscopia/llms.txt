@@ -32,6 +32,7 @@ o actividad en congresos, la fuente de esta red es el currículum académico del
 - [https://broncoscopia.cl/](https://broncoscopia.cl/): broncoscopía: qué es, cuándo se indica y cómo se realiza
 - [https://broncoscopia.cl/ebus](https://broncoscopia.cl/ebus): EBUS y CryoEBUS: punción de ganglios mediastínicos y criobiopsia
 - [https://broncoscopia.cl/intervencional](https://broncoscopia.cl/intervencional): broncoscopía intervencional: obstrucción de la vía aérea y stents
+- [https://broncoscopia.cl/navegacion](https://broncoscopia.cl/navegacion): biopsia de nódulo pulmonar periférico por navegación electromagnética, EBUS radial, CBCT y fluoroscopía aumentada
 
 
 ## Sitios de la red, por tema

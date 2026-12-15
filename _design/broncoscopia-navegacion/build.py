@@ -113,10 +113,9 @@ def refs_html():
 def faq_html():
     items = []
     for q, a in FAQ:
-        items.append(f'<div style="border-bottom:1px solid var(--border,#E2E3E3);padding:1.1rem 0">'
-                     f'<h3 style="font-size:1rem;font-weight:700;margin:0 0 .4rem">{q}</h3>'
-                     f'<p style="margin:0;line-height:1.65">{a}</p></div>')
-    return "\n".join(items)
+        items.append(f'<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">{q}<span class="faq-arrow" aria-hidden="true">+</span></button>'
+                     f'<div class="faq-a"><p>{a}</p></div></div>')
+    return '<div class="faq-list">' + "\n".join(items) + '</div>'
 
 
 MAIN = f'''  <!-- ──────────── HERO ──────────── -->
@@ -285,7 +284,8 @@ def main():
     a = s.index("  <!-- ──────────── HERO ──────────── -->")
     b = s.index("  <!-- DR. LAZO BIO -->")
     s = s[:a] + MAIN + s[b:]
-    s = s.replace("</head>", '<style id="navegacion">#dr-lazo{padding:5.5rem 0} @media (max-width:700px){#dr-lazo{padding:3.5rem 0}} .nav-ilus{margin:1.75rem 0 .5rem} .nav-ilus img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.10)} .nav-figs{display:grid;grid-template-columns:3fr 2fr;gap:1.25rem;align-items:start;margin:2rem 0 .5rem} .nav-figs figure{margin:0} .nav-figs img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.10)} .nav-figs figure:last-child img{max-width:300px} .nav-figs figcaption{font-size:.85rem;color:#5b6470;margin-top:.5rem;line-height:1.45} @media (max-width:700px){.nav-figs{grid-template-columns:1fr}.nav-figs figure:last-child img{margin:0 auto}}.content .sec>p:not(.sec-lead):not(.sec-eyebrow){margin:1.1rem 0 0;line-height:1.7;max-width:72ch}.content .adv-list+p{margin-top:1.5rem}</style>\n</head>', 1)
+    s = s.replace("</head>", '<style id="navegacion">.faq-list{max-width:760px} .faq-item{border-bottom:1px solid var(--border)} .faq-q{width:100%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 0;text-align:left;font-family:inherit;font-size:.95rem;font-weight:600;color:var(--navy);transition:color .2s} .faq-q:hover{color:var(--teal)} .faq-arrow{flex-shrink:0;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--border);color:var(--muted);display:flex;align-items:center;justify-content:center;font-size:.9rem;transition:all .3s} .faq-item.open .faq-arrow{background:var(--teal);border-color:var(--teal);color:#fff;transform:rotate(45deg)} .faq-a{max-height:0;overflow:hidden;font-size:.9rem;line-height:1.75;color:var(--muted);transition:max-height .35s ease,padding .35s} .faq-a p{margin:0!important;max-width:none!important} .faq-item.open .faq-a{max-height:600px;padding-bottom:1.25rem} #dr-lazo{padding:5.5rem 0} @media (max-width:700px){#dr-lazo{padding:3.5rem 0}} .nav-ilus{margin:1.75rem 0 .5rem} .nav-ilus img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.10)} .nav-figs{display:grid;grid-template-columns:3fr 2fr;gap:1.25rem;align-items:start;margin:2rem 0 .5rem} .nav-figs figure{margin:0} .nav-figs img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.10)} .nav-figs figure:last-child img{max-width:300px} .nav-figs figcaption{font-size:.85rem;color:#5b6470;margin-top:.5rem;line-height:1.45} @media (max-width:700px){.nav-figs{grid-template-columns:1fr}.nav-figs figure:last-child img{margin:0 auto}}.content .sec>p:not(.sec-lead):not(.sec-eyebrow){margin:1.1rem 0 0;line-height:1.7;max-width:72ch}.content .adv-list+p{margin-top:1.5rem}</style>\n</head>', 1)
+    s = s.replace("</body>", "<script>document.querySelectorAll('.faq-q').forEach(function(b){b.addEventListener('click',function(){var o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)})})</script>\n</body>", 1)
     # La firma la reescribe scripts/firma.py con lastReviewed
     open(DST, "w", encoding="utf-8").write(s)
 

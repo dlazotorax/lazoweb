@@ -41,7 +41,7 @@ BODY = f'''<main id="main-content">
   <div class="hero">
     <div class="hero-tag">Operabilidad</div>
     <h1>{H1}</h1>
-    <p>Que un cáncer de pulmón se pueda operar depende de dos preguntas distintas: si el tumor se puede sacar completo y si el paciente tolera la cirugía. Se responden por separado, con exámenes distintos.</p>
+    <p>Que un cáncer de pulmón se pueda operar depende de dos preguntas distintas: si el tumor se puede operar y si el paciente tolera la cirugía. Se responden por separado, con exámenes distintos.</p>
   </div>
 </div>
 
@@ -49,7 +49,7 @@ BODY = f'''<main id="main-content">
   <h2 class="h2">Dos preguntas, no una</h2>
   <div class="grid">
     <div class="outline">
-      <div class="box-title">1. ¿El tumor se puede sacar?</div>
+      <div class="box-title">1. ¿El tumor se puede operar?</div>
       <p>Depende del estadio: tamaño del tumor, compromiso de los ganglios y presencia de metástasis. Se define con TAC, PET-CT y, cuando hay ganglios sospechosos, EBUS.</p>
     </div>
     <div class="outline alt">
@@ -57,11 +57,11 @@ BODY = f'''<main id="main-content">
       <p>Depende de cuánto pulmón quedará después de la operación, del corazón y del estado general. Se evalúa con pruebas de función pulmonar, riesgo cardíaco y, según el caso, pruebas de ejercicio.</p>
     </div>
   </div>
-  <p class="after">Si el tumor se puede sacar pero el paciente no tolera la cirugía, o al revés, se indica otro tratamiento. Por eso la decisión se toma con el estudio completo, en comité multidisciplinario.</p>
+  <p class="after">Si el tumor se puede operar pero el paciente no tolera la cirugía, o al revés, se indica otro tratamiento. Por eso la decisión se toma con el estudio completo, en comité multidisciplinario.</p>
 </div></section>
 
 <section class="section"><div class="wrap">
-  <h2 class="h2">El estadio: ¿el tumor se puede sacar?</h2>
+  <h2 class="h2">El estadio: ¿el tumor se puede operar?</h2>
   <ul class="list">
     <li><strong>Estadios I y II:</strong> la cirugía es el tratamiento de elección cuando el paciente la tolera.</li>
     <li><strong>Estadio III:</strong> la decisión es caso a caso, a menudo con tratamiento antes de la cirugía.</li>

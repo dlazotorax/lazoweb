@@ -1,6 +1,6 @@
 # ESTADO — Red web Dr. David Lazo Pérez
 
-> **Última actualización: 15 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
+> **Última actualización: 18 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
 > métricas vigentes y pendientes. Todo lo narrativo (sesiones, razonamientos, cómo se llegó a cada
 > dato) está en **`ESTADO-historico.md`**; la versión larga de este archivo, tal como estaba al
 > 22-sep-2026, está al final de ese histórico.
@@ -284,7 +284,7 @@ que el resto es lento.
 | # | Qué | Nota |
 |---|---|---|
 | 1 | **cancerpulmonar.cl:** reindexación de 4 páginas solicitada el 12-oct | Verificar |
-| 2 | **CTR:** `title`/`description` de cancerpulmonar `/sobrevida`, broncoscopia `/ebus`, videotoracoscopia `/` y rats `/operculo-toracico` (página 1, 200+ impr, 0-2 clics). Maqueta para David antes de publicar | Medición 22-oct. Absorbe el antiguo nº 5 y nº 6 |
+| 2 | **CTR:** publicados el 18-dic-2026 (aprobado por David, `3db2b47`): videotoracoscopia `/` «Videotoracoscopía (VATS): qué es · Dr. David Lazo Pérez» y cancerpulmonar `/nodulo-pulmonar` «Nódulo pulmonar: ¿es cáncer? · Dr. David Lazo Pérez», con descripción nueva. Medir ≈15-ene-2027 (línea base 16-nov→13-dic: vtc 901 impr/0 clics; nódulo 975/3). Siguen pendientes `/sobrevida` y `/ebus` (este no se toca, §2) | Próximo del punto 3: páginas de visualización de video |
 | 2b | Próxima medición IA: Modo IA y Gemini **sin sesión**. Gemini con el panel oculto tarda 2-3 min/respuesta y parte del texto va en nodos que `innerText` de `main` no lee: recorrer shadow DOM | |
 | 3 | **cancerpulmonar.cl:** FAQ publicadas el 4-sep (7 páginas) y aun así no citado. Propuesta: preguntas quirúrgicas que solo responde un cirujano torácico (operabilidad, lobectomía vs segmentectomía, VATS/RATS en cáncer, recuperación, EBUS en la decisión). Con bibliografía y validación de David | Borrador por hacer |
 | 5 | `videotoracoscopia.cl` portada: sin `FAQPage` (la subpágina `/cirugia-nodulo-pulmonar` ya lo tiene) | |

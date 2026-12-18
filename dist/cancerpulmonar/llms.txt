@@ -34,6 +34,7 @@ o actividad en congresos, la fuente de esta red es el currículum académico del
 - [https://cancerpulmonar.cl/causas](https://cancerpulmonar.cl/causas): causas y factores de riesgo
 - [https://cancerpulmonar.cl/diagnostico](https://cancerpulmonar.cl/diagnostico): síntomas, tomografía y biopsia
 - [https://cancerpulmonar.cl/nodulo-pulmonar](https://cancerpulmonar.cl/nodulo-pulmonar): nódulos pulmonares, estudio y seguimiento según la Sociedad Fleischner (2017)
+- [https://cancerpulmonar.cl/me-pueden-operar](https://cancerpulmonar.cl/me-pueden-operar): ¿me pueden operar? — estadio, función pulmonar (VEF1, DLCO, pruebas de ejercicio), riesgo cardíaco, edad y alternativas si no se opera
 - [https://cancerpulmonar.cl/etapificacion](https://cancerpulmonar.cl/etapificacion): etapificación TNM, AJCC 9ª edición
 - [https://cancerpulmonar.cl/tratamiento](https://cancerpulmonar.cl/tratamiento): cirugía, quimioterapia, radioterapia e inmunoterapia
 - [https://cancerpulmonar.cl/sobrevida](https://cancerpulmonar.cl/sobrevida): sobrevida por estadio

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera dist/cancerpulmonar/me-pueden-operar.html desde la plantilla de /nodulo-pulmonar.
 Texto validado con David el 18-dic-2026 (práctica: test de marcha de 6 min y luego TCP;
-4 semanas sin fumar y prehabilitación en pacientes límite; drenaje 12-24 h; actividad a la semana;
+4 semanas sin fumar y prehabilitación en pacientes límite; drenaje 12-24 h; hospitalización 3 días; actividad a la semana;
 SBRT solo nombrada). Uso: python3 _design/cancerpulmonar-operabilidad/build.py (desde la raíz).
 Después: firma.py, entidad.py, youtube.py, wikidata.py, lastmod.py, audit.py.
 """
@@ -107,7 +107,7 @@ BODY = f'''<main id="main-content">
 
 <section class="section"><div class="wrap">
   <h2 class="h2">Después de la cirugía</h2>
-  <p class="lead">Con cirugía mínimamente invasiva (<a href="https://videotoracoscopia.cl">videotoracoscopía</a> o <a href="https://rats.cl/resecciones/lobectomia">robótica</a>), el drenaje se retira habitualmente entre las 12 y las 24 horas, y el paciente vuelve a su actividad a la semana.</p>
+  <p class="lead">Con cirugía mínimamente invasiva (<a href="https://videotoracoscopia.cl">videotoracoscopía</a> o <a href="https://rats.cl/resecciones/lobectomia">robótica</a>), la hospitalización habitual es de 3 días, el drenaje se retira entre las 12 y las 24 horas, y el paciente vuelve a su actividad a la semana.</p>
 </div></section>
 
 <section class="section"><div class="wrap">

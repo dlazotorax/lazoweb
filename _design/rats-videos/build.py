@@ -7,7 +7,7 @@ arriba, la descripción ya publicada en su página de procedimiento (texto liter
 sin afirmaciones nuevas) y un enlace a esa página.
 
 Uso: python3 _design/rats-videos/build.py   (desde la raíz del repo)
-Después: python3 scripts/firma.py && python3 scripts/lastmod.py && python3 scripts/audit.py
+Después: firma.py, entidad.py, youtube.py, wikidata.py, espacio.py, videolinks.py, lastmod.py y audit.py (en scripts/)
 Plantilla: dist/rats/tumores-mediastino.html (cabecera, contacto, pie y nodo Physician).
 Los datos de cada video (nombre, descripción, duración, fecha, miniatura) se leen
 del VideoObject de su página de procedimiento: editar allá, no aquí.

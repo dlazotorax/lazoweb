@@ -50,6 +50,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 
 | Decisión | Fecha |
 |---|---|
+| rats.cl **`/video`** (publicada 18-dic-2026, aprobada por David): índice + 10 páginas de visualización `/video/<slug>`, una por Short, con el video como contenido principal (Google no indexaba los videos: «no está en una página de visualización»). Texto = descripción literal del `VideoObject` de su página de procedimiento, sin contenido clínico nuevo. Fuente: `_design/rats-videos/build.py` (lee los datos de las páginas de procedimiento; luego firma, entidad, youtube, wikidata, espacio, videolinks, lastmod). `scripts/videolinks.py` pone «Página del video →» junto a cada «Ver en YouTube» y «Videos» en el menú de la portada; correrlo tras regenerar desde `_design/`; `audit.py` lo verifica | 18-dic-2026 |
 | **Sin «el cirujano con mayor experiencia en EBUS en Chile»** en broncoscopia.cl (4 páginas), cancerpulmonar.cl y `/perfil`: ahora «realiza EBUS desde 2010 (+3.200)». **rats.cl portada queda como está** (incluida esa frase y el párrafo de RATS), por decisión de David | 15-dic-2026 |
 | broncoscopia.cl **/navegacion** (biopsia de nódulo periférico: navegación electromagnética, EBUS radial, CBCT, fluoroscopía aumentada, criobiopsia; cuadro VERITAS; FAQ en acordeón). Fuente: `_design/broncoscopia-navegacion/build.py`. Diagnóstico y cirugía en tiempos distintos. Fotos: no difuminar monitores; quitar datos de paciente recortando | 15-dic-2026 |
 | **NO pedir backlinks a sociedades científicas ni instituciones** (WABIP, SOCICH, Finis Terrae, HCSBA ni otra). Que una sociedad enlace a un médico es recomendarlo, y es impropio. **No reproponer en ninguna forma** (ni correos, ni plantillas, ni «notas institucionales») | 20-sep-2026 |
@@ -134,7 +135,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 | Dominio | Páginas | Rol |
 |---|---|---|
 | cirugiatoracica.cl | 6 (`/`, `/perfil`, `/cv`, `/publicaciones`, `/docencia`, `/links`) | Hub |
-| rats.cl | 16 (`/` + `/operculo-toracico` y 4 subpáginas + `/verde-indocianina` y 3 subpáginas + `/resecciones` y 3 subpáginas + `/esofagectomia` + `/tumores-mediastino`) | Médicos referentes |
+| rats.cl | 28 (`/video` + 10 páginas de video, 18-dic-2026; `/` + `/operculo-toracico` y 4 subpáginas + `/verde-indocianina` y 3 subpáginas + `/resecciones` y 3 subpáginas + `/esofagectomia` + `/tumores-mediastino`) | Médicos referentes |
 | cancerpulmonar.cl | 8 (incl. `/nodulo-pulmonar`, 17-oct-2026) | Pacientes |
 | broncoscopia.cl | 3 | Dual |
 | hiperhidrosis.cl | 16 | Pacientes |
@@ -284,7 +285,7 @@ que el resto es lento.
 | # | Qué | Nota |
 |---|---|---|
 | 1 | **cancerpulmonar.cl:** reindexación de 4 páginas solicitada el 12-oct | Verificar |
-| 2 | **CTR:** publicados el 18-dic-2026 (aprobado por David, `3db2b47`): videotoracoscopia `/` «Videotoracoscopía (VATS): qué es · Dr. David Lazo Pérez» y cancerpulmonar `/nodulo-pulmonar` «Nódulo pulmonar: ¿es cáncer? · Dr. David Lazo Pérez», con descripción nueva. Medir ≈15-ene-2027 (línea base 16-nov→13-dic: vtc 901 impr/0 clics; nódulo 975/3). Siguen pendientes `/sobrevida` y `/ebus` (este no se toca, §2) | Próximo del punto 3: páginas de visualización de video |
+| 2 | **CTR:** publicados el 18-dic-2026 (aprobado por David, `3db2b47`): videotoracoscopia `/` «Videotoracoscopía (VATS): qué es · Dr. David Lazo Pérez» y cancerpulmonar `/nodulo-pulmonar` «Nódulo pulmonar: ¿es cáncer? · Dr. David Lazo Pérez», con descripción nueva. Medir ≈15-ene-2027 (línea base 16-nov→13-dic: vtc 901 impr/0 clics; nódulo 975/3). Siguen pendientes `/sobrevida` y `/ebus` (este no se toca, §2) | Páginas de video publicadas el 18-dic (§2). Medir videos indexados en GSC ≈ mediados de enero |
 | 2b | Próxima medición IA: Modo IA y Gemini **sin sesión**. Gemini con el panel oculto tarda 2-3 min/respuesta y parte del texto va en nodos que `innerText` de `main` no lee: recorrer shadow DOM | |
 | 3 | **cancerpulmonar.cl:** FAQ publicadas el 4-sep (7 páginas) y aun así no citado. Propuesta: preguntas quirúrgicas que solo responde un cirujano torácico (operabilidad, lobectomía vs segmentectomía, VATS/RATS en cáncer, recuperación, EBUS en la decisión). Con bibliografía y validación de David | Borrador por hacer |
 | 5 | `videotoracoscopia.cl` portada: sin `FAQPage` (la subpágina `/cirugia-nodulo-pulmonar` ya lo tiene) | |

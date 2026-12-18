@@ -45,7 +45,7 @@ BODY = f'''<main id="main-content">
   </div>
 </div>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Resecabilidad y operabilidad</h2>
   <div class="grid">
     <div class="outline">
@@ -60,7 +60,7 @@ BODY = f'''<main id="main-content">
   <p class="after">Un tumor resecable en un paciente sin reserva funcional suficiente, o un paciente apto con un tumor irresecable, se orienta a otro tratamiento. La decisión se toma con el estudio completo, en comité multidisciplinario.</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">El estadio: ¿el tumor se puede operar?</h2>
   <ul class="list">
     <li><strong>Estadios I y II:</strong> la resección anatómica con linfadenectomía es el tratamiento de elección en el paciente operable.</li>
@@ -70,7 +70,7 @@ BODY = f'''<main id="main-content">
   <p class="after">La estadificación mediastínica se completa antes de la cirugía. Detalle en <a href="/etapificacion">etapificación</a>, <a href="/tratamiento#cirugia">tratamiento según estadio</a> y <a href="https://broncoscopia.cl/ebus">EBUS</a>.</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Función pulmonar: VEF1 y DLCO postoperatorios predichos</h2>
   <p class="lead">La evaluación funcional parte con la espirometría (VEF1) y la capacidad de difusión de monóxido de carbono (DLCO), expresadas en porcentaje del valor teórico. A partir de ellas se estima la función que quedará tras la resección (valores postoperatorios predichos, «ppo»).{ref(1)}</p>
   <div class="outline">
@@ -151,7 +151,7 @@ BODY = f'''<main id="main-content">
   <p class="after">La DLCO ppo se calcula con las mismas fórmulas.{ref(1)}</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Estratificación del riesgo</h2>
   <div class="grid">
     <div class="outline">
@@ -170,7 +170,7 @@ BODY = f'''<main id="main-content">
   <p class="after">Con función límite, en tumores pequeños puede plantearse una resección sublobar (<a href="/tratamiento#cirugia">segmentectomía o cuña</a>) para preservar parénquima.</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Riesgo cardiovascular</h2>
   <p class="lead">La evaluación cardiológica precede a la funcional. Se usa el índice de riesgo cardíaco revisado recalibrado para cirugía torácica (ThRCRI).{ref(3)}</p>
   <div class="outline" style="margin-top:18px">
@@ -186,7 +186,7 @@ BODY = f'''<main id="main-content">
   <p class="after">ThRCRI &gt; 1,5, cualquier cardiopatía que requiera tratamiento, una cardiopatía de sospecha reciente o la incapacidad de subir dos pisos de escaleras: evaluación cardiológica antes de la cirugía. En los demás casos se continúa con el estudio funcional.{ref(1)}</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Edad y optimización preoperatoria</h2>
   <p class="lead">La edad por sí sola no es criterio de selección para cirugía. En mayores de 70 y de 80 años, la reserva cardiopulmonar se evalúa con el mismo algoritmo; el mayor riesgo observado se explica más por las comorbilidades que por la edad.{ref(2)}</p>
   <ul class="list">
@@ -196,23 +196,23 @@ BODY = f'''<main id="main-content">
   <p class="after">Ambas medidas forman parte de las recomendaciones de recuperación acelerada en cirugía pulmonar (ERAS/ESTS).{ref(4)}</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Postoperatorio</h2>
   <p class="lead">Con cirugía mínimamente invasiva (<a href="https://videotoracoscopia.cl">videotoracoscopía</a> o <a href="https://rats.cl/resecciones/lobectomia">robótica</a>), la hospitalización habitual es de 3 días, el drenaje pleural se retira entre las 12 y las 24 horas y el paciente retoma su actividad a la semana.</p>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <h2 class="h2">Si no me pueden operar</h2>
   <p class="lead">En el paciente médicamente inoperable con tumor periférico precoz sin compromiso ganglionar, la alternativa es la radioterapia estereotáctica corporal (SBRT).{ref(5)} En estadios más avanzados, el tratamiento es sistémico o multimodal. Detalle en <a href="/tratamiento">tratamiento</a>.</p>
 </div></section>
 
-<section class="section" id="referencias"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px" id="referencias"><div class="wrap">
   <h2 class="h2">Referencias</h2>
 <ol class="refs">
 ''' + ''.join(f'    <li id="ref-{i}">{r}</li>\n' for i, r in enumerate(REFS, 1)) + '''  </ol>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section" style="padding-top:72px;padding-bottom:16px"><div class="wrap">
   <div class="pager">
     <a href="/etapificacion"><div class="k">← Anterior</div><div class="t">Etapificación</div></a>
     <a href="/tratamiento" class="next"><div class="k">Siguiente →</div><div class="t">Tratamiento</div></a>

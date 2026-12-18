@@ -73,19 +73,71 @@ BODY = f'''<main id="main-content">
 <section class="section"><div class="wrap">
   <h2 class="h2">Función pulmonar: VEF1 y DLCO posoperatorios predichos</h2>
   <p class="lead">La evaluación funcional parte con la espirometría (VEF1) y la capacidad de difusión de monóxido de carbono (DLCO), expresadas en porcentaje del valor teórico. A partir de ellas se estima la función que quedará tras la resección (valores posoperatorios predichos, «ppo»).{ref(1)}</p>
-  <div class="grid">
-    <div class="outline">
-      <div class="box-title">Lobectomía o resección sublobar (método anatómico)</div>
-      <p><strong>VEF1 ppo = VEF1 preoperatorio × (1 − y/z)</strong></p>
-      <p><em>y</em> = segmentos funcionales (no obstruidos) que se resecan · <em>z</em> = total de segmentos funcionales.</p>
-      <p>Ambos pulmones suman 19 segmentos: 10 en el derecho (superior 3, medio 2, inferior 5) y 9 en el izquierdo (superior 5, inferior 4).{ref(1)}</p>
-    </div>
-    <div class="outline alt">
-      <div class="box-title">Neumonectomía (método de perfusión)</div>
-      <p><strong>VEF1 ppo = VEF1 preoperatorio × (1 − fracción de la perfusión total del pulmón resecado)</strong></p>
-      <p>La fracción se obtiene con una cintigrafía de perfusión pulmonar.{ref(1)}</p>
-    </div>
+  <div class="outline">
+    <div class="box-title">Método anatómico (conteo de segmentos)</div>
+    <p><strong>VEF1 ppo = VEF1 preoperatorio × (1 − y/z)</strong></p>
+    <p><em>y</em> = segmentos funcionales (no obstruidos) que se resecan · <em>z</em> = total de segmentos funcionales.</p>
+    <p>Ambos pulmones suman 19 segmentos: 10 en el derecho (superior 3, medio 2, inferior 5) y 9 en el izquierdo (superior 5, inferior 4).{ref(1)}</p>
   </div>
+<figure class="seg-fig" style="margin:22px 0 8px">
+<svg viewBox="0 0 810 440" role="img" aria-labelledby="seg-t seg-d" style="width:100%;height:auto;max-width:760px;display:block;margin:0 auto">
+<title id="seg-t">Esquema de los 19 segmentos pulmonares por lóbulo</title>
+<desc id="seg-d">Pulmón derecho con 10 segmentos: lóbulo superior 3, medio 2 e inferior 5. Pulmón izquierdo con 9: lóbulo superior 5, incluida la língula con 2, e inferior 4. Destacado el lóbulo superior derecho, 3 segmentos, como ejemplo de lobectomía.</desc>
+<defs>
+<clipPath id="pd"><path d="M170 40C120 40 70 120 55 220C45 300 45 360 60 395C120 380 200 385 255 395C262 330 258 250 245 180C235 110 210 40 170 40Z"/></clipPath>
+<clipPath id="pi"><path d="M395 40C445 40 495 120 510 220C520 300 520 360 505 395C445 380 365 385 310 395C330 360 370 340 368 300C366 262 332 252 322 222C330 110 355 40 395 40Z"/></clipPath>
+</defs>
+<g transform="translate(108,0)" font-family="DM Sans,system-ui,sans-serif">
+<path d="M276 0V30M289 0V30" stroke="#CFCDF0" stroke-width="3"/>
+<path d="M276 30Q272 60 230 95M289 30Q293 60 335 95" fill="none" stroke="#CFCDF0" stroke-width="3"/>
+<g clip-path="url(#pd)">
+<polygon points="0,0 300,0 300,250 120,298 0,178" fill="#FFE3D9"/>
+<polygon points="120,298 300,250 300,478" fill="#F2F1FB"/>
+<polygon points="0,178 120,298 300,478 0,480" fill="#E4E2F6"/>
+<path d="M0 178L300 478M120 298L300 250" stroke="#2B2A6B" stroke-width="2.5" fill="none"/>
+</g>
+<path d="M170 40C120 40 70 120 55 220C45 300 45 360 60 395C120 380 200 385 255 395C262 330 258 250 245 180C235 110 210 40 170 40Z" fill="none" stroke="#2B2A6B" stroke-width="2.5"/>
+<g clip-path="url(#pi)">
+<polygon points="265,0 565,0 565,203 265,471" fill="#F2F1FB"/>
+<polygon points="565,203 565,480 265,480 265,471" fill="#E4E2F6"/>
+<path d="M565 203L265 471" stroke="#2B2A6B" stroke-width="2.5"/>
+<path d="M300 232L470 288" stroke="#2B2A6B" stroke-width="1.6" stroke-dasharray="6 5"/>
+</g>
+<path d="M395 40C445 40 495 120 510 220C520 300 520 360 505 395C445 380 365 385 310 395C330 360 370 340 368 300C366 262 332 252 322 222C330 110 355 40 395 40Z" fill="none" stroke="#2B2A6B" stroke-width="2.5"/>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#1A1950">
+<g fill="#fff" stroke="#B23A22" stroke-width="2"><circle cx="160" cy="100" r="14"/><circle cx="118" cy="168" r="14"/><circle cx="198" cy="160" r="14"/></g>
+<g fill="#fff" stroke="#2B2A6B" stroke-width="2">
+<circle cx="200" cy="305" r="14"/><circle cx="228" cy="350" r="14"/>
+<circle cx="66" cy="292" r="13"/><circle cx="102" cy="318" r="13"/><circle cx="66" cy="348" r="13"/><circle cx="106" cy="365" r="13"/><circle cx="146" cy="372" r="13"/>
+<circle cx="400" cy="100" r="14"/><circle cx="448" cy="160" r="14"/><circle cx="378" cy="180" r="14"/>
+<circle cx="392" cy="302" r="14"/><circle cx="428" cy="298" r="14"/>
+<circle cx="490" cy="318" r="14"/><circle cx="455" cy="345" r="13"/><circle cx="498" cy="362" r="13"/><circle cx="425" cy="372" r="13"/>
+</g>
+<g dy=".35em">
+<text x="160" y="105">1</text><text x="118" y="173">2</text><text x="198" y="165">3</text>
+<text x="200" y="310">1</text><text x="228" y="355">2</text>
+<text x="66" y="297">1</text><text x="102" y="323">2</text><text x="66" y="353">3</text><text x="106" y="370">4</text><text x="146" y="377">5</text>
+<text x="400" y="105">1</text><text x="448" y="165">2</text><text x="378" y="185">3</text>
+<text x="392" y="307">4</text><text x="428" y="303">5</text>
+<text x="490" y="323">1</text><text x="455" y="350">2</text><text x="498" y="367">3</text><text x="425" y="377">4</text>
+</g>
+</g>
+</g>
+<g font-family="DM Sans,system-ui,sans-serif" font-size="15" fill="#1A1950">
+<text x="258" y="430" text-anchor="middle" font-weight="700">Pulmón derecho · 10</text>
+<text x="527" y="430" text-anchor="middle" font-weight="700">Pulmón izquierdo · 9</text>
+<g stroke="#4D4C80" stroke-width="1" fill="none"><path d="M100 145L212 165M100 262L294 302M100 350L161 348"/><path d="M666 145L570 160M666 268L550 297M666 345L618 322"/></g>
+<text x="96" y="135" text-anchor="end" font-weight="700" fill="#B23A22">Superior</text><text x="96" y="153" text-anchor="end" fill="#B23A22">3 segmentos</text>
+<text x="96" y="250" text-anchor="end" font-weight="700">Medio</text><text x="96" y="268" text-anchor="end">2 segmentos</text>
+<text x="96" y="340" text-anchor="end" font-weight="700">Inferior</text><text x="96" y="358" text-anchor="end">5 segmentos</text>
+<text x="670" y="135" font-weight="700">Superior</text><text x="670" y="153">5 segmentos</text>
+<text x="670" y="257" font-weight="700">Língula</text><text x="670" y="275">segmentos 4 y 5</text>
+<text x="670" y="340" font-weight="700">Inferior</text><text x="670" y="358">4 segmentos</text>
+</g>
+</svg>
+<figcaption class="note" style="text-align:center">Esquema de los 19 segmentos según la convención de la guía ACCP; no reproduce la forma real de cada segmento. En rojo, el lóbulo superior derecho como ejemplo.</figcaption>
+</figure>
+  <p class="after">Ejemplo, lobectomía superior derecha sin segmentos obstruidos: y = 3, z = 19. VEF1 ppo = VEF1 preoperatorio × (1 − 3/19) ≈ VEF1 preoperatorio × 0,84. Con un VEF1 preoperatorio de 70 % del teórico, el VEF1 ppo es de alrededor de 59 %.</p>
   <p class="after">La DLCO ppo se calcula con las mismas fórmulas.{ref(1)}</p>
 </div></section>
 

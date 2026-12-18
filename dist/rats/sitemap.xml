@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://rats.cl/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/" />
@@ -44,7 +44,7 @@
 
   <url>
     <loc>https://rats.cl/operculo-toracico/tratamiento</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/operculo-toracico/tratamiento" />
@@ -60,7 +60,7 @@
 
   <url>
     <loc>https://rats.cl/verde-indocianina/nodulos</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/verde-indocianina/nodulos" />
@@ -68,7 +68,7 @@
 
   <url>
     <loc>https://rats.cl/verde-indocianina/segmentectomia</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/verde-indocianina/segmentectomia" />
@@ -76,7 +76,7 @@
 
   <url>
     <loc>https://rats.cl/verde-indocianina/conducto-toracico</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/verde-indocianina/conducto-toracico" />
@@ -92,7 +92,7 @@
 
   <url>
     <loc>https://rats.cl/resecciones/cuna</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/resecciones/cuna" />
@@ -100,7 +100,7 @@
 
   <url>
     <loc>https://rats.cl/resecciones/segmentectomia</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/resecciones/segmentectomia" />
@@ -108,31 +108,119 @@
 
   <url>
     <loc>https://rats.cl/resecciones/lobectomia</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/resecciones/lobectomia" />
   </url>
   <url>
     <loc>https://rats.cl/esofagectomia</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/esofagectomia" />
   </url>
   <url>
     <loc>https://rats.cl/tumores-mediastino</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/tumores-mediastino" />
   </url>
   <url>
     <loc>https://rats.cl/timectomia-miastenia</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/timectomia-miastenia" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/reseccion-primera-costilla</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/reseccion-primera-costilla" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/lobectomia-superior-derecha</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/lobectomia-superior-derecha" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/segmentectomia-s2-icg</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/segmentectomia-s2-icg" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/nodulo-pulmonar-icg</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/nodulo-pulmonar-icg" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/conducto-toracico-icg</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/conducto-toracico-icg" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/timectomia-subxifoidea</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/timectomia-subxifoidea" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/timectomia-hemitorax-izquierdo</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/timectomia-hemitorax-izquierdo" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/tumor-neurogenico-mediastino</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/tumor-neurogenico-mediastino" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/esofagectomia-mckeown</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/esofagectomia-mckeown" />
+  </url>
+
+  <url>
+    <loc>https://rats.cl/video/esofagectomia-ivor-lewis</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://rats.cl/video/esofagectomia-ivor-lewis" />
   </url>
 
 </urlset>

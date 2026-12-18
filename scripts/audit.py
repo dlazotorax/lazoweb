@@ -446,6 +446,14 @@ def auditar(verbose=False):
     except Exception as e:
         avisos.append(f"youtube no verificado: {e}")
 
+    # Videos de rats.cl enlazados a su página de visualización (scripts/videolinks.py)
+    try:
+        import videolinks as _videolinks
+        for r in _videolinks.procesar(check=True):
+            fallos.append(f"[videolinks] {r}: video sin enlace a su página /video — corre: python3 scripts/videolinks.py")
+    except Exception as e:
+        avisos.append(f"videolinks no verificado: {e}")
+
     # Ítem de Wikidata en sameAs (junto al ORCID) y visible en /perfil y /cv (scripts/wikidata.py)
     try:
         import wikidata as _wikidata

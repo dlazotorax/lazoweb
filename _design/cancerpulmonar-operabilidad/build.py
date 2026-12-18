@@ -111,15 +111,15 @@ BODY = f'''<main id="main-content">
 <circle cx="66" cy="292" r="13"/><circle cx="102" cy="318" r="13"/><circle cx="66" cy="348" r="13"/><circle cx="106" cy="365" r="13"/><circle cx="146" cy="372" r="13"/>
 <circle cx="400" cy="100" r="14"/><circle cx="448" cy="160" r="14"/><circle cx="378" cy="180" r="14"/>
 <circle cx="392" cy="302" r="14"/><circle cx="428" cy="298" r="14"/>
-<circle cx="490" cy="318" r="14"/><circle cx="455" cy="345" r="13"/><circle cx="498" cy="362" r="13"/><circle cx="425" cy="372" r="13"/>
+<circle cx="490" cy="318" r="14"/><circle cx="455" cy="345" r="15"/><circle cx="498" cy="362" r="13"/><circle cx="425" cy="372" r="13"/>
 </g>
 <g dy=".35em">
 <text x="160" y="105">1</text><text x="118" y="173">2</text><text x="198" y="165">3</text>
-<text x="200" y="310">1</text><text x="228" y="355">2</text>
-<text x="66" y="297">1</text><text x="102" y="323">2</text><text x="66" y="353">3</text><text x="106" y="370">4</text><text x="146" y="377">5</text>
+<text x="200" y="310">4</text><text x="228" y="355">5</text>
+<text x="66" y="297">6</text><text x="102" y="323">7</text><text x="66" y="353">8</text><text x="106" y="370">9</text><text x="146" y="377" font-size="12">10</text>
 <text x="400" y="105">1</text><text x="448" y="165">2</text><text x="378" y="185">3</text>
 <text x="392" y="307">4</text><text x="428" y="303">5</text>
-<text x="490" y="323">1</text><text x="455" y="350">2</text><text x="498" y="367">3</text><text x="425" y="377">4</text>
+<text x="490" y="323">6</text><text x="455" y="350" font-size="10">7+8</text><text x="498" y="367">9</text><text x="425" y="377" font-size="12">10</text>
 </g>
 </g>
 </g>
@@ -135,7 +135,7 @@ BODY = f'''<main id="main-content">
 <text x="670" y="340" font-weight="700">Inferior</text><text x="670" y="358">4 segmentos</text>
 </g>
 </svg>
-<figcaption class="note" style="text-align:center">Esquema de los 19 segmentos según la convención de la guía ACCP; no reproduce la forma real de cada segmento. En rojo, el lóbulo superior derecho como ejemplo.</figcaption>
+<figcaption class="note" style="text-align:center">Esquema de los 19 segmentos según la convención de la guía ACCP; no reproduce la forma real de cada segmento. Numeración de los segmentos de cada lóbulo; en el lóbulo inferior izquierdo, el segmento basal anteromedial (7+8) se cuenta como uno. En rojo, el lóbulo superior derecho como ejemplo.</figcaption>
 </figure>
   <div class="outline" style="margin-top:18px">
     <div class="box-title">Ejemplo: lobectomía superior derecha</div>

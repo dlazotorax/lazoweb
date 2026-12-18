@@ -48,6 +48,21 @@ o actividad en congresos, la fuente de esta red es el currículum académico del
 - [https://rats.cl/timectomia-miastenia](https://rats.cl/timectomia-miastenia): timectomía robótica subxifoidea en miastenia gravis generalizada con anticuerpos contra el receptor de acetilcolina; indicaciones según el consenso internacional 2016 y 2020, preparación con el neurólogo y postoperatorio y preguntas frecuentes
 
 
+
+## Videos quirúrgicos
+
+- [https://rats.cl/video](https://rats.cl/video): índice de videos de cirugía robótica del autor
+- [https://rats.cl/video/reseccion-primera-costilla](https://rats.cl/video/reseccion-primera-costilla): Resección robótica transtorácica de la primera costilla
+- [https://rats.cl/video/lobectomia-superior-derecha](https://rats.cl/video/lobectomia-superior-derecha): Lobectomía superior derecha robótica, abordaje anterior con cisura al final
+- [https://rats.cl/video/segmentectomia-s2-icg](https://rats.cl/video/segmentectomia-s2-icg): Segmentectomía S2 derecha robótica con plano intersegmentario por ICG
+- [https://rats.cl/video/nodulo-pulmonar-icg](https://rats.cl/video/nodulo-pulmonar-icg): Resección robótica de nódulo pulmonar guiada por fluorescencia ICG
+- [https://rats.cl/video/conducto-toracico-icg](https://rats.cl/video/conducto-toracico-icg): Ligadura robótica del conducto torácico guiada por fluorescencia ICG
+- [https://rats.cl/video/timectomia-subxifoidea](https://rats.cl/video/timectomia-subxifoidea): Timectomía robótica subxifoidea
+- [https://rats.cl/video/timectomia-hemitorax-izquierdo](https://rats.cl/video/timectomia-hemitorax-izquierdo): Timectomía robótica por el hemitórax izquierdo
+- [https://rats.cl/video/tumor-neurogenico-mediastino](https://rats.cl/video/tumor-neurogenico-mediastino): Resección robótica de tumor neurogénico mediastínico
+- [https://rats.cl/video/esofagectomia-mckeown](https://rats.cl/video/esofagectomia-mckeown): Esofagectomía robótica McKeown: tiempo torácico
+- [https://rats.cl/video/esofagectomia-ivor-lewis](https://rats.cl/video/esofagectomia-ivor-lewis): Esofagectomía robótica Ivor Lewis: tiempo torácico
+
 ## Sitios de la red, por tema
 
 - [cirugiatoracica.cl](https://cirugiatoracica.cl/): cirugía torácica, visión general y currículum.

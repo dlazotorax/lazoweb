@@ -11,7 +11,7 @@ T = (D / 'nodulo-pulmonar.html').read_text(encoding='utf-8')
 URL = 'https://cancerpulmonar.cl/me-pueden-operar'
 TITLE = '¿Me pueden operar de cáncer pulmonar? · Dr. David Lazo Pérez'
 H1 = '¿Me pueden operar del cáncer de pulmón?'
-DESC = 'Operabilidad en cáncer de pulmón: estadio, VEF1 y DLCO posoperatorios predichos (fórmula), prueba de esfuerzo, riesgo cardíaco y alternativas si no se opera.'
+DESC = 'Operabilidad en cáncer de pulmón: estadio, VEF1 y DLCO postoperatorios predichos (fórmula), prueba de esfuerzo, riesgo cardíaco y alternativas si no se opera.'
 FECHA = '2026-12-18'
 
 def ref(n): return f'<sup class="ref"><a href="#ref-{n}">{n}</a></sup>'
@@ -20,7 +20,7 @@ FAQ = [
  ('¿Soy demasiado mayor para operarme?',
   'La edad por sí sola no es criterio de selección para cirugía. En mayores de 70 y de 80 años se aplica el mismo algoritmo de evaluación cardiopulmonar; el riesgo depende más de las comorbilidades que de la edad.'),
  ('Tengo enfisema o EPOC, ¿me pueden operar?',
-  'Depende del VEF1 y la DLCO posoperatorios predichos y, si son límite, de la prueba de ejercicio. En tumores pequeños, una resección sublobar puede preservar parénquima.'),
+  'Depende del VEF1 y la DLCO postoperatorios predichos y, si son límite, de la prueba de ejercicio. En tumores pequeños, una resección sublobar puede preservar parénquima.'),
  ('¿Qué exámenes me van a pedir antes de la cirugía?',
   'Estadificación: TAC, PET-CT y, ante ganglios mediastínicos sospechosos, EBUS. Operabilidad: espirometría con DLCO, estratificación del riesgo cardiovascular y, según los valores predichos, test de marcha de 6 minutos o prueba de esfuerzo cardiopulmonar.'),
  ('Si no me pueden operar, ¿qué alternativas hay?',
@@ -54,7 +54,7 @@ BODY = f'''<main id="main-content">
     </div>
     <div class="outline alt">
       <div class="box-title">2. ¿El paciente tolera la cirugía?</div>
-      <p>Operabilidad: depende de la función pulmonar posoperatoria predicha, del riesgo cardiovascular y de las comorbilidades.</p>
+      <p>Operabilidad: depende de la función pulmonar postoperatoria predicha, del riesgo cardiovascular y de las comorbilidades.</p>
     </div>
   </div>
   <p class="after">Un tumor resecable en un paciente sin reserva funcional suficiente, o un paciente apto con un tumor irresecable, se orienta a otro tratamiento. La decisión se toma con el estudio completo, en comité multidisciplinario.</p>
@@ -71,8 +71,8 @@ BODY = f'''<main id="main-content">
 </div></section>
 
 <section class="section"><div class="wrap">
-  <h2 class="h2">Función pulmonar: VEF1 y DLCO posoperatorios predichos</h2>
-  <p class="lead">La evaluación funcional parte con la espirometría (VEF1) y la capacidad de difusión de monóxido de carbono (DLCO), expresadas en porcentaje del valor teórico. A partir de ellas se estima la función que quedará tras la resección (valores posoperatorios predichos, «ppo»).{ref(1)}</p>
+  <h2 class="h2">Función pulmonar: VEF1 y DLCO postoperatorios predichos</h2>
+  <p class="lead">La evaluación funcional parte con la espirometría (VEF1) y la capacidad de difusión de monóxido de carbono (DLCO), expresadas en porcentaje del valor teórico. A partir de ellas se estima la función que quedará tras la resección (valores postoperatorios predichos, «ppo»).{ref(1)}</p>
   <div class="outline">
     <div class="box-title">Método anatómico (conteo de segmentos)</div>
     <p><strong>VEF1 ppo = VEF1 preoperatorio × (1 − y/z)</strong></p>
@@ -186,7 +186,7 @@ BODY = f'''<main id="main-content">
 </div></section>
 
 <section class="section"><div class="wrap">
-  <h2 class="h2">Posoperatorio</h2>
+  <h2 class="h2">Postoperatorio</h2>
   <p class="lead">Con cirugía mínimamente invasiva (<a href="https://videotoracoscopia.cl">videotoracoscopía</a> o <a href="https://rats.cl/resecciones/lobectomia">robótica</a>), la hospitalización habitual es de 3 días, el drenaje pleural se retira entre las 12 y las 24 horas y el paciente retoma su actividad a la semana.</p>
 </div></section>
 

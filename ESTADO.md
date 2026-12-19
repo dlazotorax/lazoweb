@@ -84,6 +84,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 | broncoscopia.cl: **tipografía y paleta del hub** (Red Hat Display + JetBrains Mono para etiquetas; azul `#1F6FEB`, grafito `#0E1012`, gris `#F4F4F4`). Estructura, fotos y texto sin cambios. Se aplicó con `retipo.py` (copia en la carpeta local `maqueta-broncoscopia/sitio-actual-tipo-a/`). Las maquetas de rediseño A-F de esa carpeta quedaron descartadas | 21-oct-2026 |
 | **cancerpulmonar: «más del 60 %» (portada y `/sobrevida`) se queda tal cual**, sin fuente, por decisión de David. Fuente candidata ofrecida y descartada: González R, Rev Med Chil 2022;150(1):7-16 (un centro, CPCNP III+IV 86 %). No reproponer | 9-dic-2026 |
 | **hiperhidrosis.cl congelado** hasta que se cierre el convenio: solo mantención técnica, sin páginas nuevas ni reescrituras. Se reabre con la sección de cobertura | 9-dic-2026 |
+| cancerpulmonar **`/me-pueden-operar`** publicada (aprobada por David, «push»): resecabilidad vs operabilidad, VEF1/DLCO ppo solo por método anatómico (19 segmentos, esquema SVG propio con numeración real, 7+8 basal anteromedial izq.), ejemplo como desarrollo matemático, estratificación ACCP 2013 (test de marcha 6 min como tamizaje, «test cardiopulmonar»), ThRCRI con puntos y corte > 1,5, algoritmo SVG adaptado de ACCP, postoperatorio 3 días/drenaje 12-24 h/actividad a la semana. Sin «en la práctica del Dr.». Fuente: `_design/cancerpulmonar-operabilidad/build.py` (tras regenerar: firma, entidad, youtube, wikidata, lastmod, audit) | 19-dic-2026 |
 | **Barra de red sin hiperhidrosis.cl en cancerpulmonar, broncoscopia y rats** (barra superior y pie; opérculo vía su fuente en `_design/`). Se mantiene en el hub y en videotoracoscopia.cl («no es solo cáncer»). `sameAs` sin cambios. Interlinking contextual: rats.cl → cancerpulmonar `/tratamiento` y `/nodulo-pulmonar`, videotoracoscopia, broncoscopia `/ebus`. Frase «mayor experiencia en EBUS en Chile» de rats.cl se mantiene por decisión de David | 31-oct-2026 |
 
 ---
@@ -136,7 +137,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 |---|---|---|
 | cirugiatoracica.cl | 6 (`/`, `/perfil`, `/cv`, `/publicaciones`, `/docencia`, `/links`) | Hub |
 | rats.cl | 28 (`/video` + 10 páginas de video, 18-dic-2026; `/` + `/operculo-toracico` y 4 subpáginas + `/verde-indocianina` y 3 subpáginas + `/resecciones` y 3 subpáginas + `/esofagectomia` + `/tumores-mediastino`) | Médicos referentes |
-| cancerpulmonar.cl | 8 (incl. `/nodulo-pulmonar`, 17-oct-2026) | Pacientes |
+| cancerpulmonar.cl | 9 (incl. `/nodulo-pulmonar` 17-oct y `/me-pueden-operar` 19-dic-2026) | Pacientes |
 | broncoscopia.cl | 3 | Dual |
 | hiperhidrosis.cl | 16 | Pacientes |
 | videotoracoscopia.cl | 2 (`/` + `/cirugia-nodulo-pulmonar`, 27-oct-2026) | VATS |
@@ -287,7 +288,7 @@ que el resto es lento.
 | 1 | **cancerpulmonar.cl:** reindexación de 4 páginas solicitada el 12-oct | Verificar |
 | 2 | **CTR:** publicados el 18-dic-2026 (aprobado por David, `3db2b47`): videotoracoscopia `/` «Videotoracoscopía (VATS): qué es · Dr. David Lazo Pérez» y cancerpulmonar `/nodulo-pulmonar` «Nódulo pulmonar: ¿es cáncer? · Dr. David Lazo Pérez», con descripción nueva. Medir ≈15-ene-2027 (línea base 16-nov→13-dic: vtc 901 impr/0 clics; nódulo 975/3). Siguen pendientes `/sobrevida` y `/ebus` (este no se toca, §2) | Páginas de video publicadas el 18-dic (§2). Medir videos indexados en GSC ≈ mediados de enero |
 | 2b | Próxima medición IA: Modo IA y Gemini **sin sesión**. Gemini con el panel oculto tarda 2-3 min/respuesta y parte del texto va en nodos que `innerText` de `main` no lee: recorrer shadow DOM | |
-| 3 | **cancerpulmonar.cl:** FAQ publicadas el 4-sep (7 páginas) y aun así no citado. Propuesta: preguntas quirúrgicas que solo responde un cirujano torácico (operabilidad, lobectomía vs segmentectomía, VATS/RATS en cáncer, recuperación, EBUS en la decisión). Con bibliografía y validación de David | Borrador por hacer |
+| 3 | **cancerpulmonar.cl:** `/me-pueden-operar` publicada el 19-dic (§2): medir indexación y consultas ≈ fin de enero. FAQ publicadas el 4-sep (7 páginas) y aun así no citado. Propuesta: preguntas quirúrgicas que solo responde un cirujano torácico (operabilidad, lobectomía vs segmentectomía, VATS/RATS en cáncer, recuperación, EBUS en la decisión). Con bibliografía y validación de David | Borrador por hacer |
 | 5 | `videotoracoscopia.cl` portada: sin `FAQPage` (la subpágina `/cirugia-nodulo-pulmonar` ya lo tiene) | |
 | 7 | `/rats-vs-vats` — contenido nuevo | |
 | 8 | Acordeón de FAQ en `rubor-facial-patologico` (tiene `FAQPage` visible, falta la interfaz) | |

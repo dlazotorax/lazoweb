@@ -454,6 +454,14 @@ def auditar(verbose=False):
     except Exception as e:
         avisos.append(f"videolinks no verificado: {e}")
 
+    # Desplegable «Tratamiento» en el menú de cancerpulmonar.cl (scripts/menucp.py)
+    try:
+        import menucp as _menucp
+        for r in _menucp.procesar(check=True):
+            fallos.append(f"[menucp] {r}: falta el desplegable de Tratamiento — corre: python3 scripts/menucp.py")
+    except Exception as e:
+        avisos.append(f"menucp no verificado: {e}")
+
     # Ítem de Wikidata en sameAs (junto al ORCID) y visible en /perfil y /cv (scripts/wikidata.py)
     try:
         import wikidata as _wikidata

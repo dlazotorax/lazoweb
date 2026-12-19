@@ -262,3 +262,7 @@ s = re.sub(r'\n?<!-- firma-rev -->.*?<!-- /firma-rev -->\n?', '\n', s, flags=re.
 assert 'nodulo-pulmonar#' not in s and 'Fleischner' not in s.split('<main')[1].split('</main>')[0]
 (D / 'me-pueden-operar.html').write_text(s, encoding='utf-8')
 print('✓', D / 'me-pueden-operar.html', len(TITLE), len(DESC))
+
+# Desplegable de Tratamiento en el menú (la plantilla puede venir sin él)
+import subprocess, pathlib
+subprocess.run(["python3", str(pathlib.Path(__file__).resolve().parents[2] / "scripts" / "menucp.py")], check=True)

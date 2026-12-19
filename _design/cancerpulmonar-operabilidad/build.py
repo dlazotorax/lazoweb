@@ -11,7 +11,7 @@ T = (D / 'nodulo-pulmonar.html').read_text(encoding='utf-8')
 URL = 'https://cancerpulmonar.cl/me-pueden-operar'
 TITLE = '¿Me pueden operar de cáncer pulmonar? · Dr. David Lazo Pérez'
 H1 = '¿Me pueden operar del cáncer de pulmón?'
-DESC = 'Operabilidad en cáncer de pulmón: estadio, VEF1 y DLCO postoperatorios predichos (fórmula), test cardiopulmonar, riesgo cardíaco y alternativas si no se opera.'
+DESC = 'Operabilidad en cáncer de pulmón: estadio, VEF1 y DLCO postoperatorios predichos (fórmula), test cardiopulmonar, riesgo cardíaco y alternativas a la cirugía.'
 FECHA = '2026-12-18'
 
 def ref(n): return f'<sup class="ref"><a href="#ref-{n}">{n}</a></sup>'

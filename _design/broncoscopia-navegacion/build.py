@@ -291,3 +291,6 @@ def main():
 
 
 main()
+# Capa de diseño «D a color» (19-dic-2026): idempotente, solo agrega estilo
+import subprocess, pathlib
+subprocess.run(["python3", str(pathlib.Path(__file__).resolve().parents[2] / "scripts" / "estilo_d.py")], check=True)

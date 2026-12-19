@@ -10,6 +10,8 @@ Comprueba, sobre las páginas publicadas de dist/<dominio>/:
   5. G-X3GX2HCVZL presente exactamente una vez por página.
   6. title <= 60, description entre 120 y 158, sin duplicados.
   7. @id canónico presente y sin @id locales alternativos.
+  8. Toda <img> con width/height (medidas.py) y videos automáticos con
+     prefers-reduced-motion (movimiento.py); aviso si el © no es del año en curso.
 
 Uso:  python3 scripts/audit.py            (desde la raíz del repo)
       python3 scripts/audit.py --verbose
@@ -477,6 +479,33 @@ def auditar(verbose=False):
             fallos.append(f"[entidad] {r}: url del Physician distinta de /perfil — corre: python3 scripts/entidad.py")
     except Exception as e:
         avisos.append(f"entidad no verificada: {e}")
+
+    # Toda <img> con width/height intrínsecos (scripts/medidas.py)
+    try:
+        import medidas as _medidas
+        for r in _medidas.procesar(check=True):
+            fallos.append(f"[medidas] {r}: img sin width/height — corre: python3 scripts/medidas.py")
+    except Exception as e:
+        avisos.append(f"medidas no verificadas: {e}")
+
+    # Videos automáticos respetan prefers-reduced-motion (scripts/movimiento.py)
+    try:
+        import movimiento as _movimiento
+        for r in _movimiento.procesar(check=True):
+            fallos.append(f"[movimiento] {r}: video automático sin prefers-reduced-motion — corre: python3 scripts/movimiento.py")
+    except Exception as e:
+        avisos.append(f"movimiento no verificado: {e}")
+
+    # © del pie con el año en curso (se excluyen citas como «© 2024, American College…»)
+    import datetime as _dt
+    anio = str(_dt.date.today().year)
+    viejos = {}
+    for pagina in archivos:
+        for y in re.findall(r"(?:©|&copy;)\s*(20\d\d)(?!\s*,)", pagina.read_text(encoding="utf-8", errors="replace")):
+            if y != anio:
+                viejos.setdefault(y, []).append(str(pagina.relative_to(DIST)))
+    for y, donde in viejos.items():
+        avisos.append(f"[©] {len(donde)} página(s) con © {y} (año en curso {anio}): {', '.join(donde[:3])}{'…' if len(donde) > 3 else ''}")
 
     # Duplicados
     for titulo, donde in titles.items():

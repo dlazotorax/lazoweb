@@ -718,6 +718,11 @@
        se carga y arranca solo cuando el usuario llega a esa sección. */
     (function () {
       var v = document.querySelector('video[data-src]');
+      if (v && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var so = document.createElement('source');
+        so.src = v.dataset.src; so.type = 'video/mp4';
+        v.appendChild(so); v.setAttribute('controls', ''); v = null;
+      }
       if (!v) return;
       function cargar() {
         if (v.dataset.cargado) return;

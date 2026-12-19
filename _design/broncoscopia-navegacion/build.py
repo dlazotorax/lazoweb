@@ -291,3 +291,7 @@ def main():
 
 
 main()
+
+# Retoque visual de broncoscopia.cl (19-dic-2026): se vuelve a aplicar tras regenerar.
+import os, subprocess
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts", "retoque_broncoscopia.py")], check=True)

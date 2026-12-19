@@ -174,6 +174,8 @@ footer a{color:#D8D8D8!important}
 .hero-inner{padding:40px 18px 40px!important}
 .cta-unified .cta-contact-grid,.cta-section .cta-contact-grid{grid-template-columns:1fr!important}
 .cta-unified,.cta-section{padding:48px 18px 64px!important}}
+/* ilustración intervencional: tamaño de la página original, sin ensancharse en una columna */
+.interv-photo-lg{max-width:518px!important}
 @media(prefers-reduced-motion:reduce){#hero-bg{transition:none!important}}
 """
 

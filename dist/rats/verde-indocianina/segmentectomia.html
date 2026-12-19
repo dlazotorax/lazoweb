@@ -288,6 +288,7 @@
     }, true);
   </script>
 <link rel="stylesheet" href="/espacio.css">
+<style id="medidas">:where(img[width][height]){height:auto}</style>
 </head>
 <body>
 <div style="background:#F6F5F1">
@@ -361,7 +362,7 @@
         <div style="flex:1 1 320px;max-width:560px"><p style="font-size:17px;font-weight:500;max-width:920px;margin-bottom:14px">Segmentectomía anatómica robótica del segmento posterior del lóbulo superior derecho (S2). Se seccionan en forma selectiva la arteria, el bronquio y la vena del segmento; luego, el ICG intravenoso con la visión Firefly® delimita el segmento sin perfusión y el plano intersegmentario, que se secciona con endograpadora.</p><p style="font-size:14px"><a href="https://www.youtube.com/shorts/BykskDhQulc" target="_blank" rel="noopener">Ver en YouTube →</a> · <a href="/video/segmentectomia-s2-icg">Página del video →</a></p></div>
       </div>
       <script>(function(){var v=document.currentScript.parentNode.querySelector('video.vid-auto');if(!v)return;
-      if(!('IntersectionObserver' in window)){v.setAttribute('controls','');return;}
+      if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){v.setAttribute('controls','');return;}
       new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){v.setAttribute('controls','');});}else{v.pause();}});},{threshold:0.5}).observe(v);})();</script>
     </section>
 
@@ -397,7 +398,7 @@
       <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,5vw,68px);line-height:0.9;margin-bottom:32px">Hable directamente con el especialista</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:32px">
         <div style="display:flex;gap:16px;align-items:flex-start">
-          <img src="https://rats.cl/imgs/foto-dr-lazo.jpg" alt="Dr. David Lazo Pérez, cirujano torácico" style="width:96px;height:96px;object-fit:cover;object-position:center 10%;border:2px solid #0B0B0B" loading="lazy" />
+          <img width="1007" height="1388" src="https://rats.cl/imgs/foto-dr-lazo.jpg" alt="Dr. David Lazo Pérez, cirujano torácico" style="width:96px;height:96px;object-fit:cover;object-position:center 10%;border:2px solid #0B0B0B" loading="lazy" />
           <div>
             <p style="font-size:17px;font-weight:700">Dr. David Lazo Pérez</p>
             <p style="font-size:14px;color:#3A3A3A">Cirujano Torácico · FACS</p>

@@ -1,6 +1,6 @@
 # ESTADO — Red web Dr. David Lazo Pérez
 
-> **Última actualización: 18 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
+> **Última actualización: 19 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
 > métricas vigentes y pendientes. Todo lo narrativo (sesiones, razonamientos, cómo se llegó a cada
 > dato) está en **`ESTADO-historico.md`**; la versión larga de este archivo, tal como estaba al
 > 22-sep-2026, está al final de ese histórico.
@@ -113,6 +113,7 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 - **`scripts/entidad.py`** fija `"url": "https://cirugiatoracica.cl/perfil"` en todos los nodos `Physician` del `@id` canónico (antes había 16 variantes). Correrlo, igual que `firma.py`, tras regenerar páginas desde `_design/`; `audit.py` lo verifica. Las fotos (`image`) **se dejan como están** por decisión de David (5-dic-2026): unificarlas obligaría a cambiar fotos visibles.
 - **`scripts/youtube.py`** pone el canal de YouTube (`https://www.youtube.com/@david-lazo-torax`) en `sameAs` y como enlace visible junto a cada enlace al Instagram personal (52 páginas). Correrlo, igual que `firma.py`, tras regenerar páginas desde `_design/`; `audit.py` lo verifica.
 - **`scripts/wikidata.py`** pone el ítem de Wikidata (`https://www.wikidata.org/wiki/Q142391977`) en cada `sameAs` que lleva el ORCID (51 páginas) y visible en `/perfil` (tarjeta junto a ORCID) y `/cv` (nota de identificadores). Aprobado por David el 8-dic-2026. Correrlo tras regenerar páginas desde `_design/`; `audit.py` lo verifica.
+- **`scripts/medidas.py`** agrega `width`/`height` intrínsecos (Pillow) a cada `<img>` que no los trae y una regla `:where(img[width][height]){height:auto}` por página: reserva el espacio (CLS) sin cambiar cómo se ve (verificado con capturas idénticas píxel a píxel). **`scripts/movimiento.py`** hace que los videos que parten solos (rats `vid-auto`, `yt-auto`, `video[data-src]` de las portadas de rats y broncoscopia) respeten `prefers-reduced-motion`: portada con controles, sin arranque automático. Correr ambos tras regenerar páginas desde `_design/`; `audit.py` falla si faltan, y avisa si el © del pie no es del año en curso. Checklist de diseño para páginas nuevas: **`_design/GUIA.md`** (aprobada por David el 19-dic-2026, adaptada de Taste Skill).
 - **Clon superficial:** `lastmod.py` da desfases falsos con `--depth` corto; `git fetch --depth=1000 origin main` antes de auditar.
 - **Opérculo:** la fuente es `_design/maquetas/operculo/_build/lienzo-design-v2.dc.html`; se regenera con
   `python3 _design/maquetas/operculo/_build/convert_dc.py --publicar`. **No editar los HTML generados.**
@@ -333,5 +334,6 @@ frecuencias por decisión de David (§2; la tabla tenía 14 filas, no 11). Detal
 | `ESTADO.md` | Este documento |
 | `ESTADO-historico.md` | Registro cronológico completo y la versión larga de ESTADO al 22-sep-2026 |
 | `scripts/audit.py` | Auditoría previa a cada push |
+| `_design/GUIA.md` | Checklist de diseño para páginas nuevas y regeneradas |
 | Carpeta local: `CV_David_Lazo_2026.docx/.pdf`, `CV David Lazo 2024 (con fechas).pdf`, `lazo_31_publicaciones.bib`, `ORCID-*.md`, `apply_orcid.py`, `GBP-servicios.md` | Respaldo y fuentes. **`.github-token`: nunca commitear** |
 | Docs del Project en claude.ai (`claude/…`) | Informes fechados: reanálisis, auditorías, decisiones (p. ej. `decision-no-pedir-backlinks.md`) |

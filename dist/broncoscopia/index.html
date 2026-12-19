@@ -1899,6 +1899,14 @@ img,video,iframe{max-width:100%}
     (function () {
       var vs = document.querySelectorAll('video[data-src]');
       if (!vs.length) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        vs.forEach(function (v) {
+          var so = document.createElement('source');
+          so.src = v.dataset.src; so.type = 'video/mp4';
+          v.appendChild(so); v.setAttribute('controls', '');
+        });
+        return;
+      }
       function cargar(v) {
         if (v.dataset.cargado) return;
         v.dataset.cargado = '1';

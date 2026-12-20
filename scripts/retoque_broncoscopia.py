@@ -43,7 +43,7 @@ h1 em,h2 em,h3 em,h1 i,h2 i,.hero-title em,.hero-h1 em,.section-title em,.sec-ti
 
 .interv-photo-lg{{max-width:72%!important}}
 @media(max-width:960px){{
-.interv-photo-lg{{max-width:420px!important;margin-left:auto!important;margin-right:auto!important}}
+.interv-photo-lg{{max-width:min(80%,420px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}}
 section picture{{display:block!important}}
 section picture>img,section figure img,section div>img{{max-width:80%!important;height:auto!important;margin-left:auto!important;margin-right:auto!important;display:block!important}}
 .interv-photo-lg picture>img{{max-width:100%!important}}

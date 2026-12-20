@@ -1312,13 +1312,14 @@ body:not(#r) .c-amber,body:not(#r) .c-violet,body:not(#r) .c-red,body:not(#r) .c
 body:not(#r) .abl-card{border-top-width:1px!important}
 body:not(#r) [style*="text-transform:uppercase"],body:not(#r) [style*="text-transform: uppercase"]{text-transform:none!important;letter-spacing:.01em!important}
 body:not(#r) .step-num{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;opacity:.6;font-weight:600!important}
-body:not(#r) .interv-photo-lg{max-width:72%!important}
+body:not(#r) .interv-photo-lg{max-width:72%!important;overflow:visible!important;border:1px solid #DADDE1!important;background:#fff!important;padding:12px 12px 10px!important;border-radius:6px!important;box-shadow:none!important}
+body:not(#r) .interv-caption{font-size:.8rem;color:#6B6B6B;margin:.45rem 0 0;line-height:1.4}
 @media(max-width:960px){
 body:not(#r) .interv-photo-lg{max-width:min(80%,420px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}
 body:not(#r) section picture{display:block!important}
 body:not(#r) section picture>img,body:not(#r) section figure img,body:not(#r) section div>img{max-width:80%!important;height:auto!important;margin-left:auto!important;margin-right:auto!important;display:block!important}
 body:not(#r) .interv-photo-lg picture>img{max-width:100%!important}
-body:not(#r) .photo-frame,body:not(#r) .ebus-photo,body:not(#r) .interv-photo-lg,body:not(#r) .bio-photo,body:not(#r) figure{background:none!important;border:0!important}
+body:not(#r) .photo-frame,body:not(#r) .ebus-photo,body:not(#r) .bio-photo,body:not(#r) figure{background:none!important;border:0!important}
 }</style>
 <!-- /retoque -->
 </head>
@@ -1597,9 +1598,11 @@ body:not(#r) .photo-frame,body:not(#r) .ebus-photo,body:not(#r) .interv-photo-lg
         <div class="interv-visual">
           <div class="interv-photo-lg">
             <picture><source srcset="imgs/rigida-ilustracion-ai.webp" type="image/webp"><img src="imgs/rigida-ilustracion-ai.png" alt="Ilustración de broncoscopía rígida para tratamiento de obstrucción y ablación tumoral de vía aérea" loading="lazy" / width="1024" height="1024" decoding="async"></picture>
+            <p class="interv-caption">Stent autoexpandible</p>
           </div>
           <div class="interv-photo-lg">
             <picture><source srcset="imgs/criosondas-calibres.webp" type="image/webp"><img src="imgs/criosondas-calibres.jpg" alt="Criosondas flexibles de 1,1 mm, 1,7 mm y 2,4 mm de diámetro" loading="lazy" width="595" height="372" decoding="async"></picture>
+            <p class="interv-caption">Criosondas desechables</p>
           </div>
         </div>
       </div>

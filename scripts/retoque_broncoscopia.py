@@ -41,13 +41,14 @@ h1 em,h2 em,h3 em,h1 i,h2 i,.hero-title em,.hero-h1 em,.section-title em,.sec-ti
 [style*="text-transform:uppercase"],[style*="text-transform: uppercase"]{{text-transform:none!important;letter-spacing:.01em!important}}
 .step-num{{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;opacity:.6;font-weight:600!important}}
 
-.interv-photo-lg{{max-width:72%!important}}
+.interv-photo-lg{{max-width:72%!important;overflow:visible!important;border:1px solid #DADDE1!important;background:#fff!important;padding:12px 12px 10px!important;border-radius:6px!important;box-shadow:none!important}}
+.interv-caption{{font-size:.8rem;color:#6B6B6B;margin:.45rem 0 0;line-height:1.4}}
 @media(max-width:960px){{
 .interv-photo-lg{{max-width:min(80%,420px)!important;width:100%!important;margin-left:auto!important;margin-right:auto!important}}
 section picture{{display:block!important}}
 section picture>img,section figure img,section div>img{{max-width:80%!important;height:auto!important;margin-left:auto!important;margin-right:auto!important;display:block!important}}
 .interv-photo-lg picture>img{{max-width:100%!important}}
-.photo-frame,.ebus-photo,.interv-photo-lg,.bio-photo,figure{{background:none!important;border:0!important}}
+.photo-frame,.ebus-photo,.bio-photo,figure{{background:none!important;border:0!important}}
 }}
 """
 

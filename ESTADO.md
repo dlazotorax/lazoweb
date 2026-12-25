@@ -1,6 +1,6 @@
 # ESTADO — Red web Dr. David Lazo Pérez
 
-> **Última actualización: 19 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
+> **Última actualización: 25 dic 2026.** Documento de trabajo: reglas, decisiones, datos canónicos,
 > métricas vigentes y pendientes. Todo lo narrativo (sesiones, razonamientos, cómo se llegó a cada
 > dato) está en **`ESTADO-historico.md`**; la versión larga de este archivo, tal como estaba al
 > 22-sep-2026, está al final de ese histórico.
@@ -77,7 +77,8 @@ Correr `python3 scripts/audit.py` y **no pushear con hallazgos**.
 | **Firma visible de autoría y revisión al final del contenido** en las páginas clínicas (46): «Escrito y revisado por Dr. David Lazo Pérez, cirujano torácico, FACS · Revisión clínica: <`lastReviewed`> · Perfil · Currículum», + aviso médico donde faltaba. Ubicación elegida por David (al final, no bajo el H1). Excluye `/perfil`, `/docencia`, `/cv`, `/publicaciones`, `/links`. La genera `scripts/firma.py` | 5-dic-2026 |
 | rats.cl **espaciado** (aprobado por David 6-dic-2026): `dist/rats/espacio.css`, enlazada en todas las páginas de rats con `scripts/espacio.py` (idempotente; correr después de regenerar con `_design/`; `audit.py` falla si falta). Solo espacios: secciones a 64-96 px con un solo filete (el del título), tarjetas con 32 px de relleno, interlineado 1,6-1,7, márgenes laterales 32 px (20 en móvil). Paleta, tipografía y contenido sin cambios. En subpáginas apunta a los estilos en línea por atributo con `!important` | 6-dic-2026 |
 | **Sin página de trasplante pulmonar**: David ya no hace trasplante. El título «Cirujano Torácico y de Trasplante Pulmonar» de su Instagram se mantiene | 5-dic-2026 |
-| **broncoscopia.cl `/ebus` no se toca** (incluidas sus cifras de CryoEBUS). No proponer correcciones ni listarla como defecto | 5-dic-2026 |
+| **broncoscopia.cl `/ebus` no se toca** (incluidas sus cifras de CryoEBUS). No proponer correcciones ni listarla como defecto. Excepción autorizada por David el 25-dic-2026: el video explicativo del EBUS | 5-dic-2026 |
+| **Videos explicativos para pacientes** (pestaña Videos de @david-lazo-torax; publicación aprobada por David): EBUS (fzQKtF-7_Ig) en broncoscopia.cl `/ebus`, nódulo pulmonar (GiTUrT9FwiM) en cancerpulmonar.cl `/nodulo-pulmonar`, día de la cirugía robótica (43iKgs66RbI) en la portada de rats.cl (§2). Portada propia que carga el reproductor de YouTube al tocarla; `VideoObject` solo en esas páginas. Fuente: `scripts/videospacientes.py` (idempotente; editar textos ahí, no en los HTML) | 25-dic-2026 |
 | **hiperhidrosis.cl sin HCSBA**: en HCSBA no hay capacidad para operar patología no grave. Afiliación solo CLC en ese dominio (JSON-LD, `llms.txt` y texto); excepción a la coincidencia del `@id` (§5) | 12-oct-2026 |
 | Hero de `/publicaciones` (imagen IA con taza STS) **se mantiene** por decisión de David hasta tener foto real de congreso | ago-2026 |
 | **Nombre visible: siempre «Dr. David Lazo Pérez»** en títulos, metas, marca, pies, FAQ y `alt`. «el Dr. Lazo» solo como segunda mención en prosa; donde aparece, el `Physician` lleva `"alternateName": "Dr. Lazo"`. Fuentes generadas (opérculo, hiperhidrosis, cancerpulmonar F2) corregidas en `_design/` | 20-oct-2026 |

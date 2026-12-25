@@ -99,11 +99,12 @@ CIRUGIA = {
     <h2>¿A qué altura se secciona el nervio?</h2>
     <p>Depende de la zona que suda. El consenso de la Society of Thoracic Surgeons nombra el nivel según la costilla sobre la que se interrumpe la cadena<sup><a href="#ref-1">1</a></sup>:</p>
     <ul>
-      <li>Solo manos: sobre la 3.ª o la 4.ª costilla.</li>
-      <li>Axilas, o manos y axilas: sobre la 4.ª y la 5.ª costilla.</li>
+      <li>Solo manos: sobre la 3.ª costilla, el nivel que deja las manos más secas. La 4.ª es una alternativa razonable, con manos algo menos secas.</li>
+      <li>Manos y axilas: sobre la 4.ª y la 5.ª costilla.</li>
+      <li>Solo axilas: sobre la 4.ª y la 5.ª costilla. La 5.ª sola también es una opción.</li>
     </ul>
     <figure class="esquema">
-      """ + esquema([("Manos", "3.ª o 4.ª costilla", 3, 4), ("Axilas", "4.ª y 5.ª costilla", 4, 5)]) + """
+      """ + esquema([("Manos", "3.ª (o 4.ª) costilla", 3, 4), ("Axilas", "4.ª y 5.ª costilla", 4, 5)]) + """
       <figcaption>Altura de la sección según la zona, de acuerdo con el consenso de la Society of Thoracic Surgeons.</figcaption>
     </figure>
 
@@ -186,9 +187,9 @@ PALMAR = {
 
     <h2>¿Cómo se opera la sudoración de las manos?</h2>
     <p>La cirugía no se hace en las manos. Se secciona la cadena simpática, el nervio que les ordena sudar, dentro del tórax y por dos incisiones en cada axila, de 3&nbsp;mm y 5&nbsp;mm. Se realiza con anestesia general y dura menos de una hora.</p>
-    <p>Cuando sudan solo las manos, el consenso de la Society of Thoracic Surgeons sitúa la sección sobre la 3.ª o la 4.ª costilla<sup><a href="#ref-1">1</a></sup>. Un metaanálisis de 10 estudios y 1.195 pacientes no encontró diferencias entre los niveles T3 y T4 en la resolución de los síntomas ni en la satisfacción<sup><a href="#ref-2">2</a></sup>.</p>
+    <p>Cuando sudan solo las manos, el consenso de la Society of Thoracic Surgeons considera óptima la sección sobre la 3.ª costilla, porque es la que deja las manos más secas, y razonable la sección sobre la 4.ª<sup><a href="#ref-1">1</a></sup>. Un metaanálisis de 10 estudios y 1.195 pacientes no encontró diferencias entre los niveles T3 y T4 en la resolución de los síntomas ni en la satisfacción<sup><a href="#ref-2">2</a></sup>.</p>
     <figure class="esquema">
-      """ + esquema([("Manos", "3.ª o 4.ª costilla", 3, 4)]) + """
+      """ + esquema([("Manos", "3.ª (o 4.ª) costilla", 3, 4)]) + """
       <figcaption>Altura de la sección en la hiperhidrosis palmar aislada.</figcaption>
     </figure>
     <p>El detalle de la técnica está en la página de <a href="/cirugia-hiperhidrosis/">simpatectomía por hiperhidrosis</a>.</p>

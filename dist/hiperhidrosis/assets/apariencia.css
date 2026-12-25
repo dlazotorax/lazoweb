@@ -236,3 +236,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid #E9A13B; outline-offs
 @media (prefers-reduced-motion: reduce) { .zona { transition: none; } html { scroll-behavior: auto; } }
 .page-hero .eyebrow { display: block; font-size: 16px; color: var(--teal-bright); margin-bottom: 14px; }
 .page-hero .meta a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Menús por zona y por severidad: nombre corriente y, debajo, el término médico */
+.nav-drop__menu a small, .mnav-drop__menu a small { display: block; font-size: 14px; font-weight: 400; line-height: 1.35; color: var(--ink-soft); margin-top: 2px; }
+.nav-drop__menu a { font-weight: 600; }
+.footer-grid { grid-template-columns: 1.7fr 1fr 1fr 1fr 1fr; gap: 36px; }

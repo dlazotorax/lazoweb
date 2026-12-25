@@ -81,7 +81,7 @@ def portada():
 
 <section id="tratamientos" class="seccion niveles">
   <div class="dos">
-    <h2>Tratamientos disponibles</h2>
+    <h2>Tratamientos según severidad</h2>
     <p>Existen numerosas alternativas, desde desodorantes especiales hasta la cirugía. La elección depende de la localización y la severidad de cada caso.</p>
   </div>
 {niveles()}
@@ -117,6 +117,59 @@ def portada():
 '''
 
 
+# Menú: dos entradas a los tratamientos, por zona del cuerpo y por severidad
+MENU_ZONA = [
+    ("/hiperhidrosis-palmar/", "Manos", "Hiperhidrosis palmar"),
+    ("/hiperhidrosis-axilar/", "Axilas", "Hiperhidrosis axilar"),
+    ("/2021/01/12/por-que-me-sudan-tanto-los-pies/", "Pies", "Hiperhidrosis plantar"),
+    ("/rubor-facial-patologico/", "Rubor facial", "Enrojecimiento de la cara"),
+]
+MENU_GRADO = [
+    ("/hiperhidrosis-localizada-leve/", "Leve", "Antitranspirantes médicos"),
+    ("/hiperhidrosis-localizada-moderada/", "Moderada", "Toxina botulínica, iontoforesis, medicación oral"),
+    ("/hiperhidrosis-localizada-severa/", "Severa", "Cirugía: simpatectomía"),
+    ("/test-nivel-de-severidad/", "¿Cuál es la mía?", "Test de nivel de severidad"),
+]
+MENUS = [("zona", "Por zona", MENU_ZONA), ("severidad", "Por severidad", MENU_GRADO)]
+CARET = '<span class="nav-drop__caret" aria-hidden="true">▾</span>'
+
+
+def items(lista, sangria):
+    return "".join(f'{sangria}<li><a href="{u}">{a}<small>{b}</small></a></li>\n' for u, a, b in lista)
+
+
+def menu(t):
+    esc = "".join(f'''    <div class="nav-drop">
+      <button type="button" class="navlink-d nav-drop__btn" aria-haspopup="true" aria-expanded="false" aria-controls="drop-{i}">{n}{CARET}</button>
+      <ul class="nav-drop__menu" id="drop-{i}">
+{items(l, "        ")}      </ul>
+    </div>
+''' for i, n, l in MENUS)
+    mov = "".join(f'''  <div class="mnav-drop">
+    <button type="button" class="mnav-drop__btn" aria-haspopup="true" aria-expanded="false" aria-controls="mdrop-{i}">{n}{CARET}</button>
+    <ul class="mnav-drop__menu" id="mdrop-{i}" hidden>
+{items(l, "        ")}    </ul>
+  </div>
+''' for i, n, l in MENUS)
+    t = re.sub(r'(?<=class="navlink-d">¿Qué es\?</a>\n).*?(?= *<a href="/cirugia-hiperhidrosis/" class="navlink-d">)', lambda m: esc, t, count=1, flags=re.S)
+    t = re.sub(r'(<div class="mobile-nav".*?<a href="/sobre-la-hiperhidrosis/">¿Qué es\?</a>\n).*?(?=  <a href="/cirugia-hiperhidrosis/">Cirugía</a>)', lambda m: m[1] + mov, t, count=1, flags=re.S)
+    # El test queda dentro de «Por severidad»; cirugiatoracica.cl sigue en el pie
+    t = re.sub(r'\n *<a href="/test-nivel-de-severidad/"(?: class="navlink-d")?>Test</a>', "", t)
+    t = re.sub(r'\n *<a href="https://cirugiatoracica\.cl"(?: class="navlink-d")?>cirugiatoracica\.cl</a>', "", t)
+    # Pie: los mismos dos grupos
+    cols = "".join(f'''    <div>
+      <div class="footer-col__title">{n}</div>
+      <div class="footer-col__links">
+{"".join(f'        <a href="{u}" class="flink">{("Rubor facial patológico" if "rubor" in u else b) if i == "zona" else "Hiperhidrosis " + a.lower() if u.startswith("/hiper") else b}</a>{chr(10)}' for u, a, b in l)}      </div>
+    </div>
+''' for i, n, l in MENUS)
+    if 'footer-col__title">Por zona' not in t:
+        t = t.replace('    <div>\n      <div class="footer-col__title">Navegación</div>', cols + '    <div>\n      <div class="footer-col__title">Navegación</div>')
+        for u in ("/#tratamientos", "/rubor-facial-patologico/", "/test-nivel-de-severidad/"):
+            t = re.sub(rf'\n *<a href="{re.escape(u)}" class="flink">(?:Tratamientos|Rubor facial patológico|Test de severidad)</a>(?=\n *<a href="/(?:cirugia|rubor|test|blog))', "", t)
+    return t
+
+
 def comun(t):
     if "apariencia.css" not in t:
         t = t.replace('<link rel="stylesheet" href="/assets/site.css">', '<link rel="stylesheet" href="/assets/site.css">\n  <link rel="stylesheet" href="/assets/apariencia.css">')
@@ -126,6 +179,7 @@ def comun(t):
     t = re.sub(r'\n *<a href="/rubor-facial-patologico/"(?: class="navlink-d")?>Rubor facial</a>', "", t)  # sigue en «Tratamientos» y en el pie
     t = re.sub(r'(?m)^( *)<li><a href="/hiperhidrosis-palmar/">Hiperhidrosis palmar \(manos\)</a></li>\n(?! *<li><a href="/hiperhidrosis-axilar/">)',
                lambda m: m[0] + m[1] + '<li><a href="/hiperhidrosis-axilar/">Hiperhidrosis axilar (axilas)</a></li>\n', t)
+    t = menu(t)
     # Las miniaturas de 400 px se ven borrosas a este tamaño: se usa la foto grande del mismo artículo
     def grande(m):
         w, h = Image.open(SITIO / "assets" / f"post-{m[1]}.jpg").size

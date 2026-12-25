@@ -104,13 +104,13 @@ CIRUGIA = {
     <ul>
       <li>Manos: sobre la 4.ª costilla (R4).</li>
       <li>Axilas: sobre la 4.ª costilla (R4).</li>
-      <li>Cara: sobre la 3.ª costilla (R3).</li>
+      <li>Sudor de la cara: sobre la 3.ª costilla (R3).</li>
     </ul>
     <figure class="esquema">
-      """ + esquema([("Cara", "3.ª costilla (R3)", 3, 3), ("Manos y axilas", "4.ª costilla (R4)", 4, 4)]) + """
+      """ + esquema([("Sudor facial", "3.ª costilla (R3)", 3, 3), ("Manos y axilas", "4.ª costilla (R4)", 4, 4)]) + """
       <figcaption>Altura de la sección de la cadena simpática según la zona.</figcaption>
     </figure>
-    <p>El consenso de la Society of Thoracic Surgeons sugiere R3 para la cara. En las manos considera óptima R3 y razonable R4, y en las axilas recomienda R4 y R5<sup><a href="#ref-1">1</a></sup>. En un estudio aleatorizado con 64 pacientes con hiperhidrosis axilar, la sección solo a nivel T4 controló la sudoración en todos los casos al año de seguimiento<sup><a href="#ref-2">2</a></sup>.</p>
+    <p>El consenso de la Society of Thoracic Surgeons sugiere R3 para el sudor de la cara. En las manos considera óptima R3 y razonable R4, y en las axilas recomienda R4 y R5<sup><a href="#ref-1">1</a></sup>. En un estudio aleatorizado con 64 pacientes con hiperhidrosis axilar, la sección solo a nivel T4 controló la sudoración en todos los casos al año de seguimiento<sup><a href="#ref-2">2</a></sup>.</p>
 
     <h2>Resultados</h2>
     <p>El efecto se nota al despertar de la anestesia. En general el éxito de esta operación es superior al 95%, dependiendo de la zona a tratar:</p>

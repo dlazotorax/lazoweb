@@ -19,8 +19,8 @@ GOTA = '<svg viewBox="0 0 17 23" aria-hidden="true"{c}><path d="M8.5 0C8.5 0 0 9
 ZONAS = [
     ("/hiperhidrosis-palmar/", "sudor-palma-mano.jpg", "Palma de una mano con una gota de sudor", "Manos", "Hiperhidrosis palmar", (1280, 500), "34% center"),
     ("/hiperhidrosis-axilar/", "zona-axilar.jpg", "Camisa azul con una mancha de sudor en la axila", "Axilas", "Hiperhidrosis axilar", (1280, 500), "72% center"),
-    ("/cirugia-hiperhidrosis/", "zona-palmar.jpg", "Hombre que se seca el sudor de la frente", "Cara", "Hiperhidrosis facial", (1280, 500), "22% center"),
-    ("/2021/01/12/por-que-me-sudan-tanto-los-pies/", "post-pies.jpg", "Pies descalzos sobre una superficie mojada", "Pies", "Hiperhidrosis plantar", (1080, 675), "50% center"),
+    ("/hiperhidrosis-facial/", "zona-palmar.jpg", "Hombre que se seca el sudor de la frente", "Cara", "Hiperhidrosis facial", (1280, 500), "22% center"),
+    ("/hiperhidrosis-plantar/", "post-pies.jpg", "Pies descalzos sobre una superficie mojada", "Pies", "Hiperhidrosis plantar", (1080, 675), "50% center"),
 ]
 
 NIVELES = [
@@ -121,7 +121,8 @@ def portada():
 MENU_ZONA = [
     ("/hiperhidrosis-palmar/", "Manos", "Hiperhidrosis palmar"),
     ("/hiperhidrosis-axilar/", "Axilas", "Hiperhidrosis axilar"),
-    ("/2021/01/12/por-que-me-sudan-tanto-los-pies/", "Pies", "Hiperhidrosis plantar"),
+    ("/hiperhidrosis-facial/", "Cara", "Hiperhidrosis facial"),
+    ("/hiperhidrosis-plantar/", "Pies", "Hiperhidrosis plantar"),
     ("/rubor-facial-patologico/", "Rubor facial", "Enrojecimiento de la cara"),
 ]
 MENU_GRADO = [
@@ -163,10 +164,10 @@ def menu(t):
 {"".join(f'        <a href="{u}" class="flink">{("Rubor facial patológico" if "rubor" in u else b) if i == "zona" else "Hiperhidrosis " + a.lower() if u.startswith("/hiper") else b}</a>{chr(10)}' for u, a, b in l)}      </div>
     </div>
 ''' for i, n, l in MENUS)
-    if 'footer-col__title">Por zona' not in t:
-        t = t.replace('    <div>\n      <div class="footer-col__title">Navegación</div>', cols + '    <div>\n      <div class="footer-col__title">Navegación</div>')
-        for u in ("/#tratamientos", "/rubor-facial-patologico/", "/test-nivel-de-severidad/"):
-            t = re.sub(rf'\n *<a href="{re.escape(u)}" class="flink">(?:Tratamientos|Rubor facial patológico|Test de severidad)</a>(?=\n *<a href="/(?:cirugia|rubor|test|blog))', "", t)
+    t = re.sub(r'    <div>\n      <div class="footer-col__title">Por (?:zona|severidad)</div>.*?\n    </div>\n', "", t, flags=re.S)
+    t = t.replace('    <div>\n      <div class="footer-col__title">Navegación</div>', cols + '    <div>\n      <div class="footer-col__title">Navegación</div>')
+    for u in ("/#tratamientos", "/rubor-facial-patologico/", "/test-nivel-de-severidad/"):
+        t = re.sub(rf'\n *<a href="{re.escape(u)}" class="flink">(?:Tratamientos|Rubor facial patológico|Test de severidad)</a>(?=\n *<a href="/(?:cirugia|rubor|test|blog))', "", t)
     return t
 
 

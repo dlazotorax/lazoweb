@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Genera el contenido de /cirugia-hiperhidrosis/, /hiperhidrosis-palmar/ y /hiperhidrosis-axilar/.
+"""Genera el contenido de /cirugia-hiperhidrosis/ y las páginas por zona:
+/hiperhidrosis-palmar/, /hiperhidrosis-axilar/, /hiperhidrosis-facial/ y /hiperhidrosis-plantar/.
 
 Reescribe título, descripción, cabecera, texto y JSON-LD de la página de cirugía, y usa ese
-mismo HTML como plantilla para las páginas palmar y axilar. Se puede correr varias veces.
+mismo HTML como plantilla para las páginas por zona. Se puede correr varias veces.
 Después: firma, entidad, youtube, wikidata, medidas, lastmod y audit (scripts/).
 
 Las FAQ se escriben una sola vez aquí: de la misma lista salen el acordeón y el JSON-LD.
@@ -85,7 +86,7 @@ CIRUGIA = {
     <ul>
       <li><a href="/hiperhidrosis-palmar/">Hiperhidrosis palmar</a> severa. Es la mejor indicación: el resultado es inmediato y el más predecible de todas las localizaciones.</li>
       <li><a href="/hiperhidrosis-axilar/">Hiperhidrosis axilar</a> severa que no cedió con antitranspirantes de cloruro de aluminio, iontoforesis ni toxina botulínica.</li>
-      <li>Hiperhidrosis facial y rubor facial patológico, en casos seleccionados. Es la localización con mayor probabilidad de sudoración compensatoria postoperatoria, por lo que la indicación es más restrictiva.</li>
+      <li><a href="/hiperhidrosis-facial/">Hiperhidrosis facial</a> y rubor facial patológico, en casos seleccionados. Es la localización con mayor probabilidad de sudoración compensatoria postoperatoria, por lo que la indicación es más restrictiva.</li>
     </ul>
     <p>Si la sudoración es <a href="/hiperhidrosis-localizada-leve/">leve</a> o <a href="/hiperhidrosis-localizada-moderada/">moderada</a>, el tratamiento corresponde al dermatólogo. El <a href="/test-nivel-de-severidad/">test de severidad</a> ayuda a orientarse antes de consultar.</p>
 
@@ -274,9 +275,139 @@ AXILAR = {
 """,
 }
 
+FACIAL = {
+    "ruta": "hiperhidrosis-facial",
+    "titulo": "Hiperhidrosis facial: sudor de cara · Dr. David Lazo Pérez",
+    "nombre": "Hiperhidrosis facial: sudor excesivo de la cara",
+    "desc": "Sudor excesivo de cara, frente y cabeza: causas que descartar, tratamiento médico y cuándo se considera la simpatectomía. Dr. David Lazo Pérez.",
+    "imagen": "zona-palmar.jpg",
+    "alt": "Hombre que se seca el sudor de la frente",
+    "condicion": ("Hiperhidrosis facial", "Hiperhidrosis craneofacial"),
+    "lede": 'El sudor excesivo de la cara, la frente y el cuero cabelludo se trata primero con medicamentos o toxina botulínica. La <a href="/cirugia-hiperhidrosis/">simpatectomía torácica</a> se reserva para casos severos y seleccionados que no respondieron a ellos.',
+    "faq": [
+        ("¿Qué especialista trata el sudor excesivo de la cara?", "El dermatólogo dirige el tratamiento médico. El cirujano torácico evalúa a quienes tienen una hiperhidrosis severa que no respondió a ese tratamiento."),
+        ("¿El sudor de la cara es lo mismo que el rubor facial?", "No. La hiperhidrosis facial es sudor excesivo y el rubor facial es enrojecimiento. Pueden presentarse juntos, pero se evalúan por separado y la altura de la sección quirúrgica es distinta."),
+        ("Me empezó a sudar la cara en la menopausia, ¿es hiperhidrosis?", "Puede serlo. La sudoración de la cara y el cuero cabelludo después de la menopausia está descrita como una forma particular de hiperhidrosis craneofacial. Corresponde una evaluación médica antes de pensar en cirugía."),
+        ("¿Se puede usar toxina botulínica en la frente para el sudor?", "Sí. En una revisión sistemática su efecto duró una mediana de 5 a 6 meses. El principal efecto adverso fue la pérdida transitoria de movilidad de la frente."),
+        ("¿La cirugía deja cicatrices en la cara?", "No. Las incisiones se hacen en la axila, dos por lado, una de 3 mm y otra de 5 mm."),
+    ],
+    "refs": [
+        CERFOLIO,
+        ("Nicholas R, Quddus A, Baker DM. Treatment of primary craniofacial hyperhidrosis: a systematic review. Am J Clin Dermatol. 2015;16(5):361-70.", "10.1007/s40257-015-0136-6"),
+        ("Wolosker N, Faustino CB, da Silva MFA, et al. Current treatment options for craniofacial hyperhidrosis. J Vasc Bras. 2020;19:e20190152.", "10.1590/1677-5449.200152"),
+        ("Fukuda JM, Varella AYM, Teivelis MP, et al. Video-assisted thoracoscopic sympathectomy for facial hyperhidrosis: the influence of the main site of complaint. Ann Vasc Surg. 2018;46:337-344.", "10.1016/j.avsg.2017.06.142"),
+        ("Eustace K, Wilson NJ. Postmenopausal craniofacial hyperhidrosis. Clin Exp Dermatol. 2018;43(2):180-182.", "10.1111/ced.13310"),
+    ],
+    "cuerpo": """
+    <h2>¿Por qué me suda tanto la cara?</h2>
+    <p>En la hiperhidrosis primaria no hay otra enfermedad que lo explique: el sistema nervioso simpático estimula en exceso las glándulas sudoríparas. Predomina en la frente y el labio superior, ocurre casi siempre de día y suele comenzar en la edad adulta<sup><a href="#ref-3">3</a></sup>.</p>
+
+    <h2>¿Qué se debe descartar primero?</h2>
+    <p>Cuando el sudor de la cara aparece en la edad adulta hay que buscar una causa secundaria antes de tratarlo. Entre las descritas están<sup><a href="#ref-3">3</a></sup>:</p>
+    <ul>
+      <li>Menopausia.</li>
+      <li>Hipertiroidismo y diabetes.</li>
+      <li>Medicamentos, entre ellos algunos antidepresivos.</li>
+      <li>Infecciones y enfermedades neurológicas.</li>
+    </ul>
+    <p>Orientan a una causa secundaria el sudor durante el sueño, la baja de peso, la fiebre o el inicio después de comenzar un medicamento. Más detalle en <a href="/2021/02/19/enfermedades-asociadas-a-la-hiperhidrosis/">enfermedades asociadas a la hiperhidrosis</a>.</p>
+
+    <h2>¿Cómo se trata sin cirugía?</h2>
+    <p>El tratamiento médico es el primer paso y lo dirige el dermatólogo. Una revisión sistemática recomienda como primera línea<sup><a href="#ref-2">2</a></sup>:</p>
+    <ul>
+      <li>Anticolinérgicos tópicos, como el glicopirrolato.</li>
+      <li>Anticolinérgicos orales, como la oxibutinina, con control médico por sus efectos adversos.</li>
+      <li>Toxina botulínica intradérmica, que se debe repetir.</li>
+    </ul>
+    <p>Los antitranspirantes con aluminio se usan poco en la cara por el riesgo de irritación<sup><a href="#ref-3">3</a></sup>.</p>
+
+    <h2>¿Cuándo se considera la cirugía?</h2>
+    <p>Cuando se cumplen estas condiciones:</p>
+    <ul>
+      <li>La sudoración es severa e interfiere con el trabajo o la vida social.</li>
+      <li>Es primaria: se descartó otra causa.</li>
+      <li>El tratamiento médico no fue suficiente o no se toleró.</li>
+      <li>No hay una <a href="/cirugia-hiperhidrosis/#contraindicaciones">contraindicación</a>, como la bradicardia extrema.</li>
+    </ul>
+    <p>La cara es la localización con mayor probabilidad de <a href="/2020/11/13/sudoracion-compensatoria-el-temido-efecto-secundario-de-la-simpatectomia/">sudoración compensatoria</a> postoperatoria. Por eso la indicación es más restrictiva que en las manos o las axilas y se conversa en la consulta antes de decidir.</p>
+
+    <h2>¿Cómo es la operación?</h2>
+    <p>Se secciona la cadena simpática dentro del tórax, por dos incisiones en cada axila, de 3&nbsp;mm y 5&nbsp;mm. Se realiza con anestesia general, dura menos de una hora y el alta es el mismo día.</p>
+    <p>Para el sudor de la cara la cadena se secciona sobre la 3.ª costilla (R3), el nivel que sugiere el consenso de la Society of Thoracic Surgeons<sup><a href="#ref-1">1</a></sup>.</p>
+    <figure class="esquema">
+      """ + esquema([("Sudor facial", "3.ª costilla (R3)", 3, 3)]) + """
+      <figcaption>Altura de la sección en la hiperhidrosis facial.</figcaption>
+    </figure>
+    <p>El detalle de la técnica y sus riesgos está en la página de <a href="/cirugia-hiperhidrosis/">simpatectomía por hiperhidrosis</a>.</p>
+
+    <h2>¿Qué resultado se puede esperar?</h2>
+    <p>El éxito en la hiperhidrosis facial es de 95-96%. En una serie de 136 pacientes operados cuya molestia principal era otra zona, casi el 95&nbsp;% de los operados a nivel T3 refirió además algún grado de mejoría del sudor facial<sup><a href="#ref-4">4</a></sup>.</p>
+
+    <h2>¿Quién opera la hiperhidrosis facial?</h2>
+    <p>El Dr. David Lazo Pérez, <a href="https://cirugiatoracica.cl/perfil">cirujano torácico</a> en Santiago, tiene más de 19 años de experiencia en simpatectomía torácica. La evaluación puede ser presencial o por telemedicina.</p>
+""",
+}
+
+PLANTAR = {
+    "ruta": "hiperhidrosis-plantar",
+    "titulo": "Hiperhidrosis plantar: sudor de pies · Dr. David Lazo Pérez",
+    "nombre": "Hiperhidrosis plantar: sudor excesivo de los pies",
+    "desc": "Sudor excesivo de pies: qué tratamientos existen, en qué orden se prueban y por qué la simpatectomía torácica no se indica. Dr. David Lazo Pérez.",
+    "imagen": "post-pies.jpg",
+    "foto": ("post-pies.jpg", 1080, 675),
+    "alt": "Pies descalzos sobre una superficie mojada",
+    "condicion": ("Hiperhidrosis plantar", "Sudor excesivo de los pies"),
+    "lede": "El sudor excesivo de los pies se trata con medidas médicas: antitranspirantes, iontoforesis, medicamentos y toxina botulínica. La simpatectomía torácica, que se usa para manos y axilas, no se indica para tratar los pies.",
+    "faq": [
+        ("¿Qué especialista trata el sudor de los pies?", "El dermatólogo. Indica el tratamiento y también trata las infecciones de la piel que pueden acompañar a la hiperhidrosis plantar."),
+        ("Me sudan las manos y los pies, ¿qué se puede hacer?", "Si el sudor de manos es severo y no respondió al tratamiento médico, se puede evaluar la simpatectomía torácica por las manos. Una parte de los pacientes nota alguna mejoría en los pies, pero no es un resultado que pueda prometerse."),
+        ("¿El sudor de los pies produce hongos?", "Aumenta el riesgo. La humedad favorece las infecciones de la piel por hongos, bacterias y virus."),
+        ("¿La toxina botulínica sirve para los pies?", "Sí, pero su efecto es transitorio, se debe repetir y la inyección en la planta es dolorosa, por lo que suele requerir sedación."),
+        ("¿Por qué me sudan solo los pies?", "En la hiperhidrosis primaria no hay otra enfermedad que lo explique. Afecta a ambos pies, desaparece durante el sueño y puede haber antecedentes familiares."),
+    ],
+    "refs": [
+        ("Walling HW, Swick BL. Treatment options for hyperhidrosis. Am J Clin Dermatol. 2011;12(5):285-95.", "10.2165/11587870-000000000-00000"),
+        ("Vlahovic TC. Plantar hyperhidrosis: an overview. Clin Podiatr Med Surg. 2016;33(3):441-51.", "10.1016/j.cpm.2016.02.010"),
+        ("Lima SO, Santos RS, Moura AMM, et al. A systematic review and meta-analysis to evaluate the efficacy of lumbar sympathectomy for plantar hyperhidrosis. Int J Dermatol. 2019;58(8):982-986.", "10.1111/ijd.14470"),
+    ],
+    "cuerpo": """
+    <h2>¿Cuándo el sudor de los pies es hiperhidrosis?</h2>
+    <p>Se sospecha cuando se cumplen estas características:</p>
+    <ul>
+      <li>Afecta a ambos pies, sin relación con el calor ni el ejercicio.</li>
+      <li>Moja los calcetines y el calzado o hace resbalar el pie.</li>
+      <li>Desaparece durante el sueño.</li>
+      <li>Lleva al menos seis meses.</li>
+    </ul>
+    <p>El <a href="/test-nivel-de-severidad/">test de severidad</a> ayuda a orientarse antes de consultar.</p>
+
+    <h2>¿Cómo se trata?</h2>
+    <p>Una revisión de los tratamientos propone este orden para manos y pies<sup><a href="#ref-1">1</a></sup>. El dermatólogo lo adapta a cada caso:</p>
+    <ol>
+      <li><a href="/hiperhidrosis-localizada-leve/">Antitranspirantes de cloruro de aluminio</a>.</li>
+      <li>Medicamentos orales, con control médico.</li>
+      <li><a href="/hiperhidrosis-localizada-moderada/">Iontoforesis</a>: corriente eléctrica de bajo voltaje, en sesiones que al inicio son tres por semana y luego se espacian.</li>
+      <li>Toxina botulínica: se repite cada 3 a 6 meses y su inyección en la planta es dolorosa.</li>
+    </ol>
+
+    <h2>Cuidado de los pies</h2>
+    <p>La hiperhidrosis plantar aumenta el riesgo de infecciones de la piel<sup><a href="#ref-2">2</a></sup>. Por eso el cuidado del calzado, las plantillas y los calcetines acompaña al tratamiento. Los calcetines se deben cambiar al menos una vez al día.</p>
+
+    <h2>¿La simpatectomía torácica sirve para los pies?</h2>
+    <p>No se indica para eso<sup><a href="#ref-1">1</a></sup>. La cirugía que se usa en la <a href="/hiperhidrosis-palmar/">hiperhidrosis palmar</a> y <a href="/hiperhidrosis-axilar/">axilar</a> secciona la cadena simpática en el tórax, y el sudor de los pies depende de un segmento más bajo de esa cadena.</p>
+    <p>Existe otra operación, la simpatectomía lumbar, que secciona la cadena simpática a nivel lumbar por vía laparoscópica. En un metaanálisis los síntomas se resolvieron en el 92&nbsp;% de los pacientes y el 44&nbsp;% presentó sudoración compensatoria<sup><a href="#ref-3">3</a></sup>. No es la cirugía que se describe en este sitio.</p>
+
+    <h2>¿Cuándo consultar con el cirujano torácico?</h2>
+    <p>Cuando además del sudor de los pies hay una hiperhidrosis severa de manos o axilas que no respondió al tratamiento médico. El Dr. David Lazo Pérez, <a href="https://cirugiatoracica.cl/perfil">cirujano torácico</a> en Santiago, realiza esa evaluación en forma presencial o por telemedicina.</p>
+""",
+}
+
 # Referencias que las FAQ de la página palmar llevan en el acordeón (no en el JSON-LD)
 REF_FAQ = {"¿Las manos quedan demasiado secas?": 4, "¿El sudor de manos puede volver?": 5,
-           "¿El sudor de axilas puede volver después de operar?": 3}
+           "¿El sudor de axilas puede volver después de operar?": 3,
+           "Me empezó a sudar la cara en la menopausia, ¿es hiperhidrosis?": 5,
+           "¿Se puede usar toxina botulínica en la frente para el sudor?": 2,
+           "¿El sudor de los pies produce hongos?": 2}
 
 
 def cuerpo(p):
@@ -355,7 +486,7 @@ def main():
     f = SITIO / CIRUGIA["ruta"] / "index.html"
     t = pagina(f.read_text(encoding="utf-8"), CIRUGIA)
     f.write_text(t, encoding="utf-8")
-    for p in (PALMAR, AXILAR):
+    for p in (PALMAR, AXILAR, FACIAL, PLANTAR):
         g = SITIO / p["ruta"] / "index.html"
         g.parent.mkdir(exist_ok=True)
         g.write_text(pagina(t, p), encoding="utf-8")

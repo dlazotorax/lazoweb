@@ -241,3 +241,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #E9A13B; outline-offs
 .nav-drop__menu a small, .mnav-drop__menu a small { display: block; font-size: 14px; font-weight: 400; line-height: 1.35; color: var(--ink-soft); margin-top: 2px; }
 .nav-drop__menu a { font-weight: 600; }
 .footer-grid { grid-template-columns: 1.7fr 1fr 1fr 1fr 1fr; gap: 36px; }
+
+/* Listas numeradas con el mismo ritmo que las de viñetas */
+.prose ol:not(.refs) { margin: 0 0 1.2em; padding-left: 24px; }
+.prose ol:not(.refs) li { color: var(--ink-soft); font-size: inherit; line-height: 1.7; margin-bottom: 8px; padding-left: 4px; }

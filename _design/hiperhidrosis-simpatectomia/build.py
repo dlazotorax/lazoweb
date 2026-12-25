@@ -14,7 +14,7 @@ from pathlib import Path
 
 SITIO = Path(__file__).resolve().parents[2] / "dist" / "hiperhidrosis"
 BASE = "https://hiperhidrosis.cl"
-REVISION = "2026-12-25"  # provisional: poner la fecha en que David apruebe el texto
+REVISION = "2026-12-25"  # fecha de aprobación de David
 
 
 def esquema(zonas):

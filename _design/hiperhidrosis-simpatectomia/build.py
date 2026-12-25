@@ -486,7 +486,7 @@ def main():
     f = SITIO / CIRUGIA["ruta"] / "index.html"
     t = pagina(f.read_text(encoding="utf-8"), CIRUGIA)
     f.write_text(t, encoding="utf-8")
-    for p in (PALMAR, AXILAR, FACIAL, PLANTAR):
+    for p in (PALMAR, AXILAR, FACIAL):  # PLANTAR: maqueta sin publicar
         g = SITIO / p["ruta"] / "index.html"
         g.parent.mkdir(exist_ok=True)
         g.write_text(pagina(t, p), encoding="utf-8")

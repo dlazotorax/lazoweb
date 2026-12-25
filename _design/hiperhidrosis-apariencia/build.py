@@ -20,7 +20,7 @@ ZONAS = [
     ("/hiperhidrosis-palmar/", "sudor-palma-mano.jpg", "Palma de una mano con una gota de sudor", "Manos", "Hiperhidrosis palmar", (1280, 500), "34% center"),
     ("/hiperhidrosis-axilar/", "zona-axilar.jpg", "Camisa azul con una mancha de sudor en la axila", "Axilas", "Hiperhidrosis axilar", (1280, 500), "72% center"),
     ("/hiperhidrosis-facial/", "zona-palmar.jpg", "Hombre que se seca el sudor de la frente", "Cara", "Hiperhidrosis facial", (1280, 500), "22% center"),
-    ("/hiperhidrosis-plantar/", "post-pies.jpg", "Pies descalzos sobre una superficie mojada", "Pies", "Hiperhidrosis plantar", (1080, 675), "50% center"),
+    ("/2021/01/12/por-que-me-sudan-tanto-los-pies/", "post-pies.jpg", "Pies descalzos sobre una superficie mojada", "Pies", "Hiperhidrosis plantar", (1080, 675), "50% center"),
 ]
 
 NIVELES = [
@@ -122,7 +122,7 @@ MENU_ZONA = [
     ("/hiperhidrosis-palmar/", "Manos", "Hiperhidrosis palmar"),
     ("/hiperhidrosis-axilar/", "Axilas", "Hiperhidrosis axilar"),
     ("/hiperhidrosis-facial/", "Cara", "Hiperhidrosis facial"),
-    ("/hiperhidrosis-plantar/", "Pies", "Hiperhidrosis plantar"),
+    ("/2021/01/12/por-que-me-sudan-tanto-los-pies/", "Pies", "Hiperhidrosis plantar"),
     ("/rubor-facial-patologico/", "Rubor facial", "Enrojecimiento de la cara"),
 ]
 MENU_GRADO = [

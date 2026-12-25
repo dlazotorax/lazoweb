@@ -31,10 +31,11 @@ def esquema(zonas):
     for i, (nombre, detalle, a, b) in enumerate(zonas):
         x = 222
         ya, yb = y[a], y[b]
-        if len(zonas) > 1:
+        if a != b and len(zonas) > 1:
             ya, yb = (ya, yb - 10) if i == 0 else (ya + 14, yb)
         m = (ya + yb) / 2
-        s.append(f'<path d="M{x} {ya}H{x+14}V{yb}H{x}" fill="none" stroke="#15224A" stroke-width="2.5"/>')
+        marca = f"M{x} {ya}H{x+14}" if a == b else f"M{x} {ya}H{x+14}V{yb}H{x}"
+        s.append(f'<path d="{marca}" fill="none" stroke="#15224A" stroke-width="2.5"/>')
         s.append(f'<text x="{x+26}" y="{m-2:g}" font-size="19" font-weight="700" fill="#15224A">{nombre}</text>')
         s.append(f'<text x="{x+26}" y="{m+20:g}" font-size="16" fill="#44516E">{detalle}</text>')
     for n in sorted({n for z in zonas for n in z[2:]}):
@@ -44,6 +45,8 @@ def esquema(zonas):
 
 CERFOLIO = ('Cerfolio RJ, De Campos JR, Bryant AS, et al. The Society of Thoracic Surgeons expert consensus for the '
             'surgical treatment of hyperhidrosis. Ann Thorac Surg. 2011;91(5):1642-8.', '10.1016/j.athoracsur.2011.01.105')
+MUNIA = ('Munia MA, Wolosker N, Kaufmann P, et al. Sustained benefit lasting one year from T4 instead of T3-T4 '
+         'sympathectomy for isolated axillary hyperhidrosis. Clinics (Sao Paulo). 2008;63(6):771-4.', '10.1590/s1807-59322008000600011')
 
 CIRUGIA = {
     "ruta": "cirugia-hiperhidrosis",
@@ -64,7 +67,7 @@ CIRUGIA = {
         ("¿Sirve para la sudoración de los pies?", "No. Para la hiperhidrosis plantar el tratamiento quirúrgico se encuentra en fase experimental y aún no está disponible en Chile. Una parte de los pacientes con hiperhidrosis palmar nota alguna mejoría plantar tras la simpatectomía, pero no es un resultado que pueda prometerse."),
         ("¿Cuántos días debo faltar al trabajo?", "La mayoría retoma su actividad habitual entre 24 y 48 horas después de la cirugía. En trabajos con esfuerzo físico importante conviene definirlo caso a caso en el control postoperatorio."),
     ],
-    "refs": [CERFOLIO],
+    "refs": [CERFOLIO, MUNIA],
     "cuerpo": """
     <h2>La cirugía en resumen</h2>
     <dl class="ficha">
@@ -97,16 +100,17 @@ CIRUGIA = {
     </div>
 
     <h2>¿A qué altura se secciona el nervio?</h2>
-    <p>Depende de la zona que suda. El consenso de la Society of Thoracic Surgeons nombra el nivel según la costilla sobre la que se interrumpe la cadena<sup><a href="#ref-1">1</a></sup>:</p>
+    <p>Depende de la zona que suda. El nivel se nombra según la costilla sobre la que se interrumpe la cadena:</p>
     <ul>
-      <li>Solo manos: sobre la 3.ª costilla, el nivel que deja las manos más secas. La 4.ª es una alternativa razonable, con manos algo menos secas.</li>
-      <li>Manos y axilas: sobre la 4.ª y la 5.ª costilla.</li>
-      <li>Solo axilas: sobre la 4.ª y la 5.ª costilla. La 5.ª sola también es una opción.</li>
+      <li>Manos: sobre la 4.ª costilla (R4).</li>
+      <li>Axilas: sobre la 4.ª costilla (R4).</li>
+      <li>Cara: sobre la 3.ª costilla (R3).</li>
     </ul>
     <figure class="esquema">
-      """ + esquema([("Manos", "3.ª (o 4.ª) costilla", 3, 4), ("Axilas", "4.ª y 5.ª costilla", 4, 5)]) + """
-      <figcaption>Altura de la sección según la zona, de acuerdo con el consenso de la Society of Thoracic Surgeons.</figcaption>
+      """ + esquema([("Cara", "3.ª costilla (R3)", 3, 3), ("Manos y axilas", "4.ª costilla (R4)", 4, 4)]) + """
+      <figcaption>Altura de la sección de la cadena simpática según la zona.</figcaption>
     </figure>
+    <p>El consenso de la Society of Thoracic Surgeons sugiere R3 para la cara. En las manos considera óptima R3 y razonable R4, y en las axilas recomienda R4 y R5<sup><a href="#ref-1">1</a></sup>. En un estudio aleatorizado con 64 pacientes con hiperhidrosis axilar, la sección solo a nivel T4 controló la sudoración en todos los casos al año de seguimiento<sup><a href="#ref-2">2</a></sup>.</p>
 
     <h2>Resultados</h2>
     <p>El efecto se nota al despertar de la anestesia. En general el éxito de esta operación es superior al 95%, dependiendo de la zona a tratar:</p>
@@ -151,7 +155,7 @@ PALMAR = {
         ("¿Se operan las dos manos en la misma cirugía?", "Sí. Se secciona la cadena simpática de ambos lados del tórax en el mismo acto quirúrgico. En las manos no se hace ninguna incisión."),
         ("¿Las manos quedan demasiado secas?", "Puede ocurrir y depende de la altura de la sección. En un estudio aleatorizado con 141 pacientes, la sequedad excesiva se presentó en 12,9 % de los operados a nivel T3 y en 1,4 % de los operados a nivel T4."),
         ("¿El sudor de manos puede volver?", "Es infrecuente. En una serie de 298 pacientes con hiperhidrosis palmar controlados a 5 años, la curación fue de 99,7 %, con una recidiva."),
-        ("También me sudan las axilas, ¿se puede operar todo junto?", "Sí. Se trata en la misma cirugía y con las mismas incisiones. Lo que cambia es la altura a la que se secciona la cadena simpática."),
+        ("También me sudan las axilas, ¿se puede operar todo junto?", "Sí. Se trata en la misma cirugía y con las mismas incisiones. La cadena simpática se secciona a la misma altura, sobre la 4.ª costilla."),
         ("¿Mejora también la sudoración de los pies?", "Una parte de los pacientes nota alguna mejoría, pero no es un resultado que pueda prometerse. La simpatectomía torácica no se indica para tratar los pies."),
         ("¿Cuándo puedo volver a usar las manos con normalidad?", "Desde el mismo día, porque las incisiones están en la axila. La vuelta a la vida cotidiana es entre 24 y 48 horas después de la cirugía."),
     ],
@@ -187,10 +191,10 @@ PALMAR = {
 
     <h2>¿Cómo se opera la sudoración de las manos?</h2>
     <p>La cirugía no se hace en las manos. Se secciona la cadena simpática, el nervio que les ordena sudar, dentro del tórax y por dos incisiones en cada axila, de 3&nbsp;mm y 5&nbsp;mm. Se realiza con anestesia general y dura menos de una hora.</p>
-    <p>Cuando sudan solo las manos, el consenso de la Society of Thoracic Surgeons considera óptima la sección sobre la 3.ª costilla, porque es la que deja las manos más secas, y razonable la sección sobre la 4.ª<sup><a href="#ref-1">1</a></sup>. Un metaanálisis de 10 estudios y 1.195 pacientes no encontró diferencias entre los niveles T3 y T4 en la resolución de los síntomas ni en la satisfacción<sup><a href="#ref-2">2</a></sup>.</p>
+    <p>La cadena se secciona sobre la 4.ª costilla (R4). El consenso de la Society of Thoracic Surgeons considera óptima la sección sobre la 3.ª costilla (R3), porque es la que deja las manos más secas, y razonable la sección R4<sup><a href="#ref-1">1</a></sup>. Un metaanálisis de 10 estudios y 1.195 pacientes no encontró diferencias entre los niveles T3 y T4 en la resolución de los síntomas ni en la satisfacción<sup><a href="#ref-2">2</a></sup>.</p>
     <figure class="esquema">
-      """ + esquema([("Manos", "3.ª (o 4.ª) costilla", 3, 4)]) + """
-      <figcaption>Altura de la sección en la hiperhidrosis palmar aislada.</figcaption>
+      """ + esquema([("Manos", "4.ª costilla (R4)", 4, 4)]) + """
+      <figcaption>Altura de la sección en la hiperhidrosis palmar.</figcaption>
     </figure>
     <p>El detalle de la técnica está en la página de <a href="/cirugia-hiperhidrosis/">simpatectomía por hiperhidrosis</a>.</p>
 

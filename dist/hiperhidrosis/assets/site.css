@@ -656,3 +656,21 @@ figure.img-card { margin-left: 0; margin-right: 0; }
   transform: translateY(-1px);
 }
 .cta-unified .perfil-box svg { flex: none; color: var(--teal-bright); }
+
+/* ---- Cirugía y zonas: ficha, esquema y referencias ---------------------- */
+.prose--cirugia h2 { margin-top: 60px; scroll-margin-top: 24px; }
+.prose--cirugia h2:first-child { margin-top: 0; }
+.ficha { margin: 20px 0 0; border-top: 1px solid #DCE3EC; }
+.ficha > div { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid #DCE3EC; font-size: 17px; line-height: 1.5; }
+.ficha dt { font-weight: 600; color: var(--navy); }
+.ficha dd { margin: 0; color: var(--ink-soft); }
+.esquema { margin: 28px 0 0; padding: 26px 20px 20px; background: var(--teal-soft); border-radius: var(--radius-card); }
+.esquema svg { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; font-family: inherit; }
+.esquema figcaption { max-width: 520px; margin: 14px auto 0; font-size: 14px; line-height: 1.5; color: var(--ink-mute); text-align: center; }
+.prose sup { font-size: 12px; line-height: 0; margin-left: 2px; }
+.prose .refs { margin: 14px 0 48px; padding-left: 22px; font-size: 14.5px; line-height: 1.6; color: var(--ink-mute); }
+.prose .refs a { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .ficha > div { grid-template-columns: 116px 1fr; gap: 12px; font-size: 16px; }
+  .esquema { padding: 20px 10px 16px; }
+}

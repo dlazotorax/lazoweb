@@ -352,7 +352,7 @@ PLANTAR = {
     "ruta": "hiperhidrosis-plantar",
     "titulo": "Hiperhidrosis plantar: sudor de pies · Dr. David Lazo Pérez",
     "nombre": "Hiperhidrosis plantar: sudor excesivo de los pies",
-    "desc": "Sudor excesivo de pies: qué tratamientos existen, en qué orden se prueban y por qué la simpatectomía torácica no se indica. Dr. David Lazo Pérez.",
+    "desc": "Sudor excesivo de pies: tratamientos, cómo es la iontoforesis y por qué la simpatectomía torácica no se indica. Dr. David Lazo Pérez.",
     "imagen": "post-pies.jpg",
     "foto": ("post-pies.jpg", 1080, 675),
     "alt": "Pies descalzos sobre una superficie mojada",
@@ -363,12 +363,18 @@ PLANTAR = {
         ("Me sudan las manos y los pies, ¿qué se puede hacer?", "Si el sudor de manos es severo y no respondió al tratamiento médico, se puede evaluar la simpatectomía torácica por las manos. Una parte de los pacientes nota alguna mejoría en los pies, pero no es un resultado que pueda prometerse."),
         ("¿El sudor de los pies produce hongos?", "Aumenta el riesgo. La humedad favorece las infecciones de la piel por hongos, bacterias y virus."),
         ("¿La toxina botulínica sirve para los pies?", "Sí, pero su efecto es transitorio, se debe repetir y la inyección en la planta es dolorosa, por lo que suele requerir sedación."),
+        ("¿La iontoforesis se puede hacer en la casa?", "Sí, existen equipos para uso domiciliario. Conviene partir con la indicación del dermatólogo, que descarta contraindicaciones como el marcapasos, los implantes metálicos y el embarazo, y define la frecuencia de las sesiones."),
         ("¿Por qué me sudan solo los pies?", "En la hiperhidrosis primaria no hay otra enfermedad que lo explique. Afecta a ambos pies, desaparece durante el sueño y puede haber antecedentes familiares."),
     ],
     "refs": [
         ("Walling HW, Swick BL. Treatment options for hyperhidrosis. Am J Clin Dermatol. 2011;12(5):285-95.", "10.2165/11587870-000000000-00000"),
         ("Vlahovic TC. Plantar hyperhidrosis: an overview. Clin Podiatr Med Surg. 2016;33(3):441-51.", "10.1016/j.cpm.2016.02.010"),
         ("Lima SO, Santos RS, Moura AMM, et al. A systematic review and meta-analysis to evaluate the efficacy of lumbar sympathectomy for plantar hyperhidrosis. Int J Dermatol. 2019;58(8):982-986.", "10.1111/ijd.14470"),
+        ("Hölzle E. Leitungswasseriontophorese [Tap water iontophoresis]. Hautarzt. 2012;63(6):462-8.", "10.1007/s00105-012-2332-0"),
+        ("Vural AT, Özcan D, Güleç AT. Comparison of 10 versus 20 sessions tap water iontophoresis efficacy in the treatment of palmoplantar hyperhidrosis. J Cosmet Dermatol. 2022;21(5):2162-2168.", "10.1111/jocd.14723"),
+        ("Rahim M, Ahmed N, Naz Khan K, et al. Comparison of the efficacy of tap water iontophoresis versus aluminum chloride hexahydrate in the treatment of palmoplantar hyperhidrosis. Cureus. 2022;14(12):e32367.", "10.7759/cureus.32367"),
+        ("Karakoç Y, Aydemir EH, Kalkan MT, Unal G. Safe control of palmoplantar hyperhidrosis with direct electrical current. Int J Dermatol. 2002;41(9):602-5.", "10.1046/j.1365-4362.2002.01473.x"),
+        ("Hölzle E, Alberti N. Long-term efficacy and side effects of tap water iontophoresis of palmoplantar hyperhidrosis: the usefulness of home therapy. Dermatologica. 1987;175(3):126-35.", "10.1159/000248810"),
     ],
     "cuerpo": """
     <h2>¿Cuándo el sudor de los pies es hiperhidrosis?</h2>
@@ -386,9 +392,36 @@ PLANTAR = {
     <ol>
       <li><a href="/hiperhidrosis-localizada-leve/">Antitranspirantes de cloruro de aluminio</a>.</li>
       <li>Medicamentos orales, con control médico.</li>
-      <li><a href="/hiperhidrosis-localizada-moderada/">Iontoforesis</a>: corriente eléctrica de bajo voltaje, en sesiones que al inicio son tres por semana y luego se espacian.</li>
+      <li><a href="#iontoforesis">Iontoforesis</a>: corriente eléctrica de bajo voltaje, en sesiones que al inicio son tres por semana y luego se espacian.</li>
       <li>Toxina botulínica: se repite cada 3 a 6 meses y su inyección en la planta es dolorosa.</li>
     </ol>
+
+    <h2 id="iontoforesis">Iontoforesis para el sudor de los pies</h2>
+    <div class="media-split media-split--img-right">
+      <div class="media-split__body">
+        <p>Los pies se apoyan en bandejas con agua de la llave y un equipo hace pasar una corriente eléctrica de baja intensidad a través de la piel. No usa agujas. El mecanismo no está del todo aclarado: lo más probable es que altere la secreción de la glándula sudorípara<sup><a href="#ref-4">4</a></sup>.</p>
+        <p>Se puede tratar pies y manos en el mismo plan. La indica y controla el dermatólogo.</p>
+      </div>
+      <figure class="img-card media-split__media media-split__media--prod">
+        <img src="/assets/trat-iontoforesis.jpg" alt="Equipo de iontoforesis para hiperhidrosis palmar y plantar" width="1500" height="1500" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <h3>¿Cuántas sesiones se necesitan?</h3>
+    <ul>
+      <li><strong>Inicio:</strong> los esquemas estudiados van de 10 sesiones en dos semanas<sup><a href="#ref-5">5</a></sup> a tres sesiones de 10 minutos por semana durante cuatro semanas<sup><a href="#ref-6">6</a></sup>.</li>
+      <li><strong>Mantención:</strong> habitualmente una sesión semanal<sup><a href="#ref-4">4</a></sup>. El efecto no es permanente y el control depende de mantener las sesiones<sup><a href="#ref-7">7</a></sup>.</li>
+    </ul>
+    <h3>¿Qué resultados tiene?</h3>
+    <p>En un ensayo aleatorizado de 70 pacientes con hiperhidrosis de manos y pies, 34 de los 35 tratados con iontoforesis (97&nbsp;%) bajaron al menos un punto en la escala de severidad a las cuatro semanas, frente a 23 de los 35 tratados con cloruro de aluminio (66&nbsp;%)<sup><a href="#ref-6">6</a></sup>. El estudio no siguió a los pacientes después de ese plazo ni informó los pies por separado.</p>
+    <h3>¿Quiénes no deben usarla?</h3>
+    <p>Está contraindicada en<sup><a href="#ref-4">4</a></sup>:</p>
+    <ul>
+      <li>Personas con marcapasos.</li>
+      <li>Personas con prótesis o implantes metálicos que queden en el trayecto de la corriente.</li>
+      <li>Embarazadas, porque no hay experiencia suficiente.</li>
+      <li>Personas con heridas en la piel que no se puedan proteger, hasta que cicatricen.</li>
+    </ul>
+    <p>Las molestias suelen ser leves y transitorias: irritación de la piel o incomodidad durante la sesión<sup><a href="#ref-4">4</a></sup>.</p>
 
     <h2>Cuidado de los pies</h2>
     <p>La hiperhidrosis plantar aumenta el riesgo de infecciones de la piel<sup><a href="#ref-2">2</a></sup>. Por eso el cuidado del calzado, las plantillas y los calcetines acompaña al tratamiento. Los calcetines se deben cambiar al menos una vez al día.</p>
@@ -403,7 +436,7 @@ PLANTAR = {
 }
 
 # Referencias que las FAQ de la página palmar llevan en el acordeón (no en el JSON-LD)
-REF_FAQ = {"¿Las manos quedan demasiado secas?": 4, "¿El sudor de manos puede volver?": 5,
+REF_FAQ = {"¿La iontoforesis se puede hacer en la casa?": 8, "¿Las manos quedan demasiado secas?": 4, "¿El sudor de manos puede volver?": 5,
            "¿El sudor de axilas puede volver después de operar?": 3,
            "Me empezó a sudar la cara en la menopausia, ¿es hiperhidrosis?": 5,
            "¿Se puede usar toxina botulínica en la frente para el sudor?": 2,
@@ -486,7 +519,7 @@ def main():
     f = SITIO / CIRUGIA["ruta"] / "index.html"
     t = pagina(f.read_text(encoding="utf-8"), CIRUGIA)
     f.write_text(t, encoding="utf-8")
-    for p in (PALMAR, AXILAR, FACIAL):  # PLANTAR: maqueta sin publicar
+    for p in (PALMAR, AXILAR, FACIAL, PLANTAR):
         g = SITIO / p["ruta"] / "index.html"
         g.parent.mkdir(exist_ok=True)
         g.write_text(pagina(t, p), encoding="utf-8")

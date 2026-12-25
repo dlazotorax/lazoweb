@@ -222,6 +222,44 @@
       }
     }, true);
   </script>
+<!-- video-paciente-head -->
+<style>
+.vp{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:36px;align-items:center}
+.vp-m{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0b0b0b}
+.vp-m a,.vp-m iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
+body:not(#r) .vp .vp-m picture>img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;border-radius:0!important;object-fit:cover;display:block}
+.vp-p{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--vp);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff}
+.vp-p svg{width:30px;height:30px;margin-left:5px;fill:#fff}
+.vp-m a:hover .vp-p,.vp-m a:focus-visible .vp-p{background:#0b0b0b}
+.vp-m a:focus-visible{outline:4px solid var(--vp);outline-offset:-4px}
+.vp-d{font-size:14px;margin-top:14px}.vp-d a{white-space:nowrap}
+@media(max-width:860px){.vp{grid-template-columns:minmax(0,1fr);gap:20px}.vp-p{width:48px;height:48px;margin:-24px 0 0 -24px}.vp-p svg{width:19px;height:19px;margin-left:3px}}
+.vp-cp{--vp:var(--accent-text);background:var(--soft);border-radius:var(--r-l);padding:28px}
+.vp-cp .vp-m{border-radius:var(--r-m)}
+.vp-cp h2{font-size:clamp(25px,2.6vw,32px);font-weight:800;margin-bottom:14px}
+.vp-cp .vp-x{font-size:17px;line-height:1.65}
+.vp-cp .vp-d{color:var(--muted)}
+@media(max-width:700px){.vp-cp{padding:18px 18px 24px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://cancerpulmonar.cl/nodulo-pulmonar#video",
+  "name": "Nódulo pulmonar sospechoso: cómo se estudia, paso a paso",
+  "description": "TAC, PET-CT y un comité multidisciplinario definen el camino para cada paciente: seguimiento, biopsia por EBUS, punción o broncoscopía con navegación, o cirugía directa.",
+  "uploadDate": "2026-12-21T16:58:50-08:00",
+  "duration": "PT2M40S",
+  "thumbnailUrl": "https://cancerpulmonar.cl/imgs/video-nodulo.jpg",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/GiTUrT9FwiM",
+  "url": "https://www.youtube.com/watch?v=GiTUrT9FwiM",
+  "inLanguage": "es-CL",
+  "creator": {
+    "@id": "https://cirugiatoracica.cl/#david-lazo"
+  }
+}
+</script>
+<!-- /video-paciente-head -->
 </head>
 <body>
 
@@ -273,6 +311,16 @@
   </div>
 </div></section>
 
+<!-- video-paciente -->
+<section class="section"><div class="wrap">
+<div class="vp vp-cp" id="video">
+  <div class="vp-m"><a href="https://www.youtube.com/watch?v=GiTUrT9FwiM" target="_blank" rel="noopener" data-yt="GiTUrT9FwiM" data-t="Nódulo pulmonar sospechoso: cómo se estudia, paso a paso — Dr. David Lazo Pérez" aria-label="Reproducir el video: Nódulo pulmonar sospechoso: cómo se estudia, paso a paso"><picture><source srcset="imgs/video-nodulo.webp" type="image/webp"><img src="imgs/video-nodulo.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><span class="vp-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span></a></div>
+  <div><h2>Nódulo pulmonar sospechoso: cómo se estudia, paso a paso</h2><p class="vp-x">TAC, PET-CT y un comité multidisciplinario definen el camino para cada paciente: seguimiento, biopsia por EBUS, punción o broncoscopía con navegación, o cirugía directa.</p><p class="vp-d">Video animado · 2:40 · 21 de diciembre de 2026 · <a href="https://www.youtube.com/watch?v=GiTUrT9FwiM" target="_blank" rel="noopener">Ver en YouTube →</a></p></div>
+</div>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.vp-m a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=a.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';a.parentNode.replaceChild(f,a);f.focus();});</script>
+</div></section>
+
+<!-- /video-paciente -->
 <section class="section"><div class="wrap">
   <h2 class="h2">¿Qué puede ser un nódulo?</h2>
   <div class="grid">

@@ -25,7 +25,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/apariencia.css">
   <script src="/assets/nav.js" defer></script>
+  <script src="/assets/indice.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -242,11 +244,9 @@
   </script>
 </head>
 <body>
-<!-- ===== HERO · Full-bleed dramático (maqueta 1a) ===== -->
-<header id="top" class="hero-full">
 <nav class="site-nav">
   <a href="/" class="site-nav__logo" aria-label="Hiperhidrosis.cl — Inicio">
-    <img src="/assets/logo-hd.png" alt="Hiperhidrosis.cl" width="333" height="201" loading="eager" decoding="async">
+    <img src="/assets/logo-mano.png" alt="" width="98" height="96" loading="eager" decoding="async"><span class="logo-texto"><b>hiper</b>hidrosis.cl</span>
   </a>
   <div class="site-nav__links desk-nav">
     <a href="/sobre-la-hiperhidrosis/" class="navlink-d">¿Qué es?</a>
@@ -257,11 +257,11 @@
         <li><a href="/hiperhidrosis-localizada-moderada/">Hiperhidrosis localizada moderada</a></li>
         <li><a href="/hiperhidrosis-localizada-severa/">Hiperhidrosis localizada severa</a></li>
         <li><a href="/hiperhidrosis-palmar/">Hiperhidrosis palmar (manos)</a></li>
+        <li><a href="/hiperhidrosis-axilar/">Hiperhidrosis axilar (axilas)</a></li>
         <li><a href="/rubor-facial-patologico/">Rubor facial patológico</a></li>
       </ul>
     </div>
     <a href="/cirugia-hiperhidrosis/" class="navlink-d">Cirugía</a>
-    <a href="/rubor-facial-patologico/" class="navlink-d">Rubor facial</a>
     <a href="/test-nivel-de-severidad/" class="navlink-d">Test</a>
     <a href="/blog/" class="navlink-d">Blog</a>
     <a href="https://cirugiatoracica.cl" class="navlink-d">cirugiatoracica.cl</a>
@@ -280,144 +280,100 @@
         <li><a href="/hiperhidrosis-localizada-moderada/">Hiperhidrosis localizada moderada</a></li>
         <li><a href="/hiperhidrosis-localizada-severa/">Hiperhidrosis localizada severa</a></li>
         <li><a href="/hiperhidrosis-palmar/">Hiperhidrosis palmar (manos)</a></li>
+        <li><a href="/hiperhidrosis-axilar/">Hiperhidrosis axilar (axilas)</a></li>
         <li><a href="/rubor-facial-patologico/">Rubor facial patológico</a></li>
     </ul>
   </div>
   <a href="/cirugia-hiperhidrosis/">Cirugía</a>
-  <a href="/rubor-facial-patologico/">Rubor facial</a>
   <a href="/test-nivel-de-severidad/">Test</a>
   <a href="/blog/">Blog</a>
   <a href="https://cirugiatoracica.cl">cirugiatoracica.cl</a>
   <a href="#contacto" class="btn-pill cta-btn mobile-nav__cta">Agendar hora<span class="arrow">→</span></a>
 </div>
-
-  <div class="hero-full__stage" data-slideshow>
-    <div class="hero-slides">
-      <img class="is-active" src="/assets/zona-palmar.jpg" alt="Hombre que se seca el sudor de la frente" width="1280" height="500" fetchpriority="high" loading="lazy" decoding="async">
-      <img src="/assets/zona-axilar.jpg" alt="Sudoración axilar" width="1280" height="500" loading="lazy" decoding="async">
-      <img src="/assets/zona-facial.jpg" alt="Palma de una mano con una gota de sudor" width="1280" height="500" loading="lazy" decoding="async">
-    </div>
-    <div class="hero-dots">
-      <button class="is-active" type="button" aria-label="Sudoración palmar"></button>
-      <button type="button" aria-label="Sudoración axilar"></button>
-      <button type="button" aria-label="Sudoración craneofacial"></button>
-    </div>
-    <div class="hero-content">
-      <div class="hero-copy">
-        <div class="hero-copy__glow"></div>
-        <h1>La Sudoración Excesiva <br><em><span>tiene tratamiento.</span></em></h1>
-        <p>Manos, axilas, pies o rostro que transpiran sin control. Conoce las causas y las alternativas reales para recuperar tu vida diaria.</p>
-        <div class="hero-copy__actions">
-          <a href="#contacto" class="cta-btn">Agenda tu hora médica<span class="arrow">→</span></a>
-        </div>
+<header class="portada" id="top">
+  <div class="portada__texto">
+    <h1>La sudoración excesiva tiene tratamiento</h1>
+    <div>
+      <p>Manos, axilas, pies o rostro que transpiran sin control. Conoce las causas y las alternativas reales para recuperar tu vida diaria.</p>
+      <div class="portada__botones">
+        <a href="#contacto" class="btn-pill">Agendar hora</a>
+        <a href="/test-nivel-de-severidad/" class="btn-linea">Hacer el test</a>
       </div>
     </div>
+  </div>
+  <div class="zonas">
+    <a class="zona" href="/hiperhidrosis-palmar/"><img src="/assets/sudor-palma-mano.jpg" alt="Palma de una mano con una gota de sudor" width="1280" height="500" style="object-position:34% center" fetchpriority="high" decoding="async"><span>Manos<small>Hiperhidrosis palmar</small></span></a>
+    <a class="zona" href="/hiperhidrosis-axilar/"><img src="/assets/zona-axilar.jpg" alt="Camisa azul con una mancha de sudor en la axila" width="1280" height="500" style="object-position:72% center" decoding="async"><span>Axilas<small>Hiperhidrosis axilar</small></span></a>
+    <a class="zona" href="/cirugia-hiperhidrosis/"><img src="/assets/zona-palmar.jpg" alt="Hombre que se seca el sudor de la frente" width="1280" height="500" style="object-position:22% center" decoding="async"><span>Cara<small>Hiperhidrosis facial</small></span></a>
+    <a class="zona" href="/2021/01/12/por-que-me-sudan-tanto-los-pies/"><img src="/assets/post-pies.jpg" alt="Pies descalzos sobre una superficie mojada" width="1080" height="675" style="object-position:50% center" decoding="async"><span>Pies<small>Hiperhidrosis plantar</small></span></a>
   </div>
 </header>
-<!-- ===== ¿QUÉ ES? ===== -->
-<section id="que-es" class="quees-section">
-  <div class="quees quees-card">
-    <a class="stretched-link" href="/sobre-la-hiperhidrosis/" aria-label="Conoce más sobre la hiperhidrosis"></a>
-    <div class="quees__media">
-      <picture><source srcset="/assets/localizada.webp" type="image/webp"><img src="/assets/localizada.jpg" alt="Hiperhidrosis localizada" width="1920" height="800" loading="lazy" decoding="async"></picture>
-    </div>
-    <div>
-      <h2>¿Qué es la hiperhidrosis?</h2>
-      <p>Es un trastorno producido por la <strong>sobreestimulación del sistema nervioso simpático</strong>, parte del sistema nervioso autónomo que comanda las funciones no conscientes del organismo. Esto provoca un aumento de la sudoración, especialmente en <strong>cara, axilas, manos y pies</strong>.</p>
-      <p>No depende del calor ni del esfuerzo físico, y puede afectar de forma importante la vida social, laboral y emocional de quien la padece.</p>
-      <div class="quees__facts">
-        <div class="fact-card">
-          <div class="fact-card__title">Primaria</div>
-          <div class="fact-card__body">Localizada y sin causa aparente; suele iniciar en la infancia o adolescencia.</div>
-        </div>
-        <div class="fact-card">
-          <div class="fact-card__title">Secundaria</div>
-          <div class="fact-card__body">Asociada a otra condición o medicamento; puede afectar todo el cuerpo.</div>
-        </div>
-      </div>
-      <span class="btn-pill cta-btn quees-card__cta" aria-hidden="true">Conoce más<span class="arrow">→</span></span>
-    </div>
+
+<section id="que-es" class="seccion dos">
+  <h2>¿Qué es la hiperhidrosis?</h2>
+  <div>
+    <p>Es un trastorno producido por la <strong>sobreestimulación del sistema nervioso simpático</strong>, parte del sistema nervioso autónomo que comanda las funciones no conscientes del organismo. Esto provoca un aumento de la sudoración, especialmente en <strong>cara, axilas, manos y pies</strong>.</p>
+    <p>No depende del calor ni del esfuerzo físico, y puede afectar de forma importante la vida social, laboral y emocional de quien la padece.</p>
+    <dl class="tipos">
+      <div><dt>Primaria</dt><dd>Localizada y sin causa aparente; suele iniciar en la infancia o adolescencia.</dd></div>
+      <div><dt>Secundaria</dt><dd>Asociada a otra condición o medicamento; puede afectar todo el cuerpo.</dd></div>
+    </dl>
+    <a class="enlace" href="/sobre-la-hiperhidrosis/">Causas, tipos y diagnóstico</a>
   </div>
 </section>
 
-<!-- ===== TEST DE SEVERIDAD ===== -->
-<section id="test" class="test-section">
-  <div class="test-band">
-    <div class="test-band__copy">
-      <h2>Test de nivel de severidad</h2>
-      <p>Responde unas breves preguntas y conoce qué tan severa es tu sudoración. Una orientación inicial antes de tu consulta.</p>
-    </div>
-    <a href="/test-nivel-de-severidad/" class="btn-navy cta-btn">Hacer el test<span class="arrow">→</span></a>
+<section id="tratamientos" class="seccion niveles">
+  <div class="dos">
+    <h2>Tratamientos disponibles</h2>
+    <p>Existen numerosas alternativas, desde desodorantes especiales hasta la cirugía. La elección depende de la localización y la severidad de cada caso.</p>
+  </div>
+  <div class="nivel">
+    <h3>Leve<span class="gotas"><svg viewBox="0 0 17 23" aria-hidden="true" class="si"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg><svg viewBox="0 0 17 23" aria-hidden="true"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg><svg viewBox="0 0 17 23" aria-hidden="true"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg></span></h3>
+    <ul>
+      <li><a href="/hiperhidrosis-localizada-leve/">Antitranspirantes médicos</a><p>Soluciones tópicas de primera línea para casos leves.</p></li>
+    </ul>
+  </div>
+  <div class="nivel">
+    <h3>Moderada<span class="gotas"><svg viewBox="0 0 17 23" aria-hidden="true" class="si"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg><svg viewBox="0 0 17 23" aria-hidden="true" class="si"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg><svg viewBox="0 0 17 23" aria-hidden="true"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg></span></h3>
+    <ul>
+      <li><a href="/hiperhidrosis-localizada-moderada/">Toxina botulínica</a><p>Bloquea la señal que activa las glándulas; muy eficaz en axilas y manos.</p></li>
+      <li><a href="/hiperhidrosis-localizada-moderada/">Iontoforesis</a><p>Corriente suave a través del agua, ideal para manos y pies.</p></li>
+      <li><a href="/hiperhidrosis-localizada-moderada/">Medicación oral</a><p>Anticolinérgicos para casos generalizados, siempre supervisados.</p></li>
+    </ul>
+  </div>
+  <div class="nivel">
+    <h3>Severa<span class="gotas"><svg viewBox="0 0 17 23" aria-hidden="true" class="si"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg><svg viewBox="0 0 17 23" aria-hidden="true" class="si"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg><svg viewBox="0 0 17 23" aria-hidden="true" class="si"><path d="M8.5 0C8.5 0 0 9.5 0 14.8a8.5 8.2 0 0 0 17 0C17 9.5 8.5 0 8.5 0Z"/></svg></span></h3>
+    <ul>
+      <li><a href="/cirugia-hiperhidrosis/">Cirugía: simpatectomía</a><p>Opción definitiva para casos severos seleccionados.</p></li>
+    </ul>
+  </div>
+  <div class="niveles__pie">
+    <p><strong>¿Cuál es para ti?</strong> La severidad y la zona definen el tratamiento. Agenda una evaluación y definamos tu plan.</p>
+    <a class="btn-pill" href="#contacto">Agendar evaluación</a>
   </div>
 </section>
 
-<!-- ===== TRATAMIENTOS ===== -->
-<section id="tratamientos" class="navy-section">
-  <div class="navy-panel">
-    <div class="navy-panel__head">
-      <h2>Tratamientos disponibles</h2>
-      <p>Existen numerosas alternativas, desde desodorantes especiales hasta la cirugía. La elección depende de la localización y la severidad de cada caso.</p>
-    </div>
-    <div class="sev-list">
-      <!-- Leve -->
-      <div class="sev-row">
-        <div class="sev-label">
-          <div class="sev-label__kicker">Hiperhidrosis</div>
-          <div class="sev-label__level">Leve</div>
-        </div>
-        <svg class="sev-brace" viewBox="0 0 20 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 3 C7 3 11 28 3 50 C11 72 7 97 15 97" fill="none" stroke="rgba(127,208,220,.9)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round"></path></svg>
-        <div class="sev-items">
-          <a class="trat" href="/hiperhidrosis-localizada-leve/">
-            <h3>Antitranspirantes médicos</h3>
-            <p>Soluciones tópicas de primera línea para casos leves.</p>
-          </a>
-        </div>
-      </div>
-      <!-- Moderada -->
-      <div class="sev-row">
-        <div class="sev-label">
-          <div class="sev-label__kicker">Hiperhidrosis</div>
-          <div class="sev-label__level">Moderada</div>
-        </div>
-        <svg class="sev-brace" viewBox="0 0 20 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 3 C7 3 11 28 3 50 C11 72 7 97 15 97" fill="none" stroke="rgba(127,208,220,.9)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round"></path></svg>
-        <div class="trat-grid">
-          <a class="trat" href="/hiperhidrosis-localizada-moderada/">
-            <h3>Toxina botulínica</h3>
-            <p>Bloquea la señal que activa las glándulas; muy eficaz en axilas y manos.</p>
-          </a>
-          <a class="trat" href="/hiperhidrosis-localizada-moderada/">
-            <h3>Iontoforesis</h3>
-            <p>Corriente suave a través del agua, ideal para manos y pies.</p>
-          </a>
-          <a class="trat" href="/hiperhidrosis-localizada-moderada/">
-            <h3>Medicación oral</h3>
-            <p>Anticolinérgicos para casos generalizados, siempre supervisados.</p>
-          </a>
-        </div>
-      </div>
-      <!-- Severa -->
-      <div class="sev-row">
-        <div class="sev-label">
-          <div class="sev-label__kicker">Hiperhidrosis</div>
-          <div class="sev-label__level">Severa</div>
-        </div>
-        <svg class="sev-brace" viewBox="0 0 20 100" preserveAspectRatio="none" aria-hidden="true"><path d="M15 3 C7 3 11 28 3 50 C11 72 7 97 15 97" fill="none" stroke="rgba(127,208,220,.9)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linecap="round"></path></svg>
-        <div class="sev-items">
-          <a class="trat" href="/cirugia-hiperhidrosis/">
-            <h3>Cirugía · Simpatectomía</h3>
-            <p>Opción definitiva para casos severos seleccionados.</p>
-          </a>
-        </div>
-      </div>
-      <a href="#contacto" class="trat trat-cta">
-        <div>
-          <h3>¿Cuál es para ti?</h3>
-          <p>La severidad y la zona definen el tratamiento. Agenda una evaluación y definamos tu plan.</p>
-        </div>
-        <span class="trat-cta__go">Agendar →</span>
-      </a>
-    </div>
+<section id="cirugia" class="seccion operacion">
+  <img src="/assets/cirugia-videotoracoscopia.jpg" alt="Ilustración de una cirugía por videotoracoscopía" width="1200" height="611" loading="lazy" decoding="async">
+  <div class="operacion__texto">
+    <h2>Simpatectomía por hiperhidrosis</h2>
+    <p>Es la cirugía de la hiperhidrosis severa de manos y axilas. La realiza el Dr. David Lazo Pérez, <a href="https://cirugiatoracica.cl/perfil">cirujano torácico</a> en Santiago, con más de 19 años de experiencia en simpatectomía torácica.</p>
+    <dl class="datos">
+      <div><dt>Dos incisiones por lado, en la axila</dt><dd>3 mm y 5 mm</dd></div>
+      <div><dt>Duración, ambos lados</dt><dd>&lt; 1 hora</dd></div>
+      <div><dt>Alta</dt><dd>El mismo día</dd></div>
+      <div><dt>Vuelta a la vida cotidiana</dt><dd>24 a 48 horas</dd></div>
+    </dl>
+    <a class="enlace" href="/cirugia-hiperhidrosis/">Cómo es la cirugía</a>
   </div>
+</section>
+
+<section id="test" class="seccion test-seccion">
+  <div>
+    <h2>Test de nivel de severidad</h2>
+    <p>Responde unas breves preguntas y conoce qué tan severa es tu sudoración. Una orientación inicial antes de tu consulta.</p>
+  </div>
+  <a href="/test-nivel-de-severidad/" class="btn-pill">Hacer el test</a>
 </section>
 
 <!-- ===== BLOG ===== -->
@@ -431,15 +387,15 @@
     </div>
     <div class="blog-grid">
       <a href="/2021/02/19/enfermedades-asociadas-a-la-hiperhidrosis/" class="post">
-        <div class="post__imgwrap"><img class="pimg" src="/assets/thumb-enfermedades.jpg" alt="Enfermedades asociadas a la hiperhidrosis" width="400" height="250" loading="lazy" decoding="async"></div>
+        <div class="post__imgwrap"><img class="pimg" src="/assets/post-enfermedades.jpg" alt="Enfermedades asociadas a la hiperhidrosis" width="900" height="500" loading="lazy" decoding="async"></div>
         <div class="post__body"><span class="post__cat">Causas</span><h3 class="post__title">Enfermedades asociadas a la hiperhidrosis</h3></div>
       </a>
       <a href="/2021/01/18/hiperhidrosis-y-sus-consecuencias-en-la-salud-mental/" class="post">
-        <div class="post__imgwrap"><img class="pimg" src="/assets/thumb-salud-mental.jpg" alt="Hiperhidrosis y salud mental" width="400" height="250" loading="lazy" decoding="async"></div>
+        <div class="post__imgwrap"><img class="pimg" src="/assets/post-salud-mental.jpg" alt="Hiperhidrosis y salud mental" width="900" height="500" loading="lazy" decoding="async"></div>
         <div class="post__body"><span class="post__cat">Salud mental</span><h3 class="post__title">Hiperhidrosis y sus consecuencias en la salud mental</h3></div>
       </a>
       <a href="/2021/01/12/por-que-me-sudan-tanto-los-pies/" class="post">
-        <div class="post__imgwrap"><img class="pimg" src="/assets/thumb-pies.jpg" alt="Hiperhidrosis plantar" width="400" height="250" loading="lazy" decoding="async"></div>
+        <div class="post__imgwrap"><img class="pimg" src="/assets/post-pies.jpg" alt="Hiperhidrosis plantar" width="1080" height="675" loading="lazy" decoding="async"></div>
         <div class="post__body"><span class="post__cat">Pies</span><h3 class="post__title">¿Por qué me sudan tanto los pies?</h3></div>
       </a>
     </div>
@@ -501,7 +457,7 @@
 <footer class="site-footer">
   <div class="footer-grid">
     <div>
-      <img src="/assets/logo-footer.png" alt="Hiperhidrosis.cl" class="site-footer__logo" width="194" height="142" loading="lazy" decoding="async">
+      <div class="site-footer__marca"><img src="/assets/logo-mano.png" alt="" width="98" height="96" loading="lazy" decoding="async"><span class="logo-texto"><b>hiper</b>hidrosis.cl</span></div>
       <p class="site-footer__blurb">Portal de información sobre la sudoración excesiva y sus tratamientos en Chile. Dr. David Lazo Pérez, cirujano torácico — Clínica Las Condes.</p>
     </div>
     <div>
@@ -527,6 +483,5 @@
   </div>
   <div class="site-footer__legal">© 2026 Hiperhidrosis.cl · Esta información es orientativa y no reemplaza una consulta médica. · Sitio del equipo: <a href="https://cirugiatoracica.cl" target="_blank" rel="noopener">cirugiatoracica.cl</a></div>
 </footer>
-<script src="/assets/home.js" defer></script>
 </body>
 </html>

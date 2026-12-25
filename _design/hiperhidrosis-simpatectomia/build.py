@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Genera el contenido de /cirugia-hiperhidrosis/ y /hiperhidrosis-palmar/.
+"""Genera el contenido de /cirugia-hiperhidrosis/, /hiperhidrosis-palmar/ y /hiperhidrosis-axilar/.
 
 Reescribe título, descripción, cabecera, texto y JSON-LD de la página de cirugía, y usa ese
-mismo HTML como plantilla para la página palmar. Se puede correr varias veces.
+mismo HTML como plantilla para las páginas palmar y axilar. Se puede correr varias veces.
 Después: firma, entidad, youtube, wikidata, medidas, lastmod y audit (scripts/).
 
 Las FAQ se escriben una sola vez aquí: de la misma lista salen el acordeón y el JSON-LD.
@@ -54,6 +54,8 @@ CIRUGIA = {
     "nombre": "Simpatectomía por hiperhidrosis",
     "desc": "Simpatectomía ambulatoria: 2 incisiones, de 3 y 5 mm, menos de una hora y alta el mismo día. Candidatos, técnica y resultados. Dr. David Lazo Pérez.",
     "imagen": "cadena-simpatica-toracica.jpg",
+    "foto": ("cirugia-videotoracoscopia.jpg", 1200, 611),
+    "alt": "Ilustración de una cirugía por videotoracoscopía",
     "lede": 'La simpatectomía torácica por <a href="https://videotoracoscopia.cl">videotoracoscopía</a> es la cirugía de la hiperhidrosis severa de manos y axilas. Se realiza con dos incisiones, una de 3&nbsp;mm y otra de 5&nbsp;mm, dura menos de una hora y el alta es el mismo día.',
     "faq": [
         ("¿Simpatectomía y simpaticotomía son lo mismo?", "Los dos nombres se usan para la misma cirugía. En sentido estricto, la simpatectomía extirpa un segmento de la cadena simpática y la simpaticotomía solo la secciona. En ambos casos se interrumpe el estímulo nervioso hacia las glándulas sudoríparas de la zona."),
@@ -82,7 +84,7 @@ CIRUGIA = {
     <p>La simpatectomía no es el primer paso del tratamiento. Se indica cuando la hiperhidrosis es severa, localizada y no ha respondido al tratamiento médico dirigido por un dermatólogo.</p>
     <ul>
       <li><a href="/hiperhidrosis-palmar/">Hiperhidrosis palmar</a> severa. Es la mejor indicación: el resultado es inmediato y el más predecible de todas las localizaciones.</li>
-      <li>Hiperhidrosis axilar severa que no cedió con antitranspirantes de cloruro de aluminio, iontoforesis ni toxina botulínica.</li>
+      <li><a href="/hiperhidrosis-axilar/">Hiperhidrosis axilar</a> severa que no cedió con antitranspirantes de cloruro de aluminio, iontoforesis ni toxina botulínica.</li>
       <li>Hiperhidrosis facial y rubor facial patológico, en casos seleccionados. Es la localización con mayor probabilidad de sudoración compensatoria postoperatoria, por lo que la indicación es más restrictiva.</li>
     </ul>
     <p>Si la sudoración es <a href="/hiperhidrosis-localizada-leve/">leve</a> o <a href="/hiperhidrosis-localizada-moderada/">moderada</a>, el tratamiento corresponde al dermatólogo. El <a href="/test-nivel-de-severidad/">test de severidad</a> ayuda a orientarse antes de consultar.</p>
@@ -149,6 +151,8 @@ PALMAR = {
     "nombre": "Hiperhidrosis palmar: sudor excesivo de manos",
     "desc": "Sudor excesivo de manos: cuándo se puede operar, cómo es la simpatectomía, resultados y recuperación. Dr. David Lazo Pérez, cirujano torácico.",
     "imagen": "sudor-palma-mano.jpg",
+    "alt": "Primer plano de la palma de una mano con una gota de sudor",
+    "condicion": ("Hiperhidrosis palmar", "Sudor excesivo de manos"),
     "lede": 'La sudoración excesiva de las manos se puede operar cuando es severa y no respondió al tratamiento médico. La cirugía es la <a href="/cirugia-hiperhidrosis/">simpatectomía torácica</a>, es ambulatoria y las manos quedan secas desde el momento de despertar.',
     "faq": [
         ("¿Qué especialista opera la sudoración de las manos?", "El cirujano torácico, porque el nervio que se secciona está dentro del tórax. El tratamiento previo, con antitranspirantes, iontoforesis o toxina botulínica, corresponde al dermatólogo."),
@@ -175,9 +179,6 @@ PALMAR = {
       <li>El tratamiento médico no fue suficiente o no se toleró.</li>
       <li>No hay una <a href="/cirugia-hiperhidrosis/#contraindicaciones">contraindicación</a>, como la bradicardia extrema.</li>
     </ul>
-    <figure class="img-card">
-      <img src="/assets/sudor-palma-mano.jpg" alt="Primer plano de la palma de una mano con una gota de sudor" width="1280" height="500" loading="lazy" decoding="async">
-    </figure>
     <p>El <a href="/test-nivel-de-severidad/">test de severidad</a> ayuda a orientarse antes de consultar.</p>
 
     <h2>¿Qué se prueba antes de operar?</h2>
@@ -211,8 +212,71 @@ PALMAR = {
 """,
 }
 
+AXILAR = {
+    "ruta": "hiperhidrosis-axilar",
+    "titulo": "Hiperhidrosis axilar: cirugía · Dr. David Lazo Pérez",
+    "nombre": "Hiperhidrosis axilar: sudor excesivo de axilas",
+    "desc": "Sudor excesivo de axilas: qué se prueba antes, cuándo se puede operar, cómo es la simpatectomía y qué resultado esperar. Dr. David Lazo Pérez.",
+    "imagen": "zona-axilar.jpg",
+    "alt": "Camisa azul con una mancha de sudor en la axila",
+    "condicion": ("Hiperhidrosis axilar", "Sudor excesivo de axilas"),
+    "lede": 'La sudoración excesiva de las axilas se trata primero con medidas médicas. Cuando es severa y no respondió a ellas, se puede operar mediante una <a href="/cirugia-hiperhidrosis/">simpatectomía torácica</a>, que es ambulatoria.',
+    "faq": [
+        ("¿Qué especialista trata el sudor de las axilas?", "El dermatólogo dirige el tratamiento médico, con antitranspirantes o toxina botulínica. El cirujano torácico evalúa a quienes tienen una hiperhidrosis severa que no respondió a ese tratamiento."),
+        ("¿Qué diferencia hay entre la toxina botulínica y la cirugía?", "La toxina botulínica actúa sobre las glándulas de la zona inyectada, dura de 3 a 7 meses y se debe repetir. La cirugía secciona el nervio que ordena sudar y su efecto es permanente."),
+        ("También me sudan las manos, ¿se puede operar todo junto?", "Sí. Se trata en la misma cirugía y con las mismas incisiones. La cadena simpática se secciona a la misma altura, sobre la 4.ª costilla."),
+        ("¿El sudor de axilas puede volver después de operar?", "Puede ocurrir. En una serie de 163 pacientes operados por distintas localizaciones, la recidiva en el grupo axilar fue de 7,4 %."),
+        ("¿Se operan las dos axilas en la misma cirugía?", "Sí. Se secciona la cadena simpática de ambos lados del tórax en el mismo acto quirúrgico y bajo la misma anestesia."),
+        ("¿Quedan cicatrices en la axila?", "Son dos incisiones por lado, una de 3 mm y otra de 5 mm, que quedan ocultas en el pliegue axilar."),
+    ],
+    "refs": [
+        CERFOLIO,
+        MUNIA,
+        ("Jeganathan R, Jordan S, Jones M, et al. Bilateral thoracoscopic sympathectomy: results and long-term follow-up. Interact Cardiovasc Thorac Surg. 2008;7(1):67-70.", "10.1510/icvts.2007.162479"),
+    ],
+    "cuerpo": """
+    <h2>Me sudan mucho las axilas, ¿me puedo operar?</h2>
+    <p>La cirugía se considera cuando se cumplen estas condiciones:</p>
+    <ul>
+      <li>La sudoración es severa: moja la ropa, obliga a cambiarse durante el día o condiciona qué ropa usar.</li>
+      <li>Es primaria: afecta a ambas axilas, desaparece durante el sueño y no se debe a otra enfermedad.</li>
+      <li>El tratamiento médico no fue suficiente o no se toleró.</li>
+      <li>No hay una <a href="/cirugia-hiperhidrosis/#contraindicaciones">contraindicación</a>, como la bradicardia extrema.</li>
+    </ul>
+    <p>El <a href="/test-nivel-de-severidad/">test de severidad</a> ayuda a orientarse antes de consultar.</p>
+
+    <h2>¿Qué se prueba antes de operar?</h2>
+    <p>El tratamiento médico lo dirige el dermatólogo y, para las axilas, incluye:</p>
+    <ul>
+      <li><a href="/hiperhidrosis-localizada-leve/">Antitranspirantes de cloruro de aluminio</a>, en los casos leves.</li>
+      <li><a href="/hiperhidrosis-localizada-moderada/">Toxina botulínica</a>: su efecto dura de 3 a 7 meses y luego se debe repetir.</li>
+      <li>Medicamentos orales, con control médico.</li>
+    </ul>
+
+    <h2>¿Cómo se opera la sudoración de las axilas?</h2>
+    <p>La cirugía no extirpa las glándulas de la axila. Se secciona la cadena simpática, el nervio que les ordena sudar, dentro del tórax y por dos incisiones en cada axila, de 3&nbsp;mm y 5&nbsp;mm. Se realiza con anestesia general y dura menos de una hora.</p>
+    <p>La cadena se secciona sobre la 4.ª costilla (R4). El consenso de la Society of Thoracic Surgeons recomienda R4 y R5, y considera R5 sola otra opción<sup><a href="#ref-1">1</a></sup>. En un estudio aleatorizado con 64 pacientes con hiperhidrosis axilar, la sección solo a nivel T4 controló la sudoración en todos los casos al año de seguimiento<sup><a href="#ref-2">2</a></sup>.</p>
+    <figure class="esquema">
+      """ + esquema([("Axilas", "4.ª costilla (R4)", 4, 4)]) + """
+      <figcaption>Altura de la sección en la hiperhidrosis axilar.</figcaption>
+    </figure>
+    <p>El detalle de la técnica está en la página de <a href="/cirugia-hiperhidrosis/">simpatectomía por hiperhidrosis</a>.</p>
+
+    <h2>¿Qué resultado se puede esperar?</h2>
+    <p>El éxito en la hiperhidrosis axilar es de 95-96%. El efecto se nota al despertar de la anestesia.</p>
+
+    <h2>Recuperación y efectos secundarios</h2>
+    <p>El alta es el mismo día, el dolor es leve y la vuelta a la vida cotidiana es entre 24 y 48 horas.</p>
+    <p>El principal efecto secundario es la <a href="/2020/11/13/sudoracion-compensatoria-el-temido-efecto-secundario-de-la-simpatectomia/">sudoración compensatoria</a>. Se explica junto con los riesgos en la página de <a href="/cirugia-hiperhidrosis/#efectos-secundarios">simpatectomía</a> y se conversa en la consulta antes de decidir.</p>
+
+    <h2>¿Quién opera la hiperhidrosis axilar?</h2>
+    <p>El Dr. David Lazo Pérez, <a href="https://cirugiatoracica.cl/perfil">cirujano torácico</a> en Santiago, tiene más de 19 años de experiencia en simpatectomía torácica. La evaluación puede ser presencial o por telemedicina.</p>
+""",
+}
+
 # Referencias que las FAQ de la página palmar llevan en el acordeón (no en el JSON-LD)
-REF_FAQ = {"¿Las manos quedan demasiado secas?": 4, "¿El sudor de manos puede volver?": 5}
+REF_FAQ = {"¿Las manos quedan demasiado secas?": 4, "¿El sudor de manos puede volver?": 5,
+           "¿El sudor de axilas puede volver después de operar?": 3}
 
 
 def cuerpo(p):
@@ -243,18 +307,18 @@ def jsonld(t, p):
         if tipo == "MedicalWebPage":
             n.update({"@id": url + "#webpage", "url": url, "name": p["nombre"], "description": p["desc"],
                       "lastReviewed": REVISION, "dateModified": REVISION})
-            if p is PALMAR:
-                n["about"] = {"@id": url + "#hiperhidrosis-palmar"}
-        elif tipo == "MedicalCondition" and p is PALMAR:
-            n = {"@type": "MedicalCondition", "@id": url + "#hiperhidrosis-palmar", "name": "Hiperhidrosis palmar",
-                 "alternateName": "Sudor excesivo de manos"}
+            if "condicion" in p:
+                n["about"] = {"@id": url + "#" + p["ruta"]}
+        elif tipo == "MedicalCondition" and "condicion" in p:
+            n = {"@type": "MedicalCondition", "@id": url + "#" + p["ruta"], "name": p["condicion"][0],
+                 "alternateName": p["condicion"][1]}
         elif tipo == "FAQPage":
             n["@id"] = url + "#faq"
             n["mainEntityOfPage"] = {"@id": url + "#webpage"}
             n["mainEntity"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                for q, a in p["faq"]]
         elif tipo == "MedicalProcedure":
-            if p is PALMAR:
+            if "condicion" in p:
                 continue
             n.update({
                 "name": "Simpatectomía torácica por videotoracoscopía",
@@ -278,10 +342,12 @@ def pagina(t, p):
     cab = re.sub(r'(<meta (?:property|name)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m[1] + p["desc"], cab)
     cab = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image" content=")[^"]*', lambda m: f"{m[1]}{BASE}/assets/{p['imagen']}", cab)
     t = jsonld(cab + '<script type="application/ld+json">' + resto, p)
-    a = t.index('<header class="page-hero">')
+    a = t.index('<header class="page-hero')
     b = t.index("<!-- ===== CONTACTO")
-    hero = (f'<header class="page-hero">\n  <div class="page-hero__inner">\n    <h1>{p["nombre"]}</h1>\n'
-            f'    <p class="lede">{p["lede"]}</p>\n  </div>\n</header>\n')
+    img, w, h = p.get("foto", (p["imagen"], 1280, 500))
+    foto = f'  <figure class="page-hero__foto"><img src="/assets/{img}" alt="{p["alt"]}" width="{w}" height="{h}" decoding="async"></figure>\n'
+    hero = (f'<header class="page-hero page-hero--foto">\n  <div class="page-hero__inner">\n    <h1>{p["nombre"]}</h1>\n'
+            f'    <p class="lede">{p["lede"]}</p>\n  </div>\n{foto}</header>\n')
     return t[:a] + hero + cuerpo(p) + t[b:]
 
 
@@ -289,9 +355,10 @@ def main():
     f = SITIO / CIRUGIA["ruta"] / "index.html"
     t = pagina(f.read_text(encoding="utf-8"), CIRUGIA)
     f.write_text(t, encoding="utf-8")
-    g = SITIO / PALMAR["ruta"] / "index.html"
-    g.parent.mkdir(exist_ok=True)
-    g.write_text(pagina(t, PALMAR), encoding="utf-8")
+    for p in (PALMAR, AXILAR):
+        g = SITIO / p["ruta"] / "index.html"
+        g.parent.mkdir(exist_ok=True)
+        g.write_text(pagina(t, p), encoding="utf-8")
 
 
 if __name__ == "__main__":

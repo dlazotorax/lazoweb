@@ -5,6 +5,10 @@ Portada propia que enlaza a YouTube; al tocarla se carga el reproductor (youtube
 en el mismo lugar, así la página no baja nada de YouTube antes del clic. El VideoObject va
 solo en la página principal de cada video y repite el texto visible.
 
+Subtítulos de YouTube: `cc=1` parte con ellos (EBUS); `cc=0` parte sin ellos, porque el video ya
+los trae en la imagen. YouTube no ofrece un parámetro para apagarlos: se hace con la API del
+reproductor al empezar, y el visitante puede volver a encenderlos.
+
 Idempotente: reemplaza lo que haya entre los marcadores. Uso: python3 scripts/videospacientes.py
 """
 import json
@@ -15,7 +19,7 @@ DIST = Path(__file__).resolve().parent.parent / "dist"
 
 VIDEOS = [
     dict(
-        pagina="broncoscopia/ebus.html", url="https://broncoscopia.cl/ebus", id="fzQKtF-7_Ig",
+        pagina="broncoscopia/ebus.html", url="https://broncoscopia.cl/ebus", id="fzQKtF-7_Ig", cc=1,
         img="imgs/video-ebus", clase="vp-br", h="h3",
         titulo="Qué es el EBUS y para qué sirve",
         texto="El EBUS es una broncoscopía con un ultrasonido en la punta. Permite ver los ganglios del mediastino, en el centro del tórax, y tomar una muestra con una aguja fina, sin incisiones.",
@@ -24,7 +28,7 @@ VIDEOS = [
         abre="", cierra="",
     ),
     dict(
-        pagina="cancerpulmonar/nodulo-pulmonar.html", url="https://cancerpulmonar.cl/nodulo-pulmonar", id="GiTUrT9FwiM",
+        pagina="cancerpulmonar/nodulo-pulmonar.html", url="https://cancerpulmonar.cl/nodulo-pulmonar", id="GiTUrT9FwiM", cc=0,
         img="imgs/video-nodulo", clase="vp-cp", h="h2",
         titulo="Nódulo pulmonar sospechoso: cómo se estudia, paso a paso",
         texto="TAC, PET-CT y un comité multidisciplinario definen el camino para cada paciente: seguimiento, biopsia por EBUS, punción o broncoscopía con navegación, o cirugía directa.",
@@ -33,7 +37,7 @@ VIDEOS = [
         abre='<section class="section"><div class="wrap">\n', cierra="</div></section>\n\n",
     ),
     dict(
-        pagina="rats/index.html", url="https://rats.cl/", id="43iKgs66RbI",
+        pagina="rats/index.html", url="https://rats.cl/", id="43iKgs66RbI", cc=0,
         img="imgs/video-dia-cirugia", clase="vp-ra", h="h3",
         titulo="El día de tu cirugía robótica de pulmón: qué ocurre en el pabellón",
         texto="Qué ocurre, paso a paso, el día de una lobectomía pulmonar robótica: la conversación con el anestesista, la organización del pabellón y las siete personas que participan, la conexión de los brazos robóticos, el trabajo del cirujano en la consola y el despertar en la sala de recuperación.",
@@ -75,14 +79,14 @@ PROPIO = {
 .vp-ra .vp-d{color:var(--ink-2)}
 """,
 }
-JS = """<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.vp-m a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=a.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';a.parentNode.replaceChild(f,a);f.focus();});</script>"""
+JS = """<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.vp-m a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();var cc=a.dataset.cc==='1',f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&rel=0&playsinline=1'+(cc?'&cc_load_policy=1&cc_lang_pref=es-419':'&enablejsapi=1&origin='+encodeURIComponent(location.origin));f.title=a.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';if(!cc){var y='https://www.youtube-nocookie.com',ok=false,m=function(o){if(f.contentWindow)f.contentWindow.postMessage(JSON.stringify(o),y)};f.addEventListener('load',function(){m({event:'listening',id:1,channel:'widget'})});window.addEventListener('message',function(v){if(ok||v.source!==f.contentWindow||v.origin!==y)return;var d;try{d=JSON.parse(v.data)}catch(x){return}if(d.info&&(d.info===1||d.info.playerState===1)){ok=true;[0,300,1000,2500].forEach(function(s){setTimeout(function(){m({event:'command',func:'unloadModule',args:['captions']})},s)})}})}a.parentNode.replaceChild(f,a);f.focus();});</script>"""
 
 
 def bloque(v):
     yt = f"https://www.youtube.com/watch?v={v['id']}"
     return f"""<!-- video-paciente -->
 {v['abre']}<div class="vp {v['clase']}" id="video">
-  <div class="vp-m"><a href="{yt}" target="_blank" rel="noopener" data-yt="{v['id']}" data-t="{v['titulo']} — Dr. David Lazo Pérez" aria-label="Reproducir el video: {v['titulo']}"><picture><source srcset="{v['img']}.webp" type="image/webp"><img src="{v['img']}.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><span class="vp-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span></a></div>
+  <div class="vp-m"><a href="{yt}" target="_blank" rel="noopener" data-yt="{v['id']}" data-cc="{v['cc']}" data-t="{v['titulo']} — Dr. David Lazo Pérez" aria-label="Reproducir el video: {v['titulo']}"><picture><source srcset="{v['img']}.webp" type="image/webp"><img src="{v['img']}.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><span class="vp-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></span></a></div>
   <div><{v['h']}>{v['titulo']}</{v['h']}><p class="vp-x">{v['texto']}</p><p class="vp-d">Video animado · {v['visible']} · {v['dia']} · <a href="{yt}" target="_blank" rel="noopener">Ver en YouTube →</a></p></div>
 </div>
 {JS}
